@@ -4,7 +4,7 @@ The release update retains all 42 perspectives. The earlier Phase 5 reports reco
 
 ## Studio and layout update
 
-The update expands the image area, closes both desktop perspective selectors by default, moves creator attribution to the opening and adds local Studio format support. The original colour portrait appears in the opening attribution and creator profile. [Targeted results](TEST-REPORT.md#studio-and-layout-update)
+The update expands the image area, closes both desktop perspective selectors by default, moves creator attribution to the opening and adds local Studio format support. The opening attribution is text, and the creator card shows the full colour portrait. [Targeted results](TEST-REPORT.md#studio-and-layout-update)
 
 ## Phase 5 local verification complete · private device gate
 

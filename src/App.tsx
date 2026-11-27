@@ -1,5 +1,5 @@
 import { Component, lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
-import { AudioLines, BookOpen, Compass, Focus, House, ImagePlus, Info, Maximize, Minimize, ScanEye, Video, X } from 'lucide-react';
+import { AudioLines, Award, BookOpen, Compass, Focus, Github, House, ImagePlus, Info, Linkedin, Maximize, Minimize, ScanEye, Video, X } from 'lucide-react';
 import { asset, categories, perspectives, srcSet } from './library';
 import { addedSceneCredits, photoCredits } from './credits';
 import { useMedia } from './useMedia';
@@ -232,7 +232,7 @@ export function App() {
     <div className="header-start">
       <div className="brand-lockup"><Brand onClick={() => navigate({ screen: 'home' })} />
         {route.screen === 'home' && <button ref={creatorCredit} className="creator-credit" type="button" onClick={() => setModal('creator')}>
-          <img src={asset('creator-96.webp')} width="28" height="28" alt="" /> by SATYEAH
+          by SATYEAH
         </button>}
       </div>
       {route.screen === 'vision' && <button className="header-location" type="button" onClick={() => navigate({ screen: 'explore' })}>Explore</button>}
@@ -310,17 +310,16 @@ export function App() {
       <p><a href={`${import.meta.env.BASE_URL}licenses/react.txt`}>React, React DOM and Scheduler</a> and the <a href={`${import.meta.env.BASE_URL}licenses/eyecon.txt`}>EYECON code</a> use the MIT license.</p>
       <p>Studio uses <a href={`${import.meta.env.BASE_URL}licenses/studio-codecs.txt`}>libheif and TIFF decoder notices</a> for local format fallbacks.</p>
     </Modal>}
-    {modal === 'creator' && <Modal eyebrow="Creator of EYECON" title="SATYEAH." onClose={() => {
+    {modal === 'creator' && <Modal title="SATYEAH." onClose={() => {
       setModal(undefined);
       requestAnimationFrame(() => creatorCredit.current?.focus({ preventScroll: true }));
     }}>
-      <img className="creator-portrait" src={asset('creator-480.webp')} width="480" height="480" alt="Portrait of SATYEAH" />
-      <p className="creator-statement">Curiosity changes everything.</p>
-      <p>Concept, creative direction &amp; AI-assisted development.</p>
+      <p className="creator-role">Creator of EYECON</p>
+      <img className="creator-portrait" src={asset('creator-full.webp')} width="600" height="800" alt="Portrait of SATYEAH" />
       <ul className="creator-links" aria-label="Creator profiles">
-        <li><a href="https://www.linkedin.com/in/daddysatyeah" target="_blank" rel="noreferrer">LinkedIn</a></li>
-        <li><a href="https://github.com/daddysatyeah" target="_blank" rel="noreferrer">GitHub</a></li>
-        <li><a href="https://www.credly.com/users/daddysatyeah" target="_blank" rel="noreferrer">Credly</a></li>
+        <li><a aria-label="LinkedIn" href="https://www.linkedin.com/in/daddysatyeah" target="_blank" rel="noreferrer"><Linkedin size={19} aria-hidden="true" /></a></li>
+        <li><a aria-label="GitHub" href="https://github.com/daddysatyeah" target="_blank" rel="noreferrer"><Github size={19} aria-hidden="true" /></a></li>
+        <li><a aria-label="Credly" href="https://www.credly.com/users/daddysatyeah" target="_blank" rel="noreferrer"><Award size={19} aria-hidden="true" /></a></li>
       </ul>
     </Modal>}
     {modal === 'science' && perspective && <Modal eyebrow={perspective.illustration === 'bee' ? 'Paired photographic evidence' : perspective.illustration || perspective.otherwiseIllustrative ? 'Educational illustration' : perspective.effect === 'reference' ? 'Photographic reference' : 'Visual model'} title={perspective.name} onClose={() => setModal(undefined)}>

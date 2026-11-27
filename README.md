@@ -2,6 +2,8 @@
 
 *One world. Infinite perspectives.*
 
+Concept, creative direction and AI-assisted development by SATYEAH.
+
 EYECON is an interactive museum of vision. Enter through a real macro photograph of a human iris, then explore 42 perspectives across Humans, Animals, Birds, and Fish. Compare transformations of the same photograph or inspect an authored analytical illustration. The simulator runs locally with WebGL2 and a Canvas 2D fallback.
 
 The release adds licensed photographs from Delhi, Mysuru, Secunderabad, Jodhpur, Kerala and Udaipur. Colour-blindness variants share one market scene and keep their individual routes. The creator profile opens from **by SATYEAH** on the opening page. [Asset credits](ASSET-LICENSES.md) · [Verification](docs/phase5-verification.md)

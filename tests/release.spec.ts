@@ -5,7 +5,9 @@ test('the creator profile is exclusive to the opening and restores keyboard focu
   const creator = page.getByRole('button', { name: 'by SATYEAH' });
   await creator.click();
   const profile = page.getByRole('dialog', { name: 'SATYEAH.' });
-  await expect(profile.getByText('Curiosity changes everything.')).toBeVisible();
+  await expect(profile.getByText('Creator of EYECON')).toBeVisible();
+  await expect(profile.getByAltText('Portrait of SATYEAH')).toBeVisible();
+  await expect(creator.locator('img')).toHaveCount(0);
   for (const [name, href] of [
     ['LinkedIn', 'https://www.linkedin.com/in/daddysatyeah'],
     ['GitHub', 'https://github.com/daddysatyeah'],

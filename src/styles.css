@@ -60,7 +60,6 @@ button svg { flex-shrink: 0; }
 .brand-lockup { position: relative; }
 .creator-credit { position: absolute; top: 36px; left: 29px; display: inline-flex; align-items: center; gap: 7px; min-height: 28px; padding: 0; border: 0; background: transparent; color: #d4d6cf; font: 400 .67rem/1 var(--mono); white-space: nowrap; }
 .creator-credit:hover, .creator-credit:focus-visible { color: var(--optic); }
-.creator-credit img { display: block; border-radius: 50%; border: 1px solid #ffffff59; }
 .header-location {
   border: 0; border-left: 1px solid #ffffff36; color: #d9d9d9; padding: 2px 0 2px 19px;
   background: transparent; font-size: .84rem; font-weight: 650;
@@ -312,11 +311,16 @@ button svg { flex-shrink: 0; }
 .source-list a { display: inline-block; min-height: 24px; }
 .credit-list li { font-size: .88rem; }
 .modal-action { margin-top: 23px; }
-.modal:has(.creator-links) { background: linear-gradient(145deg, #222520f0, #141514e8); backdrop-filter: blur(18px) saturate(115%); }
-.modal p.creator-statement { font: 400 clamp(1.8rem, 5vw, 2.6rem)/1.1 var(--serif); margin-block: 1rem .6rem; }
-.creator-portrait { display: block; width: min(100%, 220px); height: auto; border: 1px solid #ffffff38; border-radius: 12px; }
-.creator-links { display: flex; flex-wrap: wrap; gap: 9px; padding: 0; margin: 19px 0 0; list-style: none; }
-.creator-links a { display: block; padding: 8px 13px; border: 1px solid #ffffff39; border-radius: 1rem; }
+.modal:has(.creator-links) { width: min(340px, calc(100vw - 28px)); background: #141414; border-color: #383838; box-shadow: none; text-align: center; }
+.modal:has(.creator-links)::backdrop { background: #000b; backdrop-filter: none; }
+.modal:has(.creator-links) .modal-content { padding: 20px; }
+.modal:has(.creator-links) .modal-heading { display: block; position: relative; margin-bottom: 3px; }
+.modal:has(.creator-links) .modal-heading h2 { font-size: 2.4rem; }
+.modal:has(.creator-links) .modal-heading button { position: absolute; right: 0; top: 0; width: 34px; height: 34px; background: #1e1e1e; border-color: #414141; box-shadow: none; backdrop-filter: none; }
+.modal .creator-role { font-size: .8rem; margin-bottom: 14px; }
+.creator-portrait { display: block; width: min(100%, 216px); height: auto; margin-inline: auto; border: 1px solid #414141; border-radius: 9px; }
+.creator-links { display: flex; justify-content: center; gap: 9px; padding: 0; margin: 14px 0 0; list-style: none; }
+.modal .creator-links a { display: grid; place-items: center; width: 40px; height: 40px; color: #ececec; border: 1px solid #414141; border-radius: 8px; }
 
 @media (min-width: 761px) and (min-height: 541px) {
   .simulator:has(.scene-adjustment) :is(.comparison-label, .side-guide span) { top: max(19%, 186px); }

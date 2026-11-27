@@ -33,6 +33,7 @@ export default defineConfig({
         return fileName;
       });
       const staticFiles = ['iris.svg', 'app.webmanifest', 'icons/eyecon-192.png', 'icons/eyecon-512.png',
+        'media/creator-96.webp', 'media/creator-480.webp',
         'licenses/eyecon.txt', 'licenses/react.txt', 'licenses/qrcode-generator.txt', 'licenses/lucide.txt',
         'licenses/manrope.txt', 'licenses/instrument-serif.txt', 'licenses/space-mono.txt'];
       for (const path of ['index.html', ...staticFiles.map(path => `public/${path}`)]) {

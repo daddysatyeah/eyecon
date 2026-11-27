@@ -60,6 +60,7 @@ button svg { flex-shrink: 0; }
 .brand-lockup { position: relative; }
 .creator-credit { position: absolute; top: 36px; left: 29px; display: inline-flex; align-items: center; gap: 7px; min-height: 28px; padding: 0; border: 0; background: transparent; color: #d4d6cf; font: 400 .67rem/1 var(--mono); white-space: nowrap; }
 .creator-credit:hover, .creator-credit:focus-visible { color: var(--optic); }
+.creator-credit img { display: block; border-radius: 50%; border: 1px solid #ffffff59; }
 .header-location {
   border: 0; border-left: 1px solid #ffffff36; color: #d9d9d9; padding: 2px 0 2px 19px;
   background: transparent; font-size: .84rem; font-weight: 650;
@@ -313,6 +314,7 @@ button svg { flex-shrink: 0; }
 .modal-action { margin-top: 23px; }
 .modal:has(.creator-links) { background: linear-gradient(145deg, #222520f0, #141514e8); backdrop-filter: blur(18px) saturate(115%); }
 .modal p.creator-statement { font: 400 clamp(1.8rem, 5vw, 2.6rem)/1.1 var(--serif); margin-block: 1rem .6rem; }
+.creator-portrait { display: block; width: min(100%, 220px); height: auto; border: 1px solid #ffffff38; border-radius: 12px; }
 .creator-links { display: flex; flex-wrap: wrap; gap: 9px; padding: 0; margin: 19px 0 0; list-style: none; }
 .creator-links a { display: block; padding: 8px 13px; border: 1px solid #ffffff39; border-radius: 1rem; }
 

@@ -231,7 +231,9 @@ export function App() {
   const header = <header className="topbar">
     <div className="header-start">
       <div className="brand-lockup"><Brand onClick={() => navigate({ screen: 'home' })} />
-        {route.screen === 'home' && <button ref={creatorCredit} className="creator-credit" type="button" onClick={() => setModal('creator')}>by SATYEAH</button>}
+        {route.screen === 'home' && <button ref={creatorCredit} className="creator-credit" type="button" onClick={() => setModal('creator')}>
+          <img src={asset('creator-96.webp')} width="28" height="28" alt="" /> by SATYEAH
+        </button>}
       </div>
       {route.screen === 'vision' && <button className="header-location" type="button" onClick={() => navigate({ screen: 'explore' })}>Explore</button>}
       {(route.screen === 'studio' || route.screen === 'live' || route.screen === 'beyond-sight') && <span className="header-location">
@@ -312,6 +314,7 @@ export function App() {
       setModal(undefined);
       requestAnimationFrame(() => creatorCredit.current?.focus({ preventScroll: true }));
     }}>
+      <img className="creator-portrait" src={asset('creator-480.webp')} width="480" height="480" alt="Portrait of SATYEAH" />
       <p className="creator-statement">Curiosity changes everything.</p>
       <p>Concept, creative direction &amp; AI-assisted development.</p>
       <ul className="creator-links" aria-label="Creator profiles">

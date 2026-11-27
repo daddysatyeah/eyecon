@@ -1,5 +1,11 @@
 # EYECON. test report
 
+## Studio and layout update
+
+- TypeScript and the production `/eyecon/` build passed. Eleven distinct Chromium regressions passed across the focused run and follow-ups, covering opening profile focus and internal route exclusion, Explore entry and comparison, desktop and mobile perspective pickers, Studio dimensions and comparison, JPEG EXIF orientation, export and navigation.
+- Ten real-file imports passed in Chromium under the production policy: JPEG, PNG, WebP, AVIF, BMP, RGB Deflate TIFF, animated GIF, HEIC, the same HEIF container submitted as `.heif` without an image MIME, and an orientation-tagged RGB `.tif`. Pixel checks verified the first-frame GIF export and rotated TIFF output. The fallback rejected a YCbCr PackBits TIFF and reported recovery for corrupt HEIC while preserving the prior photo.
+- The HEIF and TIFF workers were absent from startup requests and the initial service-worker cache. Each loaded on demand. The already cached HEIC decoder reopened a photograph offline. The browser test recorded no upload requests.
+
 ## Public release checks
 
 - TypeScript and Vite produced a clean build. The targeted browser run and follow-up covered 41 distinct passing cases under the `/eyecon/` subpath. The follow-up corrected Canvas dispatch for the cat aperture effect and focus return for the creator dialog. It updated the assertion for the archerfish study control, which now lives in Info.

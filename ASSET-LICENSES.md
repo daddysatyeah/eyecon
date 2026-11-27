@@ -1,5 +1,9 @@
 # EYECON. asset licenses
 
+## Studio codec notices
+
+HEIC and HEIF fallback uses `libheif-js` 1.23.5 (LGPL-3.0), which includes libheif and its bundled codec notices. TIFF fallback uses `tiff` 7.1.3 and its MIT-licensed dependencies. The production build includes the upstream notices at `licenses/studio-codecs.txt`. The workers load as separate files. The EYECON source and lockfile identify the exact packages. To build against a compatible modified version, replace the corresponding npm dependency and rebuild with `npm run build`. [libheif-js source and build scripts](https://github.com/catdad-experiments/libheif-js) · [libheif source](https://github.com/strukturag/libheif) · [TIFF decoder source](https://github.com/image-js/tiff)
+
 ## Release scene photographs
 
 The listed WebPs were proportionally resized from the credited files, with metadata stripped. The source licence applies to each set of derivatives. Width is listed in pixels and no variant exceeds the original width.

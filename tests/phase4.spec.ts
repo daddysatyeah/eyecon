@@ -210,6 +210,7 @@ test('Studio keeps native export dimensions, supports both comparisons and expos
   await input.setInputFiles({ name: 'reference.png', mimeType: 'image/png', buffer: await imageBytes(page, 641, 359) });
   await expect(page.locator('.studio-title')).toContainText('641 × 359');
   const catalogue = page.locator('.studio-selector');
+  await page.getByRole('button', { name: 'Perspectives', exact: true }).click();
   await catalogue.getByRole('button', { name: /Protanopia/ }).click();
   await expect(page.getByRole('slider', { name: 'Original and simulated comparison' })).toBeVisible();
   await page.getByRole('button', { name: 'Side-by-side comparison' }).click();
@@ -252,7 +253,7 @@ test('Studio decodes EXIF orientation and preserves an existing image after a co
   await input.setInputFiles({ name: 'rotation.jpg', mimeType: 'image/jpeg', buffer: rotation });
   await expect(page.locator('.studio-title')).toContainText('50 × 120');
   await input.setInputFiles({ name: 'broken.heic', mimeType: 'image/heic', buffer: Buffer.from('not an image') });
-  await expect(page.getByRole('alert')).toContainText('could not decode HEIC');
+  await expect(page.getByRole('alert')).toContainText('HEIC or HEIF photograph could not be opened');
   await expect(page.locator('.studio-title')).toContainText('rotation.jpg');
 });
 
@@ -272,6 +273,7 @@ test('Studio exports a decodable capped two-panel PNG on Canvas and offers a sha
     buffer: await imageBytes(page, 4033, 3025) });
   await expect(page.locator('.studio-title')).toContainText('4033 × 3025');
   await expect(page.locator('.studio-picture')).toHaveAttribute('data-engine', 'Canvas 2D');
+  await page.getByRole('button', { name: 'Perspectives', exact: true }).click();
   await page.locator('.studio-selector').getByRole('button', { name: /Protanopia/ }).click();
   await page.getByRole('button', { name: 'Export or share' }).click();
   const modal = page.getByRole('dialog', { name: 'Export photograph' });

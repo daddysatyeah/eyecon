@@ -5,6 +5,7 @@ const shellName = `${prefix}shell-${BUILD_VERSION}`;
 const mediaName = `${prefix}visited-images`;
 const audioName = `${prefix}visited-audio`;
 const shellUrls = new Set(SHELL_FILES.map(path => new URL(path, scope).href));
+const lazyUrls = new Set(LAZY_FILES.map(path => new URL(path, scope).href));
 const indexUrl = new URL('index.html', scope);
 const pendingAudio = new Map();
 
@@ -91,5 +92,16 @@ self.addEventListener('fetch', event => {
     // The hashed public files are identical for every request origin. A module's
     // Origin header can differ from the request made by cache.addAll at install.
     event.respondWith((async () => (await (await caches.open(shellName)).match(url.href, { ignoreVary: true })) ?? fetch(request))());
+  } else if (lazyUrls.has(url.href)) {
+    event.respondWith((async () => {
+      const cache = await caches.open(shellName);
+      const stored = await cache.match(request.url, { ignoreVary: true });
+      if (stored) return stored;
+      const response = await fetch(request);
+      if (response.ok) {
+        try { await cache.put(request, response.clone()); } catch { /* Decoding still works without offline storage. */ }
+      }
+      return response;
+    })());
   }
 });

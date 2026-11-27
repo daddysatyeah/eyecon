@@ -1,10 +1,8 @@
-import { expect, test } from '@playwright/test';
+import { devices, expect, test } from '@playwright/test';
 
-test('the creator profile is available after entry and restores keyboard focus', async ({ page }) => {
+test('the creator profile is exclusive to the opening and restores keyboard focus', async ({ page }) => {
   await page.goto('./');
   const creator = page.getByRole('button', { name: 'by SATYEAH' });
-  await expect(creator).toHaveCount(0);
-  await page.goto('./#explore');
   await creator.click();
   const profile = page.getByRole('dialog', { name: 'SATYEAH.' });
   await expect(profile.getByText('Curiosity changes everything.')).toBeVisible();
@@ -17,10 +15,15 @@ test('the creator profile is available after entry and restores keyboard focus',
   await page.keyboard.press('Escape');
   await expect(profile).toHaveCount(0);
   await expect(creator).toBeFocused();
+  for (const route of ['explore', 'vision/typical', 'studio', 'live', 'beyond-sight']) {
+    await page.goto(`./#${route}`);
+    await expect(creator).toHaveCount(0);
+  }
 });
 
 test('colour blindness shares one scene and keeps three independently selectable routes', async ({ page }) => {
   await page.goto('./#vision/protanopia');
+  await page.getByRole('button', { name: 'Perspectives', exact: true }).click();
   const group = page.getByRole('list', { name: 'Colour blindness' });
   await expect(group.getByRole('button')).toHaveCount(3);
   await group.getByRole('button', { name: /Tritanopia/ }).click();
@@ -46,3 +49,46 @@ test('the full-scene cat comparison follows a drag and keeps its original aligne
   await expect(slider).toHaveAttribute('aria-valuetext', /2\d% original/);
   expect(await photo.evaluate((image: HTMLImageElement) => image.currentSrc)).toBe(original);
 });
+
+for (const isMobile of [false, true]) {
+  test(`the ${isMobile ? 'mobile sheet' : 'desktop sidebar'} leaves the photograph room when closed`, async ({ browser, baseURL }) => {
+    const context = await browser.newContext({ baseURL, reducedMotion: 'reduce',
+      ...(isMobile ? devices['iPhone 15'] : { viewport: { width: 1440, height: 900 } }) });
+    try {
+      const page = await context.newPage();
+      await page.goto('./#vision/protanopia');
+      const open = page.getByRole('button', { name: 'Perspectives', exact: true });
+      const explorePane = page.getByRole(isMobile ? 'dialog' : 'complementary', { name: 'Perspectives' });
+      await expect(explorePane).toHaveCount(0);
+      await open.click();
+      await expect(explorePane).toBeVisible();
+      await explorePane.getByRole('button', { name: 'Close perspective selector' }).click();
+      await expect(open).toBeFocused();
+
+      await page.goto('./#studio');
+      await expect(page.locator('.topbar')).toContainText('Studio');
+      const encoded = await page.evaluate(() => {
+        const surface = document.createElement('canvas');
+        surface.width = 960; surface.height = 540;
+        surface.getContext('2d')!.fillRect(0, 0, 480, 270);
+        return surface.toDataURL('image/png').split(',')[1];
+      });
+      await page.locator('input[type=file]').first().setInputFiles({ name: 'wide.png', mimeType: 'image/png', buffer: Buffer.from(encoded, 'base64') });
+      const studioPane = page.getByRole(isMobile ? 'dialog' : 'complementary', { name: isMobile ? 'Studio perspectives' : 'Perspectives' });
+      await expect(studioPane).toHaveCount(0);
+      const picture = page.locator('.studio-picture');
+      await expect.poll(async () => (await picture.boundingBox())?.width ?? 0).toBeGreaterThan(isMobile ? 380 : 1250);
+      const bounds = (await picture.boundingBox())!;
+      expect(bounds.width / bounds.height).toBeCloseTo(960 / 540, 1);
+      await open.click();
+      await expect(studioPane).toBeVisible();
+      await studioPane.getByRole('button', { name: /Protanopia/ }).click();
+      await studioPane.getByRole('button', { name: isMobile ? 'Back to photograph' : 'Close perspective selector' }).click();
+      await expect(open).toBeFocused();
+      expect((await picture.boundingBox())?.width).toBe(bounds.width);
+      const divider = page.getByRole('slider', { name: 'Original and simulated comparison' });
+      await divider.press('ArrowRight');
+      await expect(divider).toHaveValue('51');
+    } finally { await context.close(); }
+  });
+}

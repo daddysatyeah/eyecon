@@ -11,6 +11,7 @@ const productionPolicy = [
 
 export default defineConfig({
   base: './',
+  worker: { format: 'es' },
   build: {
     // Serve small font subsets as same-origin files under the production policy.
     assetsInlineLimit: file => /\.woff2?$/.test(file) ? false : undefined,
@@ -37,10 +38,16 @@ export default defineConfig({
       for (const path of ['index.html', ...staticFiles.map(path => `public/${path}`)]) {
         revision.update(readFileSync(new URL(`./${path}`, import.meta.url)));
       }
-      const files = ['index.html', ...staticFiles, ...creditFiles,
-        ...Object.keys(bundle).filter(name => /\.(?:js|css|woff2?)$/.test(name))];
-      const version = revision.update(files.join('|')).digest('hex').slice(0, 16);
-      this.emitFile({ type: 'asset', fileName: 'sw.js', source: `const BUILD_VERSION=${JSON.stringify(version)};\nconst SHELL_FILES=${JSON.stringify(files)};\n${worker}` });
+      const notices = ['libheif-js/LICENSE', 'libheif-js/libheif-wasm/LICENSE', 'tiff/LICENSE', 'fflate/LICENSE', 'iobuffer/LICENSE'];
+      const codecNotices = notices.map(path => readFileSync(new URL(`./node_modules/${path}`, import.meta.url), 'utf8')).join('\n\n');
+      this.emitFile({ type: 'asset', fileName: 'licenses/studio-codecs.txt', source: codecNotices });
+      revision.update(codecNotices);
+      const generated = Object.keys(bundle).filter(name => /\.(?:js|css|woff2?)$/.test(name));
+      const lazyFiles = generated.filter(name => /^assets\/studio-(?:heif|tiff)[.-]/.test(name));
+      const files = ['index.html', ...staticFiles, ...creditFiles, 'licenses/studio-codecs.txt',
+        ...generated.filter(name => !lazyFiles.includes(name))];
+      const version = revision.update([...files, ...lazyFiles].join('|')).digest('hex').slice(0, 16);
+      this.emitFile({ type: 'asset', fileName: 'sw.js', source: `const BUILD_VERSION=${JSON.stringify(version)};\nconst SHELL_FILES=${JSON.stringify(files)};\nconst LAZY_FILES=${JSON.stringify(lazyFiles)};\n${worker}` });
     },
   }],
 });

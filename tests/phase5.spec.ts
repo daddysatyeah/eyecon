@@ -35,7 +35,7 @@ test('a missing experience bundle has recovery and leaves other destinations usa
   await expect(page.getByRole('heading', { name: 'This experience could not open.' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Reload EYECON' })).toBeVisible();
   await page.getByRole('navigation', { name: 'Main navigation' }).getByRole('button', { name: 'Explore' }).click();
-  await expect(page.getByRole('heading', { name: /Choose a perspective/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Explore' })).toBeVisible();
 });
 
 test.describe('short touch layouts', () => {

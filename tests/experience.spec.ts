@@ -15,7 +15,7 @@ test('desktop entry zooms to the gallery, requests fullscreen and has a working 
   await expect(page.locator('.opening img')).toBeVisible();
   await page.getByRole('button', { name: 'Enter experience' }).click();
   await expect(page.locator('.opening')).toHaveClass(/opening--entering/);
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Choose a perspective.');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Explore');
   await expect(page.getByRole('heading', { level: 1 })).toBeFocused();
   const exit = page.getByRole('button', { name: 'Exit fullscreen' });
   await expect(exit).toBeVisible();
@@ -32,14 +32,14 @@ test('reduced motion and skip entry work when browser fullscreen is unavailable'
   await page.addInitScript(() => Object.defineProperty(document, 'fullscreenEnabled', { value: false }));
   await page.goto('./');
   await page.getByRole('button', { name: 'Enter experience' }).click();
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Choose a perspective.');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Explore');
   await expect(page.locator('.opening--entering')).toHaveCount(0);
   await page.getByRole('button', { name: 'Enter fullscreen' }).click();
   await expect(page.getByRole('status')).toContainText('using the full browser viewport');
   await page.getByRole('button', { name: 'EYECON home' }).click();
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.getByRole('button', { name: 'Skip transition' }).click();
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Choose a perspective.');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Explore');
 });
 
 test('category controls open the appropriate scenes and preserve browser history', async ({ page }) => {
@@ -47,7 +47,8 @@ test('category controls open the appropriate scenes and preserve browser history
   await page.goto('./#explore');
   await page.getByRole('button', { name: /01 Humans/ }).click();
   await ready(page);
-  for (const [category, perspective, scene] of [['Animals', 'Domestic dog', 'dog-colours'], ['Birds', 'American barn owl', 'owl-prairie'], ['Fish', 'Four-eyed fish', 'water']]) {
+  await page.getByRole('button', { name: 'Perspectives', exact: true }).click();
+  for (const [category, perspective, scene] of [['Animals', 'Domestic dog', 'india-courtyard'], ['Birds', 'American barn owl', 'india-dusk'], ['Fish', 'Four-eyed fish', 'water']]) {
     await page.getByRole('button', { name: category, exact: true }).click();
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(perspective);
     await expect(page.locator('.vision-stage')).toHaveAttribute('data-ready-scene', scene);
@@ -196,7 +197,7 @@ test.describe('iPhone-sized touch emulation', () => {
     await page.goto('./');
     await expect.poll(() => page.locator('.opening img').evaluate((image: HTMLImageElement) => image.currentSrc)).toContain('hero-eye-mobile-900.webp');
     await page.getByRole('button', { name: 'Skip transition' }).tap();
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Choose a perspective.');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Explore');
     await page.getByRole('button', { name: /01 Humans/ }).tap();
     await ready(page);
     await expect(page.getByRole('button', { name: 'Side-by-side comparison' })).toHaveCount(0);

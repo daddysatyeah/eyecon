@@ -19,7 +19,7 @@ export function Simulator({ perspective, immersed, onSelect }: {
 }) {
   const narrow = useMedia('(max-width: 760px), (hover: none) and (max-height: 540px)');
   const portrait = useMedia('(max-aspect-ratio: 4/5)');
-  const [selectorOpen, setSelectorOpen] = useState(!narrow);
+  const [selectorOpen, setSelectorOpen] = useState(false);
   const [comparison, setComparison] = useState<Comparison>('split');
   const [illustrationComparison, setIllustrationComparison] = useState<Comparison>('single');
   const [split, setSplit] = useState(45);
@@ -65,7 +65,7 @@ export function Simulator({ perspective, immersed, onSelect }: {
   }, [perspective.id]);
 
   useEffect(() => {
-    setSelectorOpen(!narrow);
+    setSelectorOpen(false);
     if (narrow) {
       setComparison(current => current === 'side' ? 'split' : current);
       setIllustrationComparison(current => current === 'side' ? 'split' : current);
@@ -136,7 +136,7 @@ export function Simulator({ perspective, immersed, onSelect }: {
   }
 
   const caption = isReference && !perspective.studyOnly ? 'Photographic reference' : showingOriginal ? 'Original photograph' : perspective.trait;
-  const stageAdjustment = (sceneIllustration || perspective.standalone || perspective.effect === 'anableps') && !selectorOpen;
+  const stageAdjustment = !selectorOpen && Boolean(adjustment || secondary);
   const parameters = [
     { id: 'effect-adjustment', adjustment, value: parameter, select: setAdjustmentSelection },
     { id: 'background-adjustment', adjustment: secondary, value: secondaryValue, select: setSecondarySelection },

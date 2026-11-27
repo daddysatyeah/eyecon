@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type DragEvent } from 'react';
-import { BookOpen, Camera, Columns2, Download, Eye, ImagePlus, RotateCcw, Scan, Share2, SlidersHorizontal, SplitSquareHorizontal, Trash2, Upload } from 'lucide-react';
+import { BookOpen, Camera, Columns2, Download, Eye, ImagePlus, RotateCcw, Scan, Share2, SlidersHorizontal, SplitSquareHorizontal, Trash2, Upload, X } from 'lucide-react';
 import { asset, categories, perspectives } from '../library';
 import type { CategoryId, Perspective } from '../perspective-types';
 import { useMedia } from '../useMedia';
@@ -7,7 +7,7 @@ import type { Comparison, Frame } from '../vision/model';
 import { canApply, compatibilityLabels, studioCompatibility } from './compatibility';
 import { ExperienceDialog, LocalDivider, ModelAdjustment, PerspectiveNotes, PerspectiveRow } from './ExperienceControls';
 import { localFrameScene, openLocalRenderer } from './local-renderer';
-import { exportPhoto, readPhoto, type ExportStyle, type FileStyle, type StudioPhoto } from './studio-image';
+import { exportPhoto, readPhoto, studioFileAccept, studioFormatList, type ExportStyle, type FileStyle, type StudioPhoto } from './studio-image';
 
 function PhotoCanvas({ photo, frame, split, onSplit }: { photo: StudioPhoto; frame: Frame; split: number; onSplit: (value: number) => void }) {
   const boundary = useRef<HTMLDivElement>(null);
@@ -143,7 +143,8 @@ export function Studio({ cameraPhoto }: { cameraPhoto?: Blob }) {
   const [mode, setMode] = useState<Comparison>('split');
   const [split, setSplit] = useState(50);
   const [hold, setHold] = useState(false);
-  const [modal, setModal] = useState<'catalogue' | 'science' | 'export'>();
+  const [modal, setModal] = useState<'science' | 'export'>();
+  const [catalogueOpen, setCatalogueOpen] = useState(false);
   const [dragging, setDragging] = useState(false);
   const narrow = useMedia('(max-width: 760px), (max-height: 520px) and (orientation: landscape)');
   const dragDepth = useRef(0);
@@ -151,16 +152,22 @@ export function Studio({ cameraPhoto }: { cameraPhoto?: Blob }) {
   const camera = useRef<HTMLInputElement>(null);
   const current = useRef<StudioPhoto | undefined>(undefined);
   const generation = useRef(0);
+  const pendingImport = useRef<AbortController | undefined>(undefined);
+  const perspectivesButton = useRef<HTMLButtonElement>(null);
+  const closeCatalogueButton = useRef<HTMLButtonElement>(null);
   const compatible = studioCompatibility(item);
   const applies = canApply(item);
   const frame: Frame = { effect: applies ? item.effect : 'reference', comparison: applies && item.effect !== 'reference' ? mode : 'single',
     reveal: hold, split: split / 100, parameter, scene: localFrameScene };
 
   async function load(blob: Blob, name: string) {
+    pendingImport.current?.abort();
+    const controller = new AbortController();
+    pendingImport.current = controller;
     const id = ++generation.current;
     setBusy(true); setMessage('');
     try {
-      const next = await readPhoto(blob, name);
+      const next = await readPhoto(blob, name, controller.signal);
       if (id !== generation.current) { next.release(); return; }
       const previous = current.current;
       current.current = next;
@@ -168,13 +175,17 @@ export function Studio({ cameraPhoto }: { cameraPhoto?: Blob }) {
       previous?.release();
     } catch (error) {
       if (id === generation.current) setMessage(error instanceof Error ? error.message : 'The photograph could not be opened.');
-    } finally { if (id === generation.current) setBusy(false); }
+    } finally {
+      if (pendingImport.current === controller) pendingImport.current = undefined;
+      if (id === generation.current) setBusy(false);
+    }
   }
 
   useEffect(() => {
     if (cameraPhoto) void load(cameraPhoto, 'Camera capture.png');
     return () => {
       generation.current++;
+      pendingImport.current?.abort();
       current.current?.release();
       current.current = undefined;
     };
@@ -182,10 +193,20 @@ export function Studio({ cameraPhoto }: { cameraPhoto?: Blob }) {
 
   function remove() {
     generation.current++;
+    pendingImport.current?.abort();
     current.current?.release();
     current.current = undefined;
-    setPhoto(undefined); setBusy(false); setMessage(''); setHold(false);
+    setPhoto(undefined); setBusy(false); setMessage(''); setHold(false); setModal(undefined); setCatalogueOpen(false);
   }
+
+  function closeCatalogue() {
+    setCatalogueOpen(false);
+    requestAnimationFrame(() => perspectivesButton.current?.focus({ preventScroll: true }));
+  }
+
+  useEffect(() => {
+    if (catalogueOpen && !narrow) closeCatalogueButton.current?.focus({ preventScroll: true });
+  }, [catalogueOpen, narrow]);
   function select(selection: Perspective) {
     setItem(selection); setParameter(selection.adjustment?.initial ?? 0); setHold(false);
   }
@@ -204,24 +225,29 @@ export function Studio({ cameraPhoto }: { cameraPhoto?: Blob }) {
         onSelect={() => select(entry)} /></li>)}</ul>
     {applies && item.adjustment && <ModelAdjustment adjustment={item.adjustment} value={parameter} onChange={setParameter} />}
     {!applies && <div className="studio-compatibility"><p>{compatible.note}</p><a href={`#vision/${item.id}`}>Open in Explore</a></div>}
-    {narrow && <button className="primary-button" type="button" onClick={() => setModal(undefined)}>Back to photograph</button>}
+    {narrow && <button className="primary-button" type="button" onClick={closeCatalogue}>Back to photograph</button>}
   </>;
 
   return <main id="main-content" className={`studio-scene${photo ? ' studio-scene--editing' : ''}${dragging ? ' studio-scene--dragging' : ''}`}
     onDragOver={event => { if (event.dataTransfer.types.includes('Files')) event.preventDefault(); }}
     onDragEnter={event => { if (event.dataTransfer.types.includes('Files')) { event.preventDefault(); dragDepth.current++; setDragging(true); } }}
     onDragLeave={() => { if (--dragDepth.current <= 0) { dragDepth.current = 0; setDragging(false); } }} onDrop={drop}>
-    <input ref={file} type="file" accept="image/jpeg,image/png,image/webp,image/avif,image/heic,image/heif,.heic,.heif" hidden onChange={event => {
+    <input ref={file} type="file" accept={studioFileAccept} hidden onChange={event => {
       const selected = event.currentTarget.files?.[0]; event.currentTarget.value = ''; if (selected) void load(selected, selected.name);
     }} />
     <input ref={camera} type="file" accept="image/*" capture="environment" hidden onChange={event => {
       const selected = event.currentTarget.files?.[0]; event.currentTarget.value = ''; if (selected) void load(selected, selected.name);
     }} />
     {photo ? <>
-      <div className="studio-title"><h1 tabIndex={-1}>Studio<span>.</span></h1><p>{photo.name} <span>· {photo.width} × {photo.height}</span></p></div>
+      <div className="studio-title"><h1 tabIndex={-1}>Studio</h1><p>{photo.name} <span>· {photo.width} × {photo.height}</span></p></div>
       <div className="studio-editor">
         <PhotoCanvas photo={photo} frame={frame} split={split} onSplit={setSplit} />
-        {!narrow && <aside className="studio-selector glass"><h2>Perspectives</h2>{catalogue}</aside>}
+        {!narrow && catalogueOpen && <aside className="studio-selector glass" id="studio-perspectives" aria-labelledby="studio-perspectives-title"
+          onKeyDown={event => { if (event.key === 'Escape') closeCatalogue(); }}>
+          <div className="selector-heading"><h2 id="studio-perspectives-title">Perspectives</h2>
+            <button ref={closeCatalogueButton} className="selector-close" type="button" aria-label="Close perspective selector" onClick={closeCatalogue}><X size={18} /></button>
+          </div>{catalogue}
+        </aside>}
       </div>
       <div className="studio-toolbox">
         <div className="local-action-row glass studio-toolbar" role="group" aria-label="Studio comparison controls">
@@ -235,7 +261,9 @@ export function Studio({ cameraPhoto }: { cameraPhoto?: Blob }) {
           <button type="button" aria-label="Reset Studio controls" onClick={() => { setCategory('humans'); select(perspectives[0]); setMode('split'); setSplit(50); }}><RotateCcw size={16} aria-hidden="true" /></button>
         </div>
         <div className="local-action-row glass studio-toolbar">
-          {narrow && <button type="button" aria-label="Perspectives" onClick={() => setModal('catalogue')}><SlidersHorizontal size={17} aria-hidden="true" /></button>}
+          <button ref={perspectivesButton} type="button" aria-label="Perspectives" aria-expanded={catalogueOpen}
+            aria-controls={!narrow && catalogueOpen ? 'studio-perspectives' : undefined} aria-haspopup={narrow ? 'dialog' : undefined}
+            onClick={() => catalogueOpen ? closeCatalogue() : setCatalogueOpen(true)}><SlidersHorizontal size={17} aria-hidden="true" /></button>
           <button type="button" aria-label="Perspective information" onClick={() => setModal('science')}><BookOpen size={17} aria-hidden="true" /></button>
           <button type="button" aria-label="Replace photograph" onClick={() => file.current?.click()}><ImagePlus size={19} aria-hidden="true" /></button>
           {narrow && <button type="button" aria-label="Replace using camera" onClick={() => camera.current?.click()}><Camera size={18} aria-hidden="true" /></button>}
@@ -245,15 +273,16 @@ export function Studio({ cameraPhoto }: { cameraPhoto?: Blob }) {
       </div>
     </> : <div className="studio-intro">
       <div className="studio-intro-photo" aria-hidden="true"><img src={asset('central-lines-1280.webp')} alt="" /></div>
-      <div className="studio-intro-copy"><p className="eyebrow">EYECON. / Your photograph</p><h1 tabIndex={-1}>Studio<span>.</span></h1>
+      <div className="studio-intro-copy"><h1 tabIndex={-1}>Studio</h1>
         <p>Open a photograph you know well. Compare how supported visual models change its colour, detail or contrast.</p>
         <div className="local-action-row"><button type="button" className="primary-button" onClick={() => file.current?.click()}><Upload size={18} aria-hidden="true" /> Choose photograph</button>
           {narrow && <button type="button" className="experience-button glass" onClick={() => camera.current?.click()}><Camera size={18} aria-hidden="true" /> Camera</button>}</div>
         <p className="studio-privacy">{narrow ? 'Photos stay on this device.' : 'You can also drop a photo here. Photos stay on this device.'}</p>
+        <p className="studio-formats">{studioFormatList}</p>
       </div>
     </div>}
     {(busy || message) && <p className="studio-notice glass" role={message ? 'alert' : 'status'}>{message || 'Opening photograph…'}</p>}
-    {modal === 'catalogue' && <ExperienceDialog title="Studio perspectives" sheet onClose={() => setModal(undefined)}>{catalogue}</ExperienceDialog>}
+    {narrow && catalogueOpen && <ExperienceDialog title="Studio perspectives" sheet onClose={closeCatalogue}>{catalogue}</ExperienceDialog>}
     {modal === 'science' && <ExperienceDialog title={item.name} onClose={() => setModal(undefined)}><PerspectiveNotes perspective={item} note={compatible.note} /></ExperienceDialog>}
     {modal === 'export' && photo && <ExportDialog photo={photo} frame={frame} item={item} onClose={() => setModal(undefined)} />}
   </main>;

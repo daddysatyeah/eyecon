@@ -231,9 +231,12 @@ export function App() {
   const header = <header className="topbar">
     <div className="header-start">
       <div className="brand-lockup"><Brand onClick={() => navigate({ screen: 'home' })} />
-        {route.screen !== 'home' && <button ref={creatorCredit} className="creator-credit" type="button" onClick={() => setModal('creator')}>by SATYEAH</button>}
+        {route.screen === 'home' && <button ref={creatorCredit} className="creator-credit" type="button" onClick={() => setModal('creator')}>by SATYEAH</button>}
       </div>
-      {route.screen !== 'home' && <button className="header-location" type="button" onClick={() => navigate({ screen: 'explore' })}>Explore</button>}
+      {route.screen === 'vision' && <button className="header-location" type="button" onClick={() => navigate({ screen: 'explore' })}>Explore</button>}
+      {(route.screen === 'studio' || route.screen === 'live' || route.screen === 'beyond-sight') && <span className="header-location">
+        {route.screen === 'studio' ? 'Studio' : route.screen === 'live' ? 'Live Vision' : 'Beyond Sight'}
+      </span>}
     </div>
     <div className="header-end">
       {perspective && <IconButton label="Hide controls" onClick={() => setImmersed(true)}><Focus /></IconButton>}
@@ -254,7 +257,7 @@ export function App() {
     {route.screen === 'home' && <Home entering={entering} enter={enter} motion={!reducedMotion} />}
     {route.screen === 'explore' && <main className="gallery" id="main-content">
       <div className="gallery-heading">
-        <h1 tabIndex={-1}>Choose a <em>perspective.</em></h1>
+        <h1 tabIndex={-1}>Explore</h1>
       </div>
       <div className="gallery-grid">
         {categories.map(category => <button key={category.id} className={`category-card category-card--${category.id}`} type="button"
@@ -303,6 +306,7 @@ export function App() {
       <p><a href={`${import.meta.env.BASE_URL}licenses/manrope.txt`}>Manrope</a>, <a href={`${import.meta.env.BASE_URL}licenses/instrument-serif.txt`}>Instrument Serif</a> and <a href={`${import.meta.env.BASE_URL}licenses/space-mono.txt`}>Space Mono</a> use the SIL Open Font License. The interface uses <a href={`${import.meta.env.BASE_URL}licenses/lucide.txt`}>Lucide icons</a> under the ISC license.</p>
       <p>The mobile link uses Kazuhiko Arase’s <a href={`${import.meta.env.BASE_URL}licenses/qrcode-generator.txt`}>QR Code Generator</a> under the MIT license.</p>
       <p><a href={`${import.meta.env.BASE_URL}licenses/react.txt`}>React, React DOM and Scheduler</a> and the <a href={`${import.meta.env.BASE_URL}licenses/eyecon.txt`}>EYECON code</a> use the MIT license.</p>
+      <p>Studio uses <a href={`${import.meta.env.BASE_URL}licenses/studio-codecs.txt`}>libheif and TIFF decoder notices</a> for local format fallbacks.</p>
     </Modal>}
     {modal === 'creator' && <Modal eyebrow="Creator of EYECON" title="SATYEAH." onClose={() => {
       setModal(undefined);

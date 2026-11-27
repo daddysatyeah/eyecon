@@ -4,6 +4,7 @@ import { categories, perspectives } from '../src/library';
 test('every selector thumbnail decodes, stays aligned and preserves the accessible row name', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto('./#vision/typical');
+  await page.getByRole('button', { name: 'Perspectives', exact: true }).click();
   const selector = page.getByRole('complementary', { name: 'Perspectives' });
   const bytes = new Set<string>();
   for (const category of categories) {

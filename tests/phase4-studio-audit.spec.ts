@@ -27,6 +27,7 @@ test('Studio routes all 42 compatibility entries and preserves a 12 MP native ex
 
   const exportButton = page.getByRole('button', { name: 'Export or share' });
   const catalogue = page.locator('.studio-selector');
+  await page.getByRole('button', { name: 'Perspectives', exact: true }).click();
   const statuses: Record<string, number> = {};
   for (const category of categories) {
     await catalogue.getByRole('button', { name: category.name, exact: true }).click();

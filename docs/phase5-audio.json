@@ -1,0 +1,293 @@
+{
+  "browser": "159.0.8154.6",
+  "assets": [
+    {
+      "name": "market-bed",
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": 192.6,
+      "bytes": 3113208,
+      "integratedLUFS": -25,
+      "truePeakDbtp": -9.8,
+      "first30msPeakDbfs": -46.69,
+      "last30msPeakDbfs": null
+    },
+    {
+      "name": "market-accent",
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": 9,
+      "bytes": 83576,
+      "integratedLUFS": -25.9,
+      "truePeakDbtp": -10
+    },
+    {
+      "name": "village-bed",
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": 265,
+      "bytes": 4286871,
+      "integratedLUFS": -28.9,
+      "truePeakDbtp": -6.9,
+      "first30msPeakDbfs": -39.69,
+      "last30msPeakDbfs": -56.57
+    },
+    {
+      "name": "village-accent",
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": 10,
+      "bytes": 92607,
+      "integratedLUFS": -26.4,
+      "truePeakDbtp": -5.8
+    },
+    {
+      "name": "forest-bed",
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": 220,
+      "bytes": 3984127,
+      "integratedLUFS": -28.4,
+      "truePeakDbtp": -8.7,
+      "first30msPeakDbfs": null,
+      "last30msPeakDbfs": null
+    },
+    {
+      "name": "forest-creek",
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": 45.004966,
+      "bytes": 458727,
+      "integratedLUFS": -28.1,
+      "truePeakDbtp": -7.9
+    },
+    {
+      "name": "forest-steps",
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": 12,
+      "bytes": 122926,
+      "integratedLUFS": -29.2,
+      "truePeakDbtp": -9.3
+    },
+    {
+      "name": "ocean-bed",
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": 270,
+      "bytes": 4912060,
+      "integratedLUFS": -27,
+      "truePeakDbtp": -8.9,
+      "first30msPeakDbfs": -31.17,
+      "last30msPeakDbfs": -36.93
+    },
+    {
+      "name": "ocean-break",
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 1,
+      "duration": 14,
+      "bytes": 143612,
+      "integratedLUFS": -28,
+      "truePeakDbtp": -11.7
+    },
+    {
+      "name": "railway-bed",
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": 230,
+      "bytes": 3720728,
+      "integratedLUFS": -25.4,
+      "truePeakDbtp": -6.1,
+      "first30msPeakDbfs": -40.7,
+      "last30msPeakDbfs": -50.33
+    },
+    {
+      "name": "railway-accent",
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": 13,
+      "bytes": 120144,
+      "integratedLUFS": -26.1,
+      "truePeakDbtp": -13.1
+    },
+    {
+      "name": "monsoon-bed",
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": 240,
+      "bytes": 4355357,
+      "integratedLUFS": -27.3,
+      "truePeakDbtp": -7.3,
+      "first30msPeakDbfs": null,
+      "last30msPeakDbfs": -37.09
+    },
+    {
+      "name": "monsoon-thunder",
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": 24,
+      "bytes": 245114,
+      "integratedLUFS": -29.1,
+      "truePeakDbtp": -8.8
+    },
+    {
+      "name": "monsoon-thunder-distant",
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": 27,
+      "bytes": 275608,
+      "integratedLUFS": -31.1,
+      "truePeakDbtp": -8.7
+    },
+    {
+      "name": "city-bed",
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": 292,
+      "bytes": 4723180,
+      "integratedLUFS": -25.8,
+      "truePeakDbtp": -5.5,
+      "first30msPeakDbfs": -119.91,
+      "last30msPeakDbfs": -55.31
+    },
+    {
+      "name": "city-accent",
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": 9,
+      "bytes": 83475,
+      "integratedLUFS": -26.5,
+      "truePeakDbtp": -11.4
+    },
+    {
+      "name": "midnight-bed",
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": 220,
+      "bytes": 4002660,
+      "integratedLUFS": -29.1,
+      "truePeakDbtp": -16.3,
+      "first30msPeakDbfs": -35.72,
+      "last30msPeakDbfs": -48.65
+    },
+    {
+      "name": "midnight-owl",
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 1,
+      "duration": 11.004966,
+      "bytes": 113066,
+      "integratedLUFS": -31,
+      "truePeakDbtp": -16.4
+    }
+  ],
+  "position": [
+    {
+      "cue": "market-accent",
+      "x": -3,
+      "z": -2,
+      "duration": 9,
+      "leftVsRightDb": 4.47,
+      "oppositeLeftVsRightDb": -4.01,
+      "doubledDistanceRelativeDb": -5.36
+    },
+    {
+      "cue": "village-accent",
+      "x": 3,
+      "z": -2,
+      "duration": 10,
+      "leftVsRightDb": -5.87,
+      "oppositeLeftVsRightDb": null,
+      "doubledDistanceRelativeDb": -5.36
+    },
+    {
+      "cue": "forest-creek",
+      "x": -3,
+      "z": -3,
+      "duration": 45,
+      "leftVsRightDb": 6.76,
+      "oppositeLeftVsRightDb": null,
+      "doubledDistanceRelativeDb": -5.45
+    },
+    {
+      "cue": "forest-steps",
+      "x": 3,
+      "z": -2,
+      "duration": 12,
+      "leftVsRightDb": -14.09,
+      "oppositeLeftVsRightDb": 11.17,
+      "doubledDistanceRelativeDb": -5.36
+    },
+    {
+      "cue": "ocean-break",
+      "x": 2,
+      "z": -2,
+      "duration": 14,
+      "leftVsRightDb": -3.55,
+      "oppositeLeftVsRightDb": null,
+      "doubledDistanceRelativeDb": -5.2
+    },
+    {
+      "cue": "railway-accent",
+      "x": -4,
+      "z": -3,
+      "duration": 13,
+      "leftVsRightDb": 3.6,
+      "oppositeLeftVsRightDb": -3.08,
+      "doubledDistanceRelativeDb": -5.53
+    },
+    {
+      "cue": "monsoon-thunder",
+      "x": -3,
+      "z": -4,
+      "duration": 24,
+      "leftVsRightDb": 4.42,
+      "oppositeLeftVsRightDb": null,
+      "doubledDistanceRelativeDb": -5.53
+    },
+    {
+      "cue": "monsoon-thunder-distant",
+      "x": 3,
+      "z": -7,
+      "duration": 27,
+      "leftVsRightDb": -3.22,
+      "oppositeLeftVsRightDb": null,
+      "doubledDistanceRelativeDb": -5.69
+    },
+    {
+      "cue": "city-accent",
+      "x": -4,
+      "z": -2,
+      "duration": 9,
+      "leftVsRightDb": 2.7,
+      "oppositeLeftVsRightDb": -2.36,
+      "doubledDistanceRelativeDb": -5.47
+    },
+    {
+      "cue": "midnight-owl",
+      "x": 3,
+      "z": -5,
+      "duration": 11.01,
+      "leftVsRightDb": -1.82,
+      "oppositeLeftVsRightDb": null,
+      "doubledDistanceRelativeDb": -5.59
+    }
+  ]
+}

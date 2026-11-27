@@ -1,0 +1,917 @@
+{
+  "browser": "159.0.8154.6",
+  "coldLoadsWithWorkerBlocked": [
+    {
+      "profile": "desktop",
+      "cpu": 1,
+      "latency": 0,
+      "bytesPerSecond": -1,
+      "samples": [
+        {
+          "id": "before",
+          "domContentLoadedMs": 223.7,
+          "loadMs": 223.8,
+          "lcpMs": 828,
+          "navigationBytes": 1116,
+          "resourceBytes": 486939,
+          "blockingMs": 6,
+          "resources": [
+            {
+              "path": "/assets/index-5sbY4McD.js",
+              "transfer": 123635,
+              "encoded": 123335,
+              "kind": "script"
+            },
+            {
+              "path": "/assets/index-C-DiWwJm.css",
+              "transfer": 14376,
+              "encoded": 14076,
+              "kind": "link"
+            },
+            {
+              "path": "/media/hero-eye-2400.webp",
+              "transfer": 284544,
+              "encoded": 284244,
+              "kind": "img"
+            },
+            {
+              "path": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+              "transfer": 25136,
+              "encoded": 24836,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2",
+              "transfer": 16820,
+              "encoded": 16520,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2",
+              "transfer": 22428,
+              "encoded": 22128,
+              "kind": "css"
+            }
+          ]
+        },
+        {
+          "id": "after",
+          "domContentLoadedMs": 279.9,
+          "loadMs": 280.3,
+          "lcpMs": 552,
+          "navigationBytes": 964,
+          "resourceBytes": 466351,
+          "blockingMs": 0,
+          "resources": [
+            {
+              "path": "/assets/index-BHNzYsbc.js",
+              "transfer": 105853,
+              "encoded": 105553,
+              "kind": "script"
+            },
+            {
+              "path": "/assets/index-CgQMTgG7.css",
+              "transfer": 11570,
+              "encoded": 11270,
+              "kind": "link"
+            },
+            {
+              "path": "/media/hero-eye-2400.webp",
+              "transfer": 284544,
+              "encoded": 284244,
+              "kind": "img"
+            },
+            {
+              "path": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+              "transfer": 25136,
+              "encoded": 24836,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2",
+              "transfer": 16820,
+              "encoded": 16520,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2",
+              "transfer": 22428,
+              "encoded": 22128,
+              "kind": "css"
+            }
+          ]
+        },
+        {
+          "id": "after",
+          "domContentLoadedMs": 188.4,
+          "loadMs": 188.7,
+          "lcpMs": 436,
+          "navigationBytes": 964,
+          "resourceBytes": 466351,
+          "blockingMs": 0,
+          "resources": [
+            {
+              "path": "/assets/index-BHNzYsbc.js",
+              "transfer": 105853,
+              "encoded": 105553,
+              "kind": "script"
+            },
+            {
+              "path": "/assets/index-CgQMTgG7.css",
+              "transfer": 11570,
+              "encoded": 11270,
+              "kind": "link"
+            },
+            {
+              "path": "/media/hero-eye-2400.webp",
+              "transfer": 284544,
+              "encoded": 284244,
+              "kind": "img"
+            },
+            {
+              "path": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+              "transfer": 25136,
+              "encoded": 24836,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2",
+              "transfer": 16820,
+              "encoded": 16520,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2",
+              "transfer": 22428,
+              "encoded": 22128,
+              "kind": "css"
+            }
+          ]
+        },
+        {
+          "id": "before",
+          "domContentLoadedMs": 128.2,
+          "loadMs": 128.2,
+          "lcpMs": 380,
+          "navigationBytes": 1116,
+          "resourceBytes": 486939,
+          "blockingMs": 0,
+          "resources": [
+            {
+              "path": "/assets/index-5sbY4McD.js",
+              "transfer": 123635,
+              "encoded": 123335,
+              "kind": "script"
+            },
+            {
+              "path": "/assets/index-C-DiWwJm.css",
+              "transfer": 14376,
+              "encoded": 14076,
+              "kind": "link"
+            },
+            {
+              "path": "/media/hero-eye-2400.webp",
+              "transfer": 284544,
+              "encoded": 284244,
+              "kind": "img"
+            },
+            {
+              "path": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+              "transfer": 25136,
+              "encoded": 24836,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2",
+              "transfer": 16820,
+              "encoded": 16520,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2",
+              "transfer": 22428,
+              "encoded": 22128,
+              "kind": "css"
+            }
+          ]
+        },
+        {
+          "id": "before",
+          "domContentLoadedMs": 178.2,
+          "loadMs": 178.3,
+          "lcpMs": 476,
+          "navigationBytes": 1116,
+          "resourceBytes": 486939,
+          "blockingMs": 0,
+          "resources": [
+            {
+              "path": "/assets/index-5sbY4McD.js",
+              "transfer": 123635,
+              "encoded": 123335,
+              "kind": "script"
+            },
+            {
+              "path": "/assets/index-C-DiWwJm.css",
+              "transfer": 14376,
+              "encoded": 14076,
+              "kind": "link"
+            },
+            {
+              "path": "/media/hero-eye-2400.webp",
+              "transfer": 284544,
+              "encoded": 284244,
+              "kind": "img"
+            },
+            {
+              "path": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+              "transfer": 25136,
+              "encoded": 24836,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2",
+              "transfer": 16820,
+              "encoded": 16520,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2",
+              "transfer": 22428,
+              "encoded": 22128,
+              "kind": "css"
+            }
+          ]
+        },
+        {
+          "id": "after",
+          "domContentLoadedMs": 114.9,
+          "loadMs": 115.4,
+          "lcpMs": 360,
+          "navigationBytes": 964,
+          "resourceBytes": 466351,
+          "blockingMs": 0,
+          "resources": [
+            {
+              "path": "/assets/index-BHNzYsbc.js",
+              "transfer": 105853,
+              "encoded": 105553,
+              "kind": "script"
+            },
+            {
+              "path": "/assets/index-CgQMTgG7.css",
+              "transfer": 11570,
+              "encoded": 11270,
+              "kind": "link"
+            },
+            {
+              "path": "/media/hero-eye-2400.webp",
+              "transfer": 284544,
+              "encoded": 284244,
+              "kind": "img"
+            },
+            {
+              "path": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+              "transfer": 25136,
+              "encoded": 24836,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2",
+              "transfer": 16820,
+              "encoded": 16520,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2",
+              "transfer": 22428,
+              "encoded": 22128,
+              "kind": "css"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "mobile-shaped",
+      "cpu": 4,
+      "latency": 60,
+      "bytesPerSecond": 1250000,
+      "samples": [
+        {
+          "id": "before",
+          "domContentLoadedMs": 548.7,
+          "loadMs": 548.8,
+          "lcpMs": 912,
+          "navigationBytes": 1116,
+          "resourceBytes": 428811,
+          "blockingMs": 185,
+          "resources": [
+            {
+              "path": "/assets/index-5sbY4McD.js",
+              "transfer": 123635,
+              "encoded": 123335,
+              "kind": "script"
+            },
+            {
+              "path": "/assets/index-C-DiWwJm.css",
+              "transfer": 14376,
+              "encoded": 14076,
+              "kind": "link"
+            },
+            {
+              "path": "/media/hero-eye-mobile-900.webp",
+              "transfer": 226416,
+              "encoded": 226116,
+              "kind": "img"
+            },
+            {
+              "path": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+              "transfer": 25136,
+              "encoded": 24836,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2",
+              "transfer": 16820,
+              "encoded": 16520,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2",
+              "transfer": 22428,
+              "encoded": 22128,
+              "kind": "css"
+            }
+          ]
+        },
+        {
+          "id": "after",
+          "domContentLoadedMs": 524.7,
+          "loadMs": 525.3,
+          "lcpMs": 836,
+          "navigationBytes": 964,
+          "resourceBytes": 408223,
+          "blockingMs": 187,
+          "resources": [
+            {
+              "path": "/assets/index-BHNzYsbc.js",
+              "transfer": 105853,
+              "encoded": 105553,
+              "kind": "script"
+            },
+            {
+              "path": "/assets/index-CgQMTgG7.css",
+              "transfer": 11570,
+              "encoded": 11270,
+              "kind": "link"
+            },
+            {
+              "path": "/media/hero-eye-mobile-900.webp",
+              "transfer": 226416,
+              "encoded": 226116,
+              "kind": "img"
+            },
+            {
+              "path": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+              "transfer": 25136,
+              "encoded": 24836,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2",
+              "transfer": 16820,
+              "encoded": 16520,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2",
+              "transfer": 22428,
+              "encoded": 22128,
+              "kind": "css"
+            }
+          ]
+        },
+        {
+          "id": "after",
+          "domContentLoadedMs": 515,
+          "loadMs": 517.3,
+          "lcpMs": 772,
+          "navigationBytes": 964,
+          "resourceBytes": 408223,
+          "blockingMs": 211,
+          "resources": [
+            {
+              "path": "/assets/index-BHNzYsbc.js",
+              "transfer": 105853,
+              "encoded": 105553,
+              "kind": "script"
+            },
+            {
+              "path": "/assets/index-CgQMTgG7.css",
+              "transfer": 11570,
+              "encoded": 11270,
+              "kind": "link"
+            },
+            {
+              "path": "/media/hero-eye-mobile-900.webp",
+              "transfer": 226416,
+              "encoded": 226116,
+              "kind": "img"
+            },
+            {
+              "path": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+              "transfer": 25136,
+              "encoded": 24836,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2",
+              "transfer": 16820,
+              "encoded": 16520,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2",
+              "transfer": 22428,
+              "encoded": 22128,
+              "kind": "css"
+            }
+          ]
+        },
+        {
+          "id": "before",
+          "domContentLoadedMs": 531.8,
+          "loadMs": 531.8,
+          "lcpMs": 880,
+          "navigationBytes": 1116,
+          "resourceBytes": 428811,
+          "blockingMs": 140,
+          "resources": [
+            {
+              "path": "/assets/index-5sbY4McD.js",
+              "transfer": 123635,
+              "encoded": 123335,
+              "kind": "script"
+            },
+            {
+              "path": "/assets/index-C-DiWwJm.css",
+              "transfer": 14376,
+              "encoded": 14076,
+              "kind": "link"
+            },
+            {
+              "path": "/media/hero-eye-mobile-900.webp",
+              "transfer": 226416,
+              "encoded": 226116,
+              "kind": "img"
+            },
+            {
+              "path": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+              "transfer": 25136,
+              "encoded": 24836,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2",
+              "transfer": 16820,
+              "encoded": 16520,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2",
+              "transfer": 22428,
+              "encoded": 22128,
+              "kind": "css"
+            }
+          ]
+        },
+        {
+          "id": "before",
+          "domContentLoadedMs": 968.2,
+          "loadMs": 968.3,
+          "lcpMs": 1276,
+          "navigationBytes": 1116,
+          "resourceBytes": 428811,
+          "blockingMs": 190,
+          "resources": [
+            {
+              "path": "/assets/index-5sbY4McD.js",
+              "transfer": 123635,
+              "encoded": 123335,
+              "kind": "script"
+            },
+            {
+              "path": "/assets/index-C-DiWwJm.css",
+              "transfer": 14376,
+              "encoded": 14076,
+              "kind": "link"
+            },
+            {
+              "path": "/media/hero-eye-mobile-900.webp",
+              "transfer": 226416,
+              "encoded": 226116,
+              "kind": "img"
+            },
+            {
+              "path": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+              "transfer": 25136,
+              "encoded": 24836,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2",
+              "transfer": 16820,
+              "encoded": 16520,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2",
+              "transfer": 22428,
+              "encoded": 22128,
+              "kind": "css"
+            }
+          ]
+        },
+        {
+          "id": "after",
+          "domContentLoadedMs": 478.7,
+          "loadMs": 479.2,
+          "lcpMs": 748,
+          "navigationBytes": 964,
+          "resourceBytes": 408223,
+          "blockingMs": 87,
+          "resources": [
+            {
+              "path": "/assets/index-BHNzYsbc.js",
+              "transfer": 105853,
+              "encoded": 105553,
+              "kind": "script"
+            },
+            {
+              "path": "/assets/index-CgQMTgG7.css",
+              "transfer": 11570,
+              "encoded": 11270,
+              "kind": "link"
+            },
+            {
+              "path": "/media/hero-eye-mobile-900.webp",
+              "transfer": 226416,
+              "encoded": 226116,
+              "kind": "img"
+            },
+            {
+              "path": "/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+              "transfer": 25136,
+              "encoded": 24836,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2",
+              "transfer": 16820,
+              "encoded": 16520,
+              "kind": "css"
+            },
+            {
+              "path": "/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2",
+              "transfer": 22428,
+              "encoded": 22128,
+              "kind": "css"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "buildInventory": [
+    {
+      "entryScript": {
+        "bytes": 382096,
+        "gzipBytes": 123335
+      },
+      "files": {
+        "webmanifest": {
+          "files": 1,
+          "bytes": 451
+        },
+        "html": {
+          "files": 1,
+          "bytes": 816
+        },
+        "svg": {
+          "files": 1,
+          "bytes": 383
+        },
+        "js": {
+          "files": 8,
+          "bytes": 461569
+        },
+        "css": {
+          "files": 1,
+          "bytes": 47960
+        },
+        "woff2": {
+          "files": 8,
+          "bytes": 132100
+        },
+        "woff": {
+          "files": 3,
+          "bytes": 49912
+        },
+        "txt": {
+          "files": 8,
+          "bytes": 31863
+        },
+        "png": {
+          "files": 4,
+          "bytes": 181994
+        },
+        "webp": {
+          "files": 176,
+          "bytes": 127303808
+        },
+        "m4a": {
+          "files": 18,
+          "bytes": 34837046
+        }
+      }
+    },
+    {
+      "entryScript": {
+        "bytes": 330482,
+        "gzipBytes": 105553
+      },
+      "files": {
+        "webmanifest": {
+          "files": 1,
+          "bytes": 451
+        },
+        "html": {
+          "files": 1,
+          "bytes": 1399
+        },
+        "svg": {
+          "files": 1,
+          "bytes": 383
+        },
+        "js": {
+          "files": 12,
+          "bytes": 464449
+        },
+        "css": {
+          "files": 1,
+          "bytes": 46017
+        },
+        "woff2": {
+          "files": 9,
+          "bytes": 134652
+        },
+        "woff": {
+          "files": 3,
+          "bytes": 49912
+        },
+        "txt": {
+          "files": 10,
+          "bytes": 34027
+        },
+        "png": {
+          "files": 4,
+          "bytes": 181994
+        },
+        "webp": {
+          "files": 176,
+          "bytes": 127303808
+        },
+        "m4a": {
+          "files": 18,
+          "bytes": 34837046
+        }
+      }
+    }
+  ],
+  "sceneTransitions": {
+    "before": {
+      "start": {
+        "usedSize": 2215224,
+        "totalSize": 4718592,
+        "embedderHeapUsedSize": 2114240,
+        "backingStorageSize": 389692
+      },
+      "loops": [
+        {
+          "times": [
+            {
+              "id": "myopia",
+              "millis": 4071.33
+            },
+            {
+              "id": "domestic-dog",
+              "millis": 2064.58
+            },
+            {
+              "id": "eagle",
+              "millis": 973.74
+            },
+            {
+              "id": "triggerfish",
+              "millis": 1417.17
+            },
+            {
+              "id": "protanopia",
+              "millis": 871.18
+            }
+          ],
+          "heap": {
+            "usedSize": 5105584,
+            "totalSize": 6623232,
+            "embedderHeapUsedSize": 6653912,
+            "backingStorageSize": 427325
+          },
+          "textures": {
+            "texturesCreated": 6,
+            "texturesDeleted": 6
+          }
+        },
+        {
+          "times": [
+            {
+              "id": "myopia",
+              "millis": 311.39
+            },
+            {
+              "id": "domestic-dog",
+              "millis": 312.77
+            },
+            {
+              "id": "eagle",
+              "millis": 351.61
+            },
+            {
+              "id": "triggerfish",
+              "millis": 317.38
+            },
+            {
+              "id": "protanopia",
+              "millis": 300.16
+            }
+          ],
+          "heap": {
+            "usedSize": 5434492,
+            "totalSize": 7933952,
+            "embedderHeapUsedSize": 9511544,
+            "backingStorageSize": 427442
+          },
+          "textures": {
+            "texturesCreated": 12,
+            "texturesDeleted": 12
+          }
+        },
+        {
+          "times": [
+            {
+              "id": "myopia",
+              "millis": 317.99
+            },
+            {
+              "id": "domestic-dog",
+              "millis": 332.17
+            },
+            {
+              "id": "eagle",
+              "millis": 233.95
+            },
+            {
+              "id": "triggerfish",
+              "millis": 328.58
+            },
+            {
+              "id": "protanopia",
+              "millis": 270.39
+            }
+          ],
+          "heap": {
+            "usedSize": 6434896,
+            "totalSize": 8458240,
+            "embedderHeapUsedSize": 12250880,
+            "backingStorageSize": 427556
+          },
+          "textures": {
+            "texturesCreated": 18,
+            "texturesDeleted": 18
+          }
+        }
+      ]
+    },
+    "after": {
+      "start": {
+        "usedSize": 2643480,
+        "totalSize": 3932160,
+        "embedderHeapUsedSize": 1735040,
+        "backingStorageSize": 333363
+      },
+      "loops": [
+        {
+          "times": [
+            {
+              "id": "myopia",
+              "millis": 1064.52
+            },
+            {
+              "id": "domestic-dog",
+              "millis": 872.92
+            },
+            {
+              "id": "eagle",
+              "millis": 900.97
+            },
+            {
+              "id": "triggerfish",
+              "millis": 867.3
+            },
+            {
+              "id": "protanopia",
+              "millis": 841.41
+            }
+          ],
+          "heap": {
+            "usedSize": 5164348,
+            "totalSize": 8458240,
+            "embedderHeapUsedSize": 6485776,
+            "backingStorageSize": 422698
+          },
+          "textures": {
+            "texturesCreated": 6,
+            "texturesDeleted": 6
+          }
+        },
+        {
+          "times": [
+            {
+              "id": "myopia",
+              "millis": 389.71
+            },
+            {
+              "id": "domestic-dog",
+              "millis": 337.8
+            },
+            {
+              "id": "eagle",
+              "millis": 342.44
+            },
+            {
+              "id": "triggerfish",
+              "millis": 351.61
+            },
+            {
+              "id": "protanopia",
+              "millis": 445.02
+            }
+          ],
+          "heap": {
+            "usedSize": 5483768,
+            "totalSize": 6885376,
+            "embedderHeapUsedSize": 9372360,
+            "backingStorageSize": 430173
+          },
+          "textures": {
+            "texturesCreated": 12,
+            "texturesDeleted": 12
+          }
+        },
+        {
+          "times": [
+            {
+              "id": "myopia",
+              "millis": 272.96
+            },
+            {
+              "id": "domestic-dog",
+              "millis": 354.1
+            },
+            {
+              "id": "eagle",
+              "millis": 257.88
+            },
+            {
+              "id": "triggerfish",
+              "millis": 334.6
+            },
+            {
+              "id": "protanopia",
+              "millis": 346
+            }
+          ],
+          "heap": {
+            "usedSize": 6429516,
+            "totalSize": 8458240,
+            "embedderHeapUsedSize": 12191976,
+            "backingStorageSize": 430290
+          },
+          "textures": {
+            "texturesCreated": 18,
+            "texturesDeleted": 18
+          }
+        }
+      ]
+    }
+  }
+}

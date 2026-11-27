@@ -1,0 +1,2347 @@
+{
+  "version": "159.0.8154.6",
+  "results": [
+    {
+      "id": "desktop",
+      "name": "home",
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".brand > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".opening-kicker"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "h1"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "em"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "p"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".opening-credit"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".text-button"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 19
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "desktop",
+      "name": "explore",
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".category-card--humans > .category-index > span:nth-child(1)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--humans > .category-name"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--humans > .category-caption"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--animals > .category-index > span:nth-child(1)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--animals > .category-name"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--animals > .category-caption"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--birds > .category-index > span:nth-child(1)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--birds > .category-name"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--birds > .category-caption"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--fish > .category-index > span:nth-child(1)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--fish > .category-name"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--fish > .category-caption"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 19
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "desktop",
+      "name": "perspective",
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".brand > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".header-location"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".sim-context"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  ".sim-context > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  ".comparison-label--left"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".comparison-label--right"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "p"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "h1"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "span[aria-hidden=\"true\"]"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".original-button > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "#selector-heading"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".selector-tabs > button:nth-child(1)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".selector-tabs > button:nth-child(2)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".selector-tabs > button:nth-child(3)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".selector-tabs > button:nth-child(4)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(1) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(1) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"true\"] > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"true\"] > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(3) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(3) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(4) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(4) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(5) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(5) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(6) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(6) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(7) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(7) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(8) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(8) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(9) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(9) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "li:nth-child(10) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "nav > button:nth-child(1) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"page\"] > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button:nth-child(3) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button:nth-child(4) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "nav > button:nth-child(5) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 28
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "desktop",
+      "name": "perspective-information",
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [],
+        "rulesPassed": 16
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "desktop",
+      "name": "live",
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".phone-preview-name"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 21
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "desktop",
+      "name": "studio",
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".brand > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  ".header-location"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  ".eyebrow"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "h1"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "p:nth-child(3)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  ".studio-privacy"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "nav > button:nth-child(1) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button:nth-child(2) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button:nth-child(3) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"page\"] > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button:nth-child(5) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 18
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "desktop",
+      "name": "studio-active",
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  "nav > button:nth-child(1) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button:nth-child(2) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button:nth-child(3) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"page\"] > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button:nth-child(5) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 25
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "desktop",
+      "name": "studio-export",
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [],
+        "rulesPassed": 15
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "desktop",
+      "name": "beyond",
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".brand > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".header-location"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".eyebrow"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "h1"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "em"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".sound-tagline"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "p:nth-child(4)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".experience-button"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".sound-context"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "nav > button:nth-child(1) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button:nth-child(2) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button:nth-child(3) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button:nth-child(4) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"page\"] > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 19
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "desktop",
+      "name": "beyond-picker",
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  "#_r_0_"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(1) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(1) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(2) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(2) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"true\"] > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"true\"] > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(4) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(4) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(5) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(5) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(6) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(6) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(7) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(7) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(8) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(8) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 16
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "desktop",
+      "name": "beyond-guided",
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".brand > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".header-location"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".eyebrow"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "h1"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "p[aria-live=\"polite\"]"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".sound-guidance > button"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".sound-mode > button:nth-child(1)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".sound-mode > button:nth-child(2)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "nav > button:nth-child(1) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button:nth-child(2) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button:nth-child(3) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button:nth-child(4) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"page\"] > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 23
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "iphone",
+      "name": "home",
+      "geometry": {
+        "width": 393,
+        "height": 659,
+        "scrollWidth": 393,
+        "scrollHeight": 659,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".brand > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".opening-kicker"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "h1"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "em"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "p"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".opening-credit"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".text-button"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 19
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "iphone",
+      "name": "explore",
+      "geometry": {
+        "width": 393,
+        "height": 659,
+        "scrollWidth": 393,
+        "scrollHeight": 659,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".category-card--humans > .category-index > span:nth-child(1)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--humans > .category-name"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--humans > .category-caption"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--animals > .category-index > span:nth-child(1)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--animals > .category-name"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--animals > .category-caption"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--birds > .category-index > span:nth-child(1)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--birds > .category-name"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--birds > .category-caption"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--fish > .category-index > span:nth-child(1)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--fish > .category-name"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              },
+              {
+                "target": [
+                  ".category-card--fish > .category-caption"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 19
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "iphone",
+      "name": "perspective",
+      "geometry": {
+        "width": 393,
+        "height": 659,
+        "scrollWidth": 393,
+        "scrollHeight": 659,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".brand > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".sim-context"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  ".sim-context > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  ".comparison-label--left"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".comparison-label--right"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "p"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "h1"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "span[aria-hidden=\"true\"]"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".original-button > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".selector-trigger > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "nav > button:nth-child(1) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"page\"] > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+              },
+              {
+                "target": [
+                  "button:nth-child(3) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+              },
+              {
+                "target": [
+                  "nav > button:nth-child(4) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+              },
+              {
+                "target": [
+                  "button:nth-child(5) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 24
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "iphone",
+      "name": "perspective-information",
+      "geometry": {
+        "width": 393,
+        "height": 659,
+        "scrollWidth": 393,
+        "scrollHeight": 659,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [],
+        "rulesPassed": 17
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "iphone",
+      "name": "live",
+      "geometry": {
+        "width": 393,
+        "height": 659,
+        "scrollWidth": 393,
+        "scrollHeight": 659,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [],
+        "rulesPassed": 17
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "iphone",
+      "name": "live-active",
+      "geometry": {
+        "width": 393,
+        "height": 659,
+        "scrollWidth": 393,
+        "scrollHeight": 659,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  "h1"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "output"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".live-model > button:nth-child(1)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 20
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "iphone",
+      "name": "studio",
+      "geometry": {
+        "width": 393,
+        "height": 659,
+        "scrollWidth": 393,
+        "scrollHeight": 659,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".brand > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  ".eyebrow"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "h1"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "p:nth-child(3)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  ".experience-button"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  ".studio-privacy"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "nav > button:nth-child(1) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button:nth-child(2) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button:nth-child(3) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"page\"] > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button:nth-child(5) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 18
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "iphone",
+      "name": "studio-active",
+      "geometry": {
+        "width": 393,
+        "height": 659,
+        "scrollWidth": 393,
+        "scrollHeight": 659,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  "nav > button:nth-child(1) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button:nth-child(2) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button:nth-child(3) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"page\"] > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  "button:nth-child(5) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 21
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "iphone",
+      "name": "studio-export",
+      "geometry": {
+        "width": 393,
+        "height": 659,
+        "scrollWidth": 393,
+        "scrollHeight": 659,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [],
+        "rulesPassed": 15
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "iphone",
+      "name": "beyond",
+      "geometry": {
+        "width": 393,
+        "height": 659,
+        "scrollWidth": 393,
+        "scrollHeight": 659,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".brand > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".eyebrow"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "h1"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "em"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".sound-tagline"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "p:nth-child(4)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".experience-button"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".sound-context"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "nav > button:nth-child(1) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button:nth-child(2) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button:nth-child(3) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button:nth-child(4) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"page\"] > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 19
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "iphone",
+      "name": "beyond-picker",
+      "geometry": {
+        "width": 393,
+        "height": 659,
+        "scrollWidth": 393,
+        "scrollHeight": 659,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  "#_r_0_"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(1) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(1) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(2) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(2) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"true\"] > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"true\"] > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(4) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(4) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(5) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(5) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(6) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(6) > .perspective-row > .row-text > small"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              },
+              {
+                "target": [
+                  "li:nth-child(7) > .perspective-row > .row-text > strong"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 16
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "iphone",
+      "name": "beyond-guided",
+      "geometry": {
+        "width": 393,
+        "height": 659,
+        "scrollWidth": 393,
+        "scrollHeight": 659,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".brand > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".eyebrow"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "h1"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "p[aria-live=\"polite\"]"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".sound-guidance > button"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".sound-mode > button:nth-child(1)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  ".sound-mode > button:nth-child(2)"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": [
+                  "nav > button:nth-child(1) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+              },
+              {
+                "target": [
+                  "button:nth-child(2) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+              },
+              {
+                "target": [
+                  "button:nth-child(3) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+              },
+              {
+                "target": [
+                  "button:nth-child(4) > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+              },
+              {
+                "target": [
+                  "button[aria-current=\"page\"] > span"
+                ],
+                "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+              }
+            ]
+          }
+        ],
+        "rulesPassed": 23
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "compact",
+      "name": "home",
+      "geometry": {
+        "width": 320,
+        "height": 568,
+        "scrollWidth": 320,
+        "scrollHeight": 568,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "compact",
+      "name": "explore",
+      "geometry": {
+        "width": 320,
+        "height": 568,
+        "scrollWidth": 320,
+        "scrollHeight": 610,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "compact",
+      "name": "perspective",
+      "geometry": {
+        "width": 320,
+        "height": 568,
+        "scrollWidth": 320,
+        "scrollHeight": 568,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "compact",
+      "name": "live",
+      "geometry": {
+        "width": 320,
+        "height": 568,
+        "scrollWidth": 320,
+        "scrollHeight": 568,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "compact",
+      "name": "live-active",
+      "geometry": {
+        "width": 320,
+        "height": 568,
+        "scrollWidth": 320,
+        "scrollHeight": 568,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "compact",
+      "name": "studio",
+      "geometry": {
+        "width": 320,
+        "height": 568,
+        "scrollWidth": 320,
+        "scrollHeight": 568,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "compact",
+      "name": "studio-active",
+      "geometry": {
+        "width": 320,
+        "height": 568,
+        "scrollWidth": 320,
+        "scrollHeight": 568,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "compact",
+      "name": "beyond",
+      "geometry": {
+        "width": 320,
+        "height": 568,
+        "scrollWidth": 320,
+        "scrollHeight": 618,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "compact",
+      "name": "beyond-guided",
+      "geometry": {
+        "width": 320,
+        "height": 568,
+        "scrollWidth": 320,
+        "scrollHeight": 568,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "landscape",
+      "name": "home",
+      "geometry": {
+        "width": 852,
+        "height": 393,
+        "scrollWidth": 852,
+        "scrollHeight": 393,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "landscape",
+      "name": "explore",
+      "geometry": {
+        "width": 852,
+        "height": 393,
+        "scrollWidth": 852,
+        "scrollHeight": 393,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "landscape",
+      "name": "perspective",
+      "geometry": {
+        "width": 852,
+        "height": 393,
+        "scrollWidth": 852,
+        "scrollHeight": 393,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "landscape",
+      "name": "live",
+      "geometry": {
+        "width": 852,
+        "height": 393,
+        "scrollWidth": 852,
+        "scrollHeight": 393,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "landscape",
+      "name": "live-active",
+      "geometry": {
+        "width": 852,
+        "height": 393,
+        "scrollWidth": 852,
+        "scrollHeight": 393,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "landscape",
+      "name": "studio",
+      "geometry": {
+        "width": 852,
+        "height": 393,
+        "scrollWidth": 852,
+        "scrollHeight": 472,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "landscape",
+      "name": "studio-active",
+      "geometry": {
+        "width": 852,
+        "height": 393,
+        "scrollWidth": 852,
+        "scrollHeight": 393,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "landscape",
+      "name": "beyond",
+      "geometry": {
+        "width": 852,
+        "height": 393,
+        "scrollWidth": 852,
+        "scrollHeight": 403,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "landscape",
+      "name": "beyond-guided",
+      "geometry": {
+        "width": 852,
+        "height": 393,
+        "scrollWidth": 852,
+        "scrollHeight": 393,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "android",
+      "name": "home",
+      "geometry": {
+        "width": 412,
+        "height": 839,
+        "scrollWidth": 412,
+        "scrollHeight": 839,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "android",
+      "name": "explore",
+      "geometry": {
+        "width": 412,
+        "height": 839,
+        "scrollWidth": 412,
+        "scrollHeight": 839,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "android",
+      "name": "perspective",
+      "geometry": {
+        "width": 412,
+        "height": 839,
+        "scrollWidth": 412,
+        "scrollHeight": 839,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "android",
+      "name": "live",
+      "geometry": {
+        "width": 412,
+        "height": 839,
+        "scrollWidth": 412,
+        "scrollHeight": 839,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "android",
+      "name": "live-active",
+      "geometry": {
+        "width": 412,
+        "height": 839,
+        "scrollWidth": 412,
+        "scrollHeight": 839,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "android",
+      "name": "studio",
+      "geometry": {
+        "width": 412,
+        "height": 839,
+        "scrollWidth": 412,
+        "scrollHeight": 839,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "android",
+      "name": "studio-active",
+      "geometry": {
+        "width": 412,
+        "height": 839,
+        "scrollWidth": 412,
+        "scrollHeight": 839,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "android",
+      "name": "beyond",
+      "geometry": {
+        "width": 412,
+        "height": 839,
+        "scrollWidth": 412,
+        "scrollHeight": 839,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "android",
+      "name": "beyond-guided",
+      "geometry": {
+        "width": 412,
+        "height": 839,
+        "scrollWidth": 412,
+        "scrollHeight": 839,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "tablet",
+      "name": "home",
+      "geometry": {
+        "width": 810,
+        "height": 1080,
+        "scrollWidth": 810,
+        "scrollHeight": 1080,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "tablet",
+      "name": "explore",
+      "geometry": {
+        "width": 810,
+        "height": 1080,
+        "scrollWidth": 810,
+        "scrollHeight": 1080,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "tablet",
+      "name": "perspective",
+      "geometry": {
+        "width": 810,
+        "height": 1080,
+        "scrollWidth": 810,
+        "scrollHeight": 1080,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "tablet",
+      "name": "live",
+      "geometry": {
+        "width": 810,
+        "height": 1080,
+        "scrollWidth": 810,
+        "scrollHeight": 1080,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "tablet",
+      "name": "studio",
+      "geometry": {
+        "width": 810,
+        "height": 1080,
+        "scrollWidth": 810,
+        "scrollHeight": 1080,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "tablet",
+      "name": "studio-active",
+      "geometry": {
+        "width": 810,
+        "height": 1080,
+        "scrollWidth": 810,
+        "scrollHeight": 1080,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "tablet",
+      "name": "beyond",
+      "geometry": {
+        "width": 810,
+        "height": 1080,
+        "scrollWidth": 810,
+        "scrollHeight": 1080,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    },
+    {
+      "id": "tablet",
+      "name": "beyond-guided",
+      "geometry": {
+        "width": 810,
+        "height": 1080,
+        "scrollWidth": 810,
+        "scrollHeight": 1080,
+        "clippedMedia": [],
+        "small": [],
+        "blocked": []
+      },
+      "policyViolations": []
+    }
+  ]
+}

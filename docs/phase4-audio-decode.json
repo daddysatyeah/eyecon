@@ -1,0 +1,182 @@
+[
+  {
+    "file": "city-accent.m4a",
+    "durationSeconds": 9.0,
+    "bytes": 83475,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 1,
+    "sampleRate": 44100,
+    "decoded": true
+  },
+  {
+    "file": "city-bed.m4a",
+    "durationSeconds": 292.0,
+    "bytes": 4723180,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 2,
+    "sampleRate": 44100,
+    "decoded": true
+  },
+  {
+    "file": "forest-bed.m4a",
+    "durationSeconds": 220.0,
+    "bytes": 3984127,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 2,
+    "sampleRate": 48000,
+    "decoded": true
+  },
+  {
+    "file": "forest-creek.m4a",
+    "durationSeconds": 45.004966,
+    "bytes": 458727,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 1,
+    "sampleRate": 44100,
+    "decoded": true
+  },
+  {
+    "file": "forest-steps.m4a",
+    "durationSeconds": 12.0,
+    "bytes": 122926,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 1,
+    "sampleRate": 48000,
+    "decoded": true
+  },
+  {
+    "file": "market-accent.m4a",
+    "durationSeconds": 9.0,
+    "bytes": 83576,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 1,
+    "sampleRate": 44100,
+    "decoded": true
+  },
+  {
+    "file": "market-bed.m4a",
+    "durationSeconds": 192.6,
+    "bytes": 3113208,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 2,
+    "sampleRate": 44100,
+    "decoded": true
+  },
+  {
+    "file": "midnight-bed.m4a",
+    "durationSeconds": 220.0,
+    "bytes": 4002660,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 2,
+    "sampleRate": 48000,
+    "decoded": true
+  },
+  {
+    "file": "midnight-owl.m4a",
+    "durationSeconds": 11.004966,
+    "bytes": 113066,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 1,
+    "sampleRate": 44100,
+    "decoded": true
+  },
+  {
+    "file": "monsoon-bed.m4a",
+    "durationSeconds": 240.0,
+    "bytes": 4355357,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 2,
+    "sampleRate": 48000,
+    "decoded": true
+  },
+  {
+    "file": "monsoon-thunder-distant.m4a",
+    "durationSeconds": 27.0,
+    "bytes": 275608,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 1,
+    "sampleRate": 44100,
+    "decoded": true
+  },
+  {
+    "file": "monsoon-thunder.m4a",
+    "durationSeconds": 24.0,
+    "bytes": 245114,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 1,
+    "sampleRate": 44100,
+    "decoded": true
+  },
+  {
+    "file": "ocean-bed.m4a",
+    "durationSeconds": 270.0,
+    "bytes": 4912060,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 2,
+    "sampleRate": 48000,
+    "decoded": true
+  },
+  {
+    "file": "ocean-break.m4a",
+    "durationSeconds": 14.0,
+    "bytes": 143612,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 1,
+    "sampleRate": 48000,
+    "decoded": true
+  },
+  {
+    "file": "railway-accent.m4a",
+    "durationSeconds": 13.0,
+    "bytes": 120144,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 1,
+    "sampleRate": 44100,
+    "decoded": true
+  },
+  {
+    "file": "railway-bed.m4a",
+    "durationSeconds": 230.0,
+    "bytes": 3720728,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 2,
+    "sampleRate": 44100,
+    "decoded": true
+  },
+  {
+    "file": "village-accent.m4a",
+    "durationSeconds": 10.0,
+    "bytes": 92607,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 1,
+    "sampleRate": 44100,
+    "decoded": true
+  },
+  {
+    "file": "village-bed.m4a",
+    "durationSeconds": 265.0,
+    "bytes": 4286871,
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 2,
+    "sampleRate": 44100,
+    "decoded": true
+  }
+]

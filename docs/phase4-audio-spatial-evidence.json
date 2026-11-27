@@ -1,0 +1,50 @@
+{
+  "valid": true,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36",
+  "files": [
+    {
+      "filename": "city-accent.m4a",
+      "duration": 9,
+      "channels": 1,
+      "leftToRightDb": 1.935997293460954
+    },
+    {
+      "filename": "city-bed.m4a",
+      "duration": 292,
+      "channels": 2
+    },
+    {
+      "filename": "market-accent.m4a",
+      "duration": 9,
+      "channels": 1,
+      "leftToRightDb": 3.9764365526191616
+    },
+    {
+      "filename": "market-bed.m4a",
+      "duration": 192.54993197278912,
+      "channels": 2
+    },
+    {
+      "filename": "railway-accent.m4a",
+      "duration": 13,
+      "channels": 1,
+      "leftToRightDb": 3.52667301623061
+    },
+    {
+      "filename": "railway-bed.m4a",
+      "duration": 230,
+      "channels": 2
+    },
+    {
+      "filename": "village-accent.m4a",
+      "duration": 10,
+      "channels": 1,
+      "leftToRightDb": 6.2474205948193
+    },
+    {
+      "filename": "village-bed.m4a",
+      "duration": 265,
+      "channels": 2
+    }
+  ]
+}

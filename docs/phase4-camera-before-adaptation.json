@@ -1,0 +1,134 @@
+{
+  "fixture": "Chromium synthetic camera in 390 × 664 phone viewport on the Windows test host",
+  "results": [
+    {
+      "profile": "Direct3D11 Auto",
+      "version": "159.0.8154.6",
+      "engine": "WebGL2",
+      "firstReportedSampleMs": 3296,
+      "samples": [
+        {
+          "fps": 15,
+          "width": 752,
+          "height": 1280
+        },
+        {
+          "fps": 19,
+          "width": 752,
+          "height": 1280
+        },
+        {
+          "fps": 20,
+          "width": 752,
+          "height": 1280
+        },
+        {
+          "fps": 20,
+          "width": 752,
+          "height": 1280
+        },
+        {
+          "fps": 20,
+          "width": 752,
+          "height": 1280
+        }
+      ],
+      "medianFps": 20,
+      "adapter": "ANGLE (Intel, Intel(R) HD Graphics 620 (0x00005916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "camera": {
+        "width": 1920,
+        "height": 1080,
+        "frameRate": 20
+      },
+      "allocations": 1,
+      "updates": 126,
+      "released": true
+    },
+    {
+      "profile": "SwiftShader Auto",
+      "version": "159.0.8154.6",
+      "engine": "WebGL2",
+      "firstReportedSampleMs": 3907,
+      "samples": [
+        {
+          "fps": 2,
+          "width": 752,
+          "height": 1280
+        },
+        {
+          "fps": 2,
+          "width": 752,
+          "height": 1280
+        },
+        {
+          "fps": 1,
+          "width": 579,
+          "height": 986
+        },
+        {
+          "fps": 3,
+          "width": 579,
+          "height": 986
+        },
+        {
+          "fps": 1,
+          "width": 446,
+          "height": 759
+        }
+      ],
+      "medianFps": 2,
+      "adapter": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "camera": {
+        "width": 1920,
+        "height": 1080,
+        "frameRate": 20
+      },
+      "allocations": 1,
+      "updates": 16,
+      "released": true
+    },
+    {
+      "profile": "Forced Canvas Auto",
+      "version": "159.0.8154.6",
+      "engine": "Canvas 2D",
+      "firstReportedSampleMs": 4259,
+      "samples": [
+        {
+          "fps": 3,
+          "width": 306,
+          "height": 520
+        },
+        {
+          "fps": 4,
+          "width": 182,
+          "height": 308
+        },
+        {
+          "fps": 4,
+          "width": 140,
+          "height": 237
+        },
+        {
+          "fps": 4,
+          "width": 140,
+          "height": 237
+        },
+        {
+          "fps": 4,
+          "width": 134,
+          "height": 229
+        }
+      ],
+      "medianFps": 4,
+      "adapter": null,
+      "camera": {
+        "width": 1920,
+        "height": 1080,
+        "frameRate": 20
+      },
+      "allocations": 0,
+      "updates": 0,
+      "released": true
+    }
+  ]
+}

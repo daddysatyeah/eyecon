@@ -1,0 +1,2267 @@
+{
+  "catalogue": [
+    {
+      "id": "typical",
+      "category": "humans",
+      "name": "Typical vision",
+      "taxon": null,
+      "scene": "city",
+      "representation": "photographic reference",
+      "references": 1
+    },
+    {
+      "id": "protanopia",
+      "category": "humans",
+      "name": "Protanopia",
+      "taxon": null,
+      "scene": "city",
+      "representation": "visual model",
+      "references": 1
+    },
+    {
+      "id": "tritanopia",
+      "category": "humans",
+      "name": "Tritanopia",
+      "taxon": null,
+      "scene": "city",
+      "representation": "visual model",
+      "references": 1
+    },
+    {
+      "id": "astigmatism",
+      "category": "humans",
+      "name": "Astigmatism",
+      "taxon": null,
+      "scene": "city",
+      "representation": "visual model",
+      "references": 2
+    },
+    {
+      "id": "cataracts",
+      "category": "humans",
+      "name": "Cataracts",
+      "taxon": null,
+      "scene": "city",
+      "representation": "visual model",
+      "references": 2
+    },
+    {
+      "id": "myopia",
+      "category": "humans",
+      "name": "Myopia",
+      "taxon": null,
+      "scene": "street-depth",
+      "representation": "visual model",
+      "references": 2
+    },
+    {
+      "id": "hyperopia",
+      "category": "humans",
+      "name": "Hyperopia",
+      "taxon": null,
+      "scene": "street-depth",
+      "representation": "visual model",
+      "references": 2
+    },
+    {
+      "id": "achromatopsia",
+      "category": "humans",
+      "name": "Complete achromatopsia",
+      "taxon": null,
+      "scene": "field",
+      "representation": "illustrative transformation",
+      "references": 1
+    },
+    {
+      "id": "glaucoma",
+      "category": "humans",
+      "name": "Glaucoma",
+      "taxon": null,
+      "scene": "crossing-lights",
+      "representation": "illustrative transformation",
+      "references": 2
+    },
+    {
+      "id": "macular-degeneration",
+      "category": "humans",
+      "name": "Macular degeneration",
+      "taxon": null,
+      "scene": "central-lines",
+      "representation": "illustrative transformation",
+      "references": 2
+    },
+    {
+      "id": "diabetic-retinopathy",
+      "category": "humans",
+      "name": "Diabetic retinopathy",
+      "taxon": null,
+      "scene": "street-depth",
+      "representation": "illustrative transformation",
+      "references": 1
+    },
+    {
+      "id": "monocular-vision",
+      "category": "humans",
+      "name": "Monocular viewing",
+      "taxon": null,
+      "scene": "street-depth",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "domestic-dog",
+      "category": "animals",
+      "name": "Domestic dog",
+      "taxon": "Canis lupus familiaris",
+      "scene": "dog-colours",
+      "representation": "illustrative transformation",
+      "references": 2
+    },
+    {
+      "id": "domestic-cat",
+      "category": "animals",
+      "name": "Domestic cat",
+      "taxon": "Felis catus",
+      "scene": "field",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "horse",
+      "category": "animals",
+      "name": "Horse",
+      "taxon": "Equus caballus",
+      "scene": "horse-pasture",
+      "representation": "illustrative transformation",
+      "references": 1
+    },
+    {
+      "id": "chameleon",
+      "category": "animals",
+      "name": "Common chameleon",
+      "taxon": "Chamaeleo chamaeleon",
+      "scene": "chameleon-vegetation",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "pit-viper",
+      "category": "animals",
+      "name": "Western diamondback",
+      "taxon": "Crotalus atrox",
+      "scene": "desert-prey",
+      "representation": "authored or paired study",
+      "references": 4
+    },
+    {
+      "id": "dragonfly",
+      "category": "animals",
+      "name": "Tau emerald dragonfly",
+      "taxon": "Hemicordulia tau",
+      "scene": "canberra-reeds",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "jumping-spider",
+      "category": "animals",
+      "name": "Bold jumping spider",
+      "taxon": "Phidippus audax",
+      "scene": "field",
+      "representation": "illustrative transformation",
+      "references": 1
+    },
+    {
+      "id": "honeybee",
+      "category": "animals",
+      "name": "Western honeybee",
+      "taxon": "Apis mellifera",
+      "scene": "honeybee-visible",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "cuttlefish",
+      "category": "animals",
+      "name": "Common cuttlefish",
+      "taxon": "Sepia officinalis",
+      "scene": "seagrass-mediterranean",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "mantis-shrimp",
+      "category": "animals",
+      "name": "Mantis shrimp",
+      "taxon": "Haptosquilla trispinosa",
+      "scene": "flynn-reef",
+      "representation": "authored or paired study",
+      "references": 2
+    },
+    {
+      "id": "barn-owl",
+      "category": "birds",
+      "name": "American barn owl",
+      "taxon": "Tyto furcata pratincola",
+      "scene": "owl-prairie",
+      "representation": "illustrative transformation",
+      "references": 1
+    },
+    {
+      "id": "eagle",
+      "category": "birds",
+      "name": "Wedge-tailed eagle",
+      "taxon": "Aquila audax",
+      "scene": "eagle-terrain",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "woodcock",
+      "category": "birds",
+      "name": "Eurasian woodcock",
+      "taxon": "Scolopax rusticola",
+      "scene": "woodcock-litter",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "pigeon",
+      "category": "birds",
+      "name": "Rock pigeon",
+      "taxon": "Columba livia",
+      "scene": "street-depth",
+      "representation": "standalone study",
+      "references": 2
+    },
+    {
+      "id": "hummingbird",
+      "category": "birds",
+      "name": "Broad-tailed hummingbird",
+      "taxon": "Selasphorus platycercus",
+      "scene": "scarlet-gilia",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "starling",
+      "category": "birds",
+      "name": "European starling",
+      "taxon": "Sturnus vulgaris",
+      "scene": "horse-pasture",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "falcon",
+      "category": "birds",
+      "name": "Peregrine falcon",
+      "taxon": "Falco peregrinus",
+      "scene": "falcon-ridge",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "cormorant",
+      "category": "birds",
+      "name": "Great cormorant",
+      "taxon": "Phalacrocorax carbo sinensis",
+      "scene": "water",
+      "representation": "illustrative transformation",
+      "references": 1
+    },
+    {
+      "id": "oilbird",
+      "category": "birds",
+      "name": "Oilbird",
+      "taxon": "Steatornis caripensis",
+      "scene": "oilbird-cave",
+      "representation": "authored or paired study",
+      "references": 2
+    },
+    {
+      "id": "budgerigar",
+      "category": "birds",
+      "name": "Budgerigar",
+      "taxon": "Melopsittacus undulatus",
+      "scene": "budgerigar-range",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "four-eyed-fish",
+      "category": "fish",
+      "name": "Four-eyed fish",
+      "taxon": "Anableps anableps",
+      "scene": "water",
+      "representation": "illustrative transformation",
+      "references": 1
+    },
+    {
+      "id": "barreleye",
+      "category": "fish",
+      "name": "Barreleye",
+      "taxon": "Macropinna microstoma",
+      "scene": "deep-aleutian",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "goldfish",
+      "category": "fish",
+      "name": "Goldfish",
+      "taxon": "Carassius auratus",
+      "scene": "river",
+      "representation": "authored or paired study",
+      "references": 2
+    },
+    {
+      "id": "lanternfish",
+      "category": "fish",
+      "name": "Lanternfish",
+      "taxon": "Symbolophorus evermanni",
+      "scene": "deep-pacific",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "archerfish",
+      "category": "fish",
+      "name": "Sevenspot archerfish",
+      "taxon": "Toxotes chatareus",
+      "scene": "water",
+      "representation": "authored or paired study",
+      "references": 2
+    },
+    {
+      "id": "hammerhead",
+      "category": "fish",
+      "name": "Scalloped hammerhead",
+      "taxon": "Sphyrna lewini",
+      "scene": "open-water",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "triggerfish",
+      "category": "fish",
+      "name": "Picasso triggerfish",
+      "taxon": "Rhinecanthus aculeatus",
+      "scene": "hawaii-reef",
+      "representation": "authored or paired study",
+      "references": 1
+    },
+    {
+      "id": "loosejaw",
+      "category": "fish",
+      "name": "Stoplight loosejaw",
+      "taxon": "Malacosteus niger",
+      "scene": "deep-atlantic",
+      "representation": "authored or paired study",
+      "references": 2
+    },
+    {
+      "id": "cavefish",
+      "category": "fish",
+      "name": "Mexican cavefish · Pachón",
+      "taxon": "Astyanax mexicanus (Pachón population)",
+      "scene": "cavern",
+      "representation": "authored or paired study",
+      "references": 2
+    },
+    {
+      "id": "zebrafish",
+      "category": "fish",
+      "name": "Larval zebrafish",
+      "taxon": "Danio rerio (larvae)",
+      "scene": "assam-stream",
+      "representation": "authored or paired study",
+      "references": 1
+    }
+  ],
+  "wildlifePortraits": 30,
+  "recordings": [
+    "city-accent.m4a",
+    "city-bed.m4a",
+    "forest-bed.m4a",
+    "forest-creek.m4a",
+    "forest-steps.m4a",
+    "market-accent.m4a",
+    "market-bed.m4a",
+    "midnight-bed.m4a",
+    "midnight-owl.m4a",
+    "monsoon-bed.m4a",
+    "monsoon-thunder-distant.m4a",
+    "monsoon-thunder.m4a",
+    "ocean-bed.m4a",
+    "ocean-break.m4a",
+    "railway-accent.m4a",
+    "railway-bed.m4a",
+    "village-accent.m4a",
+    "village-bed.m4a"
+  ],
+  "urlCount": 153,
+  "checked": 149,
+  "findings": [
+    {
+      "url": "https://www.w3.org/TR/css-color-4/#predefined-sRGB-linear",
+      "uses": [
+        {
+          "label": "W3C · sRGB and linear light",
+          "scope": "typical"
+        }
+      ],
+      "status": 200,
+      "final": "https://www.w3.org/TR/css-color-4/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19834201/",
+      "uses": [
+        {
+          "label": "Machado, Oliveira & Fernandes (2009)",
+          "scope": "protanopia"
+        },
+        {
+          "label": "Machado, Oliveira & Fernandes (2009)",
+          "scope": "tritanopia"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/19834201/",
+      "result": "responded"
+    },
+    {
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors/types-refractive-errors",
+      "uses": [
+        {
+          "label": "National Eye Institute · Refractive errors",
+          "scope": "astigmatism"
+        },
+        {
+          "label": "National Eye Institute · Types of refractive errors",
+          "scope": "myopia"
+        },
+        {
+          "label": "National Eye Institute · Types of refractive errors",
+          "scope": "hyperopia"
+        }
+      ],
+      "status": 200,
+      "final": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors/types-refractive-errors",
+      "result": "responded"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3458847/",
+      "uses": [
+        {
+          "label": "Adaptive optics study of astigmatic blur",
+          "scope": "astigmatism"
+        }
+      ],
+      "status": 200,
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3458847/",
+      "result": "responded"
+    },
+    {
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts",
+      "uses": [
+        {
+          "label": "National Eye Institute · Cataracts",
+          "scope": "cataracts"
+        }
+      ],
+      "status": 200,
+      "final": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16565008/",
+      "uses": [
+        {
+          "label": "Study of retinal light scatter in cataracts",
+          "scope": "cataracts"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/16565008/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30193343/",
+      "uses": [
+        {
+          "label": "Cholewiak, Love & Banks · Defocus and accommodation",
+          "scope": "myopia"
+        },
+        {
+          "label": "Cholewiak, Love & Banks · Defocus and accommodation",
+          "scope": "hyperopia"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/30193343/",
+      "result": "responded"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1418/",
+      "uses": [
+        {
+          "label": "GeneReviews · Achromatopsia",
+          "scope": "achromatopsia"
+        }
+      ],
+      "status": 200,
+      "final": "https://www.ncbi.nlm.nih.gov/books/NBK1418/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23415421/",
+      "uses": [
+        {
+          "label": "Crabb et al. · How does glaucoma look?",
+          "scope": "glaucoma"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/23415421/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4206382/",
+      "uses": [
+        {
+          "label": "Hu et al. · Patient-reported symptoms",
+          "scope": "glaucoma"
+        }
+      ],
+      "status": 200,
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4206382/",
+      "result": "responded"
+    },
+    {
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration",
+      "uses": [
+        {
+          "label": "National Eye Institute · Age-related macular degeneration",
+          "scope": "macular-degeneration"
+        }
+      ],
+      "status": 200,
+      "final": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15228511/",
+      "uses": [
+        {
+          "label": "Crossland et al. · Fixation stability",
+          "scope": "macular-degeneration"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/15228511/",
+      "result": "responded"
+    },
+    {
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy",
+      "uses": [
+        {
+          "label": "National Eye Institute · Diabetic retinopathy",
+          "scope": "diabetic-retinopathy"
+        }
+      ],
+      "status": 200,
+      "final": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7790841/",
+      "uses": [
+        {
+          "label": "Durgin, Proffitt, Olson & Reinke · Disparity and pictorial depth cues",
+          "scope": "monocular-vision"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/7790841/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2487095/",
+      "uses": [
+        {
+          "label": "Neitz, Geist & Jacobs (1989)",
+          "scope": "domestic-dog"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/2487095/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23864600/",
+      "uses": [
+        {
+          "label": "Kasparson et al. · Colour cues and brightness (2013)",
+          "scope": "domestic-dog"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/23864600/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4643806/",
+      "uses": [
+        {
+          "label": "Banks et al. · Why do animal eyes have pupils of different shapes?",
+          "scope": "domestic-cat"
+        }
+      ],
+      "status": 200,
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4643806/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10505953/",
+      "uses": [
+        {
+          "label": "Harman et al. · Horse eye and retinal anatomy",
+          "scope": "horse"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/10505953/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26157161/",
+      "uses": [
+        {
+          "label": "Ketter Katz et al. · Eye movements are not truly independent",
+          "scope": "chameleon"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/26157161/",
+      "result": "responded"
+    },
+    {
+      "url": "https://doi.org/10.1038/nature08943",
+      "uses": [
+        {
+          "label": "Gracheva et al. · Molecular basis of infrared detection",
+          "scope": "pit-viper"
+        }
+      ],
+      "status": 200,
+      "final": "https://www.nature.com/articles/nature08943?error=cookies_not_supported&code=ba00f2ed-cff2-4eb1-869c-9b76c29ec94d",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24989331/",
+      "uses": [
+        {
+          "label": "Kohl et al. · Infrared sensory maps",
+          "scope": "pit-viper"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/24989331/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16788817/",
+      "uses": [
+        {
+          "label": "Ebert & Westhoff · Infrared sensitivity and orientation",
+          "scope": "pit-viper"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/16788817/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17690227/",
+      "uses": [
+        {
+          "label": "Bakken & Krochmal · Thermal optics and resolution",
+          "scope": "pit-viper"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/17690227/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6807275/",
+      "uses": [
+        {
+          "label": "Fabian et al. · Selective attention and prediction",
+          "scope": "dragonfly"
+        }
+      ],
+      "status": 200,
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6807275/",
+      "result": "responded"
+    },
+    {
+      "url": "https://par.nsf.gov/servlets/purl/10223169",
+      "uses": [
+        {
+          "label": "Winsor et al. · Secondary eyes direct attention",
+          "scope": "jumping-spider"
+        }
+      ],
+      "status": 200,
+      "final": "https://par.nsf.gov/servlets/purl/10223169",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23155394/",
+      "uses": [
+        {
+          "label": "Reser et al. · Honeybee colour discrimination",
+          "scope": "honeybee"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/23155394/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23430993/",
+      "uses": [
+        {
+          "label": "Cartron et al. · Polarization vision",
+          "scope": "cuttlefish"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/23430993/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24458639/",
+      "uses": [
+        {
+          "label": "Thoen et al. · A different form of colour vision",
+          "scope": "mantis-shrimp"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/24458639/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11744319/",
+      "uses": [
+        {
+          "label": "Wang et al. · Evidence for opponency",
+          "scope": "mantis-shrimp"
+        }
+      ],
+      "status": 200,
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11744319/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23220576/",
+      "uses": [
+        {
+          "label": "Orlowski, Harmening & Wagner (2012)",
+          "scope": "barn-owl"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/23220576/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4090282/",
+      "uses": [
+        {
+          "label": "Reymond · Spatial visual acuity of the eagle",
+          "scope": "eagle"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/4090282/",
+      "result": "responded"
+    },
+    {
+      "url": "https://doi.org/10.1007/BF00192728",
+      "uses": [
+        {
+          "label": "Martin · Visual fields of the woodcock",
+          "scope": "woodcock"
+        }
+      ],
+      "status": 200,
+      "final": "https://link.springer.com/article/10.1007/BF00192728?error=cookies_not_supported&code=2b892cdb-e535-4f67-8159-72e6e43587f1",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10667977/",
+      "uses": [
+        {
+          "label": "Troje & Frost · Head-bobbing and visual stabilization",
+          "scope": "pigeon"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/10667977/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19554318/",
+      "uses": [
+        {
+          "label": "Jiménez Ortega et al. · Stabilizing head movements",
+          "scope": "pigeon"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/19554318/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32541035/",
+      "uses": [
+        {
+          "label": "Stoddard et al. · Nonspectral colour vision in hummingbirds",
+          "scope": "hummingbird"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/32541035/",
+      "result": "responded"
+    },
+    {
+      "url": "https://doi.org/10.1007/BF00604174",
+      "uses": [
+        {
+          "label": "Martin · Visual fields and eye movements of the starling",
+          "scope": "starling"
+        }
+      ],
+      "status": 200,
+      "final": "https://link.springer.com/article/10.1007/BF00604174?error=cookies_not_supported&code=ba88a310-7851-48ed-b9fe-fe6cac3d7e9c",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11076739/",
+      "uses": [
+        {
+          "label": "Tucker et al. · Curved flight paths and viewing geometry",
+          "scope": "falcon"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/11076739/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12547938/",
+      "uses": [
+        {
+          "label": "Katzir & Howland · Rapid accommodation in cormorants",
+          "scope": "cormorant"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/12547938/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14740100/",
+      "uses": [
+        {
+          "label": "Martin et al. · The eyes of oilbirds",
+          "scope": "oilbird"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/14740100/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15051964/",
+      "uses": [
+        {
+          "label": "Rojas et al. · Photoreceptor properties",
+          "scope": "oilbird"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/15051964/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263199/",
+      "uses": [
+        {
+          "label": "Boström et al. · Rapid temporal vision in budgerigars",
+          "scope": "budgerigar"
+        }
+      ],
+      "status": 200,
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263199/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5394668/",
+      "uses": [
+        {
+          "label": "Perez et al. (2017) · Eye development",
+          "scope": "four-eyed-fish"
+        }
+      ],
+      "status": 200,
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5394668/",
+      "result": "responded"
+    },
+    {
+      "url": "https://doi.org/10.1643/CG-07-082",
+      "uses": [
+        {
+          "label": "Robison & Reisenbichler · Tubular eyes and transparent head",
+          "scope": "barreleye"
+        }
+      ],
+      "status": 200,
+      "final": "https://bioone.org/doi/abs/10.1643/CG-07-082",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8733152/",
+      "uses": [
+        {
+          "label": "Dörr & Neumeyer · Colour constancy",
+          "scope": "goldfish"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/8733152/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11085641/",
+      "uses": [
+        {
+          "label": "Limits of colour constancy",
+          "scope": "goldfish"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/11085641/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25766394/",
+      "uses": [
+        {
+          "label": "de Busserolles et al. · Spectral tuning in lanternfishes",
+          "scope": "lanternfish"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/25766394/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11011106/",
+      "uses": [
+        {
+          "label": "Timmermans & Vossen · Prey capture and refraction",
+          "scope": "archerfish"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/11011106/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11470501/",
+      "uses": [
+        {
+          "label": "Timmermans · Shooting behaviour",
+          "scope": "archerfish"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/11470501/",
+      "result": "responded"
+    },
+    {
+      "url": "https://www.hawaii.edu/fishlab/pubs/McComb%20et%20al.%202009.pdf",
+      "uses": [
+        {
+          "label": "McComb, Tricas & Kajiura · Enhanced visual fields",
+          "scope": "hammerhead"
+        }
+      ],
+      "status": 200,
+      "final": "https://www.hawaii.edu/fishlab/pubs/McComb%20et%20al.%202009.pdf",
+      "result": "responded"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9080752/",
+      "uses": [
+        {
+          "label": "Cheney et al. · Behavioural and anatomical acuity",
+          "scope": "triggerfish"
+        }
+      ],
+      "status": 200,
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9080752/",
+      "result": "responded"
+    },
+    {
+      "url": "https://www.nature.com/articles/30871",
+      "uses": [
+        {
+          "label": "Douglas et al. · Enhanced red sensitivity",
+          "scope": "loosejaw"
+        }
+      ],
+      "status": 200,
+      "final": "https://www.nature.com/articles/30871?error=cookies_not_supported&code=24b65751-7131-43a0-97de-b11f8ed7515c",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11079412/",
+      "uses": [
+        {
+          "label": "Douglas et al. · Retinal mechanisms",
+          "scope": "loosejaw"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/11079412/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20705469/",
+      "uses": [
+        {
+          "label": "Yoshizawa et al. · Vibration attraction behaviour",
+          "scope": "cavefish"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/20705469/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23270452/",
+      "uses": [
+        {
+          "label": "Yoshizawa et al. · Evolution of cavefish sensory traits",
+          "scope": "cavefish"
+        }
+      ],
+      "status": 203,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/23270452/",
+      "result": "responded"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7383236/",
+      "uses": [
+        {
+          "label": "Yoshimatsu et al. · UV cones and prey capture",
+          "scope": "zebrafish"
+        }
+      ],
+      "status": 200,
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7383236/",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_head_portrait_looking_up.jpg",
+      "uses": [
+        {
+          "label": "Golden Retriever head portrait looking up",
+          "scope": "domestic-dog portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_head_portrait_looking_up.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Young_Tabby_Cat_Portrait.jpg",
+      "uses": [
+        {
+          "label": "Young Tabby Cat Portrait",
+          "scope": "domestic-cat portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Young_Tabby_Cat_Portrait.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Chestnut_Arabian_mare_head.jpg",
+      "uses": [
+        {
+          "label": "Chestnut Arabian mare head",
+          "scope": "horse portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Chestnut_Arabian_mare_head.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://www.inaturalist.org/photos/612538240",
+      "uses": [
+        {
+          "label": "Common chameleon, iNaturalist photo 612538240",
+          "scope": "chameleon portrait"
+        }
+      ],
+      "status": 403,
+      "final": "https://www.inaturalist.org/photos/612538240",
+      "result": "requires verification"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Crotalus_atrox_diamantklapperschlange_kopf.jpg",
+      "uses": [
+        {
+          "label": "Crotalus atrox diamantklapperschlange kopf",
+          "scope": "pit-viper portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Crotalus_atrox_diamantklapperschlange_kopf.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Hemicordulia_tau_male_1.jpg",
+      "uses": [
+        {
+          "label": "Hemicordulia tau male 1",
+          "scope": "dragonfly portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Hemicordulia_tau_male_1.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Bold_Jumping_Spider,_Phidippus_audax_(49608332178).jpg",
+      "uses": [
+        {
+          "label": "Bold Jumping Spider, Phidippus audax",
+          "scope": "jumping-spider portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Bold_Jumping_Spider,_Phidippus_audax_(49608332178).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_Portrait.jpg",
+      "uses": [
+        {
+          "label": "Apis mellifera Portrait",
+          "scope": "honeybee portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_Portrait.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sepia_officinalis_(aquarium)_(cropped).jpg",
+      "uses": [
+        {
+          "label": "Sepia officinalis (aquarium) (cropped)",
+          "scope": "cuttlefish portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Sepia_officinalis_(aquarium)_(cropped).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://doi.org/10.1038/srep21744",
+      "uses": [
+        {
+          "label": "A shape-anisotropic reflective polarizer in a stomatopod crustacean, figure 1a",
+          "scope": "mantis-shrimp portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://www.nature.com/articles/srep21744?error=cookies_not_supported&code=ba1aa313-0d04-4fb5-a549-6a8964e56961",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Barn_Owl_Tyto_furcata_Carrizo_3.jpg",
+      "uses": [
+        {
+          "label": "Barn Owl, Tyto alba",
+          "scope": "barn-owl portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Barn_Owl_Tyto_furcata_Carrizo_3.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Aquila_audax_-Symbio_Wildlife_Park,_New_South_Wales,_Australia_-head-8a.jpg",
+      "uses": [
+        {
+          "label": "eagle (1)",
+          "scope": "eagle portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Aquila_audax_-Symbio_Wildlife_Park,_New_South_Wales,_Australia_-head-8a.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Eurasian_Woodcock_Scolopax_rusticola,_Hiltusentie,_Kuusamo,_Finland_395929021.jpg",
+      "uses": [
+        {
+          "label": "Eurasian Woodcock, Kuusamo, Finland",
+          "scope": "woodcock portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Eurasian_Woodcock_Scolopax_rusticola,_Hiltusentie,_Kuusamo,_Finland_395929021.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Columba_livia_(Madrid,_Spain)_001.jpg",
+      "uses": [
+        {
+          "label": "Columba livia (Madrid, Spain) 001",
+          "scope": "pigeon portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Columba_livia_(Madrid,_Spain)_001.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A_male_Broad-tailed_Hummingbird_visits_a_scarlet_gilia_flower_at_the_Rocky_Mountain_Biological_Laboratory.jpg",
+      "uses": [
+        {
+          "label": "A male Broad-tailed Hummingbird visits a scarlet gilia flower at the Rocky Mountain Biological Laboratory",
+          "scope": "hummingbird portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:A_male_Broad-tailed_Hummingbird_visits_a_scarlet_gilia_flower_at_the_Rocky_Mountain_Biological_Laboratory.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sturnus_vulgaris_-close_up-8.jpg",
+      "uses": [
+        {
+          "label": "Spotty",
+          "scope": "starling portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Sturnus_vulgaris_-close_up-8.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://www.inaturalist.org/photos/17316283",
+      "uses": [
+        {
+          "label": "Peregrine Falcon, iNaturalist photo 17316283",
+          "scope": "falcon portrait"
+        }
+      ],
+      "status": 403,
+      "final": "https://www.inaturalist.org/photos/17316283",
+      "result": "requires verification"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Phalacrocorax_carbo_sinensis_-_01.jpg",
+      "uses": [
+        {
+          "label": "Phalacrocorax carbo sinensis - 01",
+          "scope": "cormorant portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Phalacrocorax_carbo_sinensis_-_01.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Steatornis_caripensis_104822363.jpg",
+      "uses": [
+        {
+          "label": "Steatornis caripensis 104822363",
+          "scope": "oilbird portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Steatornis_caripensis_104822363.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Detail_shot_of_budgerigars_head.jpg",
+      "uses": [
+        {
+          "label": "Detail shot of budgerigars head",
+          "scope": "budgerigar portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Detail_shot_of_budgerigars_head.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Anableps_anableps_01.jpg",
+      "uses": [
+        {
+          "label": "Anableps anableps 01.jpg · Portrait crop",
+          "scope": "four-eyed-fish portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Anableps_anableps_01.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://repository.library.noaa.gov/view/noaa/16391",
+      "uses": [
+        {
+          "label": "Barreleye specimen · Survey Fishes, p. 68 · Portrait crop",
+          "scope": "barreleye portrait"
+        },
+        {
+          "label": "Shortnose loosejaw specimen · Survey Fishes, p. 101 · Portrait crop",
+          "scope": "loosejaw portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://repository.library.noaa.gov/view/noaa/16391",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Carassius_auratus_auratus_(goldfish)_1.jpg",
+      "uses": [
+        {
+          "label": "Carassius auratus auratus (goldfish) 1.jpg · Portrait crop",
+          "scope": "goldfish portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Carassius_auratus_auratus_(goldfish)_1.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://www.parasite-journal.org/articles/parasite/pdf/2018/01/parasite180123.pdf",
+      "uses": [
+        {
+          "label": "Evermann’s lanternfish · Parasite 25:58, Fig. 1A · Portrait crop",
+          "scope": "lanternfish portrait"
+        }
+      ],
+      "status": 403,
+      "final": "https://www.parasite-journal.org/articles/parasite/pdf/2018/01/parasite180123.pdf",
+      "result": "requires verification"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Toxotes_chatareus_4zz.jpg",
+      "uses": [
+        {
+          "label": "Toxotes chatareus 4zz.jpg · Portrait crop",
+          "scope": "archerfish portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Toxotes_chatareus_4zz.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/scalloped-hammerhead-shark",
+      "uses": [
+        {
+          "label": "Scalloped hammerhead shark · Portrait crop",
+          "scope": "hammerhead portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://www.fisheries.noaa.gov/species/scalloped-hammerhead-shark",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Picasso_Triggerfish_-_Rhinecanthus_aculeatus.jpg",
+      "uses": [
+        {
+          "label": "Picasso Triggerfish - Rhinecanthus aculeatus.jpg · Portrait crop",
+          "scope": "triggerfish portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Picasso_Triggerfish_-_Rhinecanthus_aculeatus.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://doi.org/10.3897/subtbiol.21.11046",
+      "uses": [
+        {
+          "label": "Live Pachón cavefish · Subterranean Biology 21, Fig. 2A · Portrait crop and contrast adjustment",
+          "scope": "cavefish portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://subtbiol.pensoft.net/articles.php?id=11046",
+      "result": "responded"
+    },
+    {
+      "url": "https://doi.org/10.3389/fphy.2021.678600",
+      "uses": [
+        {
+          "label": "Six-day-old zebrafish larva · Frontiers in Physics 9, Fig. 1B · Portrait crop",
+          "scope": "zebrafish portrait"
+        }
+      ],
+      "status": 200,
+      "final": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.678600/full",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Close_up_eye_(Unsplash).jpg",
+      "uses": [
+        {
+          "label": "Opening eye",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Close_up_eye_(Unsplash).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Iris_Macro,_Eye_close-up_(11622304153).jpg",
+      "uses": [
+        {
+          "label": "Human eye",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Iris_Macro,_Eye_close-up_(11622304153).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cat_Eye_Macro.jpg",
+      "uses": [
+        {
+          "label": "Cat eye",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Cat_Eye_Macro.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Eye_of_the_Bird.jpg",
+      "uses": [
+        {
+          "label": "Macaw eye",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Eye_of_the_Bird.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Fish_Eye_(23776771701).jpg",
+      "uses": [
+        {
+          "label": "Fish eye",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Fish_Eye_(23776771701).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Colorful_neon_street_signs_in_Kabukich%C5%8D,_Shinjuku,_Tokyo.jpg",
+      "uses": [
+        {
+          "label": "Tokyo street",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Colorful_neon_street_signs_in_Kabukich%C5%8D,_Shinjuku,_Tokyo.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Alles_bl%C3%BCt_-_Flickr_-_Lutz_Blohm.jpg",
+      "uses": [
+        {
+          "label": "Poppy field",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Alles_bl%C3%BCt_-_Flickr_-_Lutz_Blohm.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Enchanted_forest.jpg",
+      "uses": [
+        {
+          "label": "Black Forest",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Enchanted_forest.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Over_under.jpg",
+      "uses": [
+        {
+          "label": "Waterline",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Over_under.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://huggingface.co/datasets/prs-eth/ZuriPano",
+      "uses": [
+        {
+          "label": "Gubelstrasse street and LiDAR depth",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://huggingface.co/datasets/prs-eth/ZuriPano",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cloud_shadows_over_hills_in_Grasslands_National_Park.jpg",
+      "uses": [
+        {
+          "label": "Grasslands National Park",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Cloud_shadows_over_hills_in_Grasslands_National_Park.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Odle,_Puez,_Sella_and_Langkofel_groups_from_Seceda,_South_Tyrol.jpg",
+      "uses": [
+        {
+          "label": "Seceda, Dolomites",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Odle,_Puez,_Sella_and_Langkofel_groups_from_Seceda,_South_Tyrol.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Gesundes_Korallenriff_im_Roten_Meer_1.jpg",
+      "uses": [
+        {
+          "label": "Red Sea coral reef",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Gesundes_Korallenriff_im_Roten_Meer_1.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cenote_Dos_Ojos,_Yucat%C3%A1n,_M%C3%A9xico,_2025-12-23,_DD_41.jpg",
+      "uses": [
+        {
+          "label": "Cenote Dos Ojos",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Cenote_Dos_Ojos,_Yucat%C3%A1n,_M%C3%A9xico,_2025-12-23,_DD_41.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Drina_River_Starting_Point_Underwater_-_The_place_where_Piva_and_Tara_river_waters_meet.jpg",
+      "uses": [
+        {
+          "label": "Drina headwaters",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Drina_River_Starting_Point_Underwater_-_The_place_where_Piva_and_Tara_river_waters_meet.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Flor_de_Rudbeckia_con_patrones_UV_vistos_con_filtro_paso_de_banda.jpg",
+      "uses": [
+        {
+          "label": "Rudbeckia visible and UV bandpass",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Flor_de_Rudbeckia_con_patrones_UV_vistos_con_filtro_paso_de_banda.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A_colorful_place_in_playground.jpg",
+      "uses": [
+        {
+          "label": "A colorful place in playground",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:A_colorful_place_in_playground.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Abrolhos_Marine_National_ParkRobertoCostaPinto01.jpg",
+      "uses": [
+        {
+          "label": "Abrolhos Marine National Park",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Abrolhos_Marine_National_ParkRobertoCostaPinto01.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_(Ifremer_00378-48922_-_905).jpg",
+      "uses": [
+        {
+          "label": "Soleil à travers un paysage sous-marin de Bretagne",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_(Ifremer_00378-48922_-_905).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cir_Pass_Val_Gardena.jpg",
+      "uses": [
+        {
+          "label": "Cir Pass Val Gardena",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Cir_Pass_Val_Gardena.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Main_Concourse,_Grand_Central_Terminal,_August_30,_2024_-_001.jpg",
+      "uses": [
+        {
+          "label": "Main Concourse, Grand Central Terminal, August 30, 2024 – 001",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Main_Concourse,_Grand_Central_Terminal,_August_30,_2024_-_001.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_in_Tokyo_at_night_20140404131650_(27418131742).jpg",
+      "uses": [
+        {
+          "label": "Shibuya Crossing in Tokyo at night",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_in_Tokyo_at_night_20140404131650_(27418131742).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Lauterbrunnen_Valley_(50094290591).jpg",
+      "uses": [
+        {
+          "label": "Lauterbrunnen Valley",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Lauterbrunnen_Valley_(50094290591).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_B%C3%B6rnste,_Pfad_bei_Nacht_--_2021_--_2379.jpg",
+      "uses": [
+        {
+          "label": "Dülmen, Kirchspiel, Börnste, Pfad bei Nacht -- 2021 -- 2379.jpg",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_B%C3%B6rnste,_Pfad_bei_Nacht_--_2021_--_2379.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Amisk_Field.jpg",
+      "uses": [
+        {
+          "label": "Amisk Field",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Amisk_Field.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Camino_entre_helechos.jpg",
+      "uses": [
+        {
+          "label": "Camino entre helechos",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Camino_entre_helechos.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://npgallery.nps.gov/AssetDetail/efe22423-6a7b-45e3-90ec-c5e56cbdaf74/",
+      "uses": [
+        {
+          "label": "Close up of grass reeds growing out of water",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://npgallery.nps.gov/AssetDetail/efe22423-6a7b-45e3-90ec-c5e56cbdaf74/",
+      "result": "responded"
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive03-smelt/",
+      "uses": [
+        {
+          "label": "Deep-Sea Smelt",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive03-smelt/",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Dipodomys_deserti_18359939.jpg",
+      "uses": [
+        {
+          "label": "Desert kangaroo rat",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Dipodomys_deserti_18359939.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Big_Island_Reef_(24027309416).jpg",
+      "uses": [
+        {
+          "label": "Big Island Reef",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Big_Island_Reef_(24027309416).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-siphonophore/",
+      "uses": [
+        {
+          "label": "Siphonophore at 700 metres",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-siphonophore/",
+      "result": "responded"
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/multimedia/lacey-siphonophore/",
+      "uses": [
+        {
+          "label": "Lacey siphonophore at 901 metres",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://oceanexplorer.noaa.gov/multimedia/lacey-siphonophore/",
+      "result": "responded"
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2104-dives-dive20-media-siphonophore/",
+      "uses": [
+        {
+          "label": "Siphonophore at 700 metres",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2104-dives-dive20-media-siphonophore/",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Posidonia_oceanica_(L).jpg",
+      "uses": [
+        {
+          "label": "Posidonia meadow off La Ciotat",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Posidonia_oceanica_(L).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Great_barrier_reef.JPG",
+      "uses": [
+        {
+          "label": "Flynn Reef, Great Barrier Reef",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Great_barrier_reef.JPG",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4077_Reeds_and_reflection_in_water_Canberra_2000.jpg",
+      "uses": [
+        {
+          "label": "Reeds and reflection in water, Canberra",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4077_Reeds_and_reflection_in_water_Canberra_2000.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Scarlet_gilia_Ipomopsis_aggregata_flower_close.jpg",
+      "uses": [
+        {
+          "label": "Scarlet gilia flower close-up",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Scarlet_gilia_Ipomopsis_aggregata_flower_close.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cuevas_del_Guacharo.jpg",
+      "uses": [
+        {
+          "label": "Cuevas del Guácharo",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Cuevas_del_Guacharo.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Moss_and_forest_floor_(54896355461).jpg",
+      "uses": [
+        {
+          "label": "Moss and forest floor",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Moss_and_forest_floor_(54896355461).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Western_MacDonnell_Ranges_(33865534213).jpg",
+      "uses": [
+        {
+          "label": "Western MacDonnell Ranges",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Western_MacDonnell_Ranges_(33865534213).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://zenodo.org/records/6604547",
+      "uses": [
+        {
+          "label": "Zebrafish habitat, Khalihamari stream",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 403,
+      "final": "https://zenodo.org/records/6604547",
+      "result": "requires verification"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Dusk_on_the_Prairie_(13182374354).jpg",
+      "uses": [
+        {
+          "label": "Dusk on the Prairie",
+          "scope": "scene photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Dusk_on_the_Prairie_(13182374354).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/Calcuttan/sounds/185545/",
+      "uses": [
+        {
+          "label": "Hawkers of Calcutta",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/Calcuttan/sounds/185545/",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/Calcuttan/sounds/181026/",
+      "uses": [
+        {
+          "label": "College Street",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/Calcuttan/sounds/181026/",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/Lenguaverde/sounds/453005/",
+      "uses": [
+        {
+          "label": "Mumbai - Market",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/Lenguaverde/sounds/453005/",
+      "result": "responded"
+    },
+    {
+      "url": "https://vipulnigam.bandcamp.com/track/indian-sound-effects-uttar-pradesh-village-early-morning-cattle-goat-people-talking-at-a-distance",
+      "uses": [
+        {
+          "label": "Uttar Pradesh – Village Early Morning – Cattle, Goat, People Talking at a Distance",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://vipulnigam.bandcamp.com/track/indian-sound-effects-uttar-pradesh-village-early-morning-cattle-goat-people-talking-at-a-distance",
+      "result": "responded"
+    },
+    {
+      "url": "https://vipulnigam.bandcamp.com/album/esefex-india-village-uttar-pradesh",
+      "uses": [
+        {
+          "label": "recording collection",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://vipulnigam.bandcamp.com/album/esefex-india-village-uttar-pradesh",
+      "result": "responded"
+    },
+    {
+      "url": "https://vipulnigam.bandcamp.com/track/indian-sound-effects-uttar-pradesh-village-hand-pump",
+      "uses": [
+        {
+          "label": "Uttar Pradesh – Village – Hand Pump",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://vipulnigam.bandcamp.com/track/indian-sound-effects-uttar-pradesh-village-hand-pump",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/thma/sounds/797578/",
+      "uses": [
+        {
+          "label": "delhi station",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/thma/sounds/797578/",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/Alcappuccino/sounds/263639/",
+      "uses": [
+        {
+          "label": "India Train Ride (Train passing by, Voices, Whistle, sounds inside while riding, Train stopping)",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/Alcappuccino/sounds/263639/",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/Nielsvdb/sounds/465711/",
+      "uses": [
+        {
+          "label": "Chennai (India) Traffic Ambience 02",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/Nielsvdb/sounds/465711/",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/Nielsvdb/sounds/465712/",
+      "uses": [
+        {
+          "label": "Chennai (India) Traffic Ambience 01",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/Nielsvdb/sounds/465712/",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/KaleidacousticsAudio/sounds/627064/",
+      "uses": [
+        {
+          "label": "Ambiance_Forest (Birds, wind)",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/KaleidacousticsAudio/sounds/627064/",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Forest_lawn_creek.ogg",
+      "uses": [
+        {
+          "label": "Forest lawn creek",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Forest_lawn_creek.ogg",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/James.Keeble/sounds/419311/",
+      "uses": [
+        {
+          "label": "Woodland Footsteps (Stereo)",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/James.Keeble/sounds/419311/",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/YevgVerh/sounds/827527/",
+      "uses": [
+        {
+          "label": "Ocean_coast_01_092025_0659AM",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/YevgVerh/sounds/827527/",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/YevgVerh/sounds/827530/",
+      "uses": [
+        {
+          "label": "Ocean_coast_04_092025_0659AM",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/YevgVerh/sounds/827530/",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/Sagnik_Basu/sounds/398581/",
+      "uses": [
+        {
+          "label": "Rain On Fiber Roof at Night",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/Sagnik_Basu/sounds/398581/",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/rcrath/sounds/671465/",
+      "uses": [
+        {
+          "label": "1906141937 north Kolkata thunderstorm looped.flac",
+          "scope": "Beyond Sight recording or photograph"
+        },
+        {
+          "label": "1906141937 north Kolkata thunderstorm looped.flac",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/rcrath/sounds/671465/",
+      "result": "responded"
+    },
+    {
+      "url": "https://freesound.org/people/hdfreema/sounds/333221/",
+      "uses": [
+        {
+          "label": "Night Crickets Back Porch.aiff",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://freesound.org/people/hdfreema/sounds/333221/",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Barred_Owl_(Strix_varia)_(W1CDR0000351_BD27).ogg",
+      "uses": [
+        {
+          "label": "Barred Owl (Strix varia)",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Barred_Owl_(Strix_varia)_(W1CDR0000351_BD27).ogg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Eupen_(B),_Naturpark_Hohes_Venn-Eifel,_Getzbach_--_2021_--_6587.jpg",
+      "uses": [
+        {
+          "label": "Getzbach",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Eupen_(B),_Naturpark_Hohes_Venn-Eifel,_Getzbach_--_2021_--_6587.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cape_Hatteras_Ocean_and_Beach_(5d06d311-1dd8-b71c-07c1-6b410d6900bf).jpg",
+      "uses": [
+        {
+          "label": "Cape Hatteras Ocean and Beach",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Cape_Hatteras_Ocean_and_Beach_(5d06d311-1dd8-b71c-07c1-6b410d6900bf).jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:India_-_Kolkata_rainy_street_-_3797.jpg",
+      "uses": [
+        {
+          "label": "India – Kolkata rainy street – 3797",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:India_-_Kolkata_rainy_street_-_3797.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Bladen_Lake_Forest_-_Milky_Way_-_Meteor.jpg",
+      "uses": [
+        {
+          "label": "Bladen Lake Forest – Milky Way – Meteor",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Bladen_Lake_Forest_-_Milky_Way_-_Meteor.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:College_Street_-_Kolkata_7397.JPG",
+      "uses": [
+        {
+          "label": "College Street - Kolkata 7397",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:College_Street_-_Kolkata_7397.JPG",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:%E0%A4%97%E0%A4%BE%E0%A4%81%E0%A4%B5_%E0%A4%95%E0%A4%BE_%E0%A4%8F%E0%A4%95_%E0%A4%A6%E0%A5%83%E0%A4%B6%E0%A5%8D%E0%A4%AF.jpg",
+      "uses": [
+        {
+          "label": "गाँव का एक दृश्य",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:%E0%A4%97%E0%A4%BE%E0%A4%81%E0%A4%B5_%E0%A4%95%E0%A4%BE_%E0%A4%8F%E0%A4%95_%E0%A4%A6%E0%A5%83%E0%A4%B6%E0%A5%8D%E0%A4%AF.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Gomti_Express_on_Platform_12_of_New_Delhi,_India.jpg",
+      "uses": [
+        {
+          "label": "Gomti Express on Platform 12 of New Delhi, India",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Gomti_Express_on_Platform_12_of_New_Delhi,_India.jpg",
+      "result": "responded"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Autorickshaws_in_Chennai.jpg",
+      "uses": [
+        {
+          "label": "Autorickshaws in Chennai",
+          "scope": "Beyond Sight recording or photograph"
+        }
+      ],
+      "status": 200,
+      "final": "https://commons.wikimedia.org/wiki/File:Autorickshaws_in_Chennai.jpg",
+      "result": "responded"
+    }
+  ]
+}

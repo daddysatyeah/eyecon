@@ -1,0 +1,320 @@
+=== phase4-build.log ===
+
+> eyecon@0.2.0 build
+> npm run typecheck && vite build
+
+
+> eyecon@0.2.0 typecheck
+> tsc --noEmit
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 1602 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                 0.81 kB │ gzip:   0.45 kB
+dist/credits/phase4-photos-india.txt                            2.89 kB │ gzip:   1.40 kB
+dist/credits/phase4-audio-india.txt                             5.04 kB │ gzip:   1.99 kB
+dist/sw.js                                                      5.55 kB
+dist/credits/phase4-audio-nature.txt                            8.33 kB │ gzip:   3.26 kB
+dist/assets/manrope-vietnamese-wght-normal-usUDDRr7.woff2       8.52 kB
+dist/assets/manrope-greek-wght-normal-DL7QRZyv.woff2            9.44 kB
+dist/assets/space-mono-latin-400-normal-_3DlpgIW.woff          12.31 kB
+dist/assets/manrope-cyrillic-wght-normal-Dvxsihut.woff2        14.50 kB
+dist/assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2       15.12 kB
+dist/assets/space-mono-latin-400-normal-Rg4St2Dn.woff2         16.52 kB
+dist/assets/instrument-serif-latin-400-normal-BVbkICAY.woff    18.33 kB
+dist/assets/instrument-serif-latin-400-italic-u__WvvIK.woff    19.26 kB
+dist/assets/instrument-serif-latin-400-normal-DnYpCC2O.woff2   21.03 kB
+dist/assets/instrument-serif-latin-400-italic-DKMiL14s.woff2   22.12 kB
+dist/assets/manrope-latin-wght-normal-DHIcAJRg.woff2           24.83 kB
+dist/assets/index-C-DiWwJm.css                                 47.96 kB │ gzip:  14.17 kB
+dist/assets/arrow-up-right-BXYb8c8U.js                          0.26 kB │ gzip:   0.20 kB
+dist/assets/local-renderer-FAHdvo9y.js                          2.82 kB │ gzip:   1.47 kB
+dist/assets/ExperienceControls-DK_qsSXP.js                      3.00 kB │ gzip:   1.15 kB
+dist/assets/BeyondSight-DEezNpea.js                            15.13 kB │ gzip:   5.25 kB
+dist/assets/Studio-Cpm6u05J.js                                 16.79 kB │ gzip:   5.64 kB
+dist/assets/LiveVision-D2wzVW8S.js                             35.89 kB │ gzip:  12.61 kB
+dist/assets/index-5sbY4McD.js                                 382.09 kB │ gzip: 124.47 kB
+
+✓ built in 1.78s
+
+=== phase4-final-regression.log ===
+
+> eyecon@0.2.0 test
+> playwright test
+
+[WebServer] (node:21364) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 123 tests using 1 worker
+
+(node:10568) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok   1 tests\experience.spec.ts:11:1 › desktop entry zooms to the gallery, requests fullscreen and has a working exit (27.6s)
+  ok   2 tests\experience.spec.ts:30:1 › reduced motion and skip entry work when browser fullscreen is unavailable (979ms)
+  ok   3 tests\experience.spec.ts:45:1 › category controls open the appropriate scenes and preserve browser history (4.1s)
+  ok   4 tests\experience.spec.ts:74:1 › comparison is draggable, keyboard-operable, and uses a shared source (2.8s)
+  ok   5 tests\experience.spec.ts:108:1 › Canvas fallback draws distinct pixel results and restores the original (1.3s)
+  ok   6 tests\experience.spec.ts:138:1 › WebGL context loss switches the current view to the Canvas renderer (1.6s)
+  ok   7 tests\experience.spec.ts:153:1 › a missing depth map keeps the original photo and discloses the missing input (887ms)
+  ok   8 tests\experience.spec.ts:162:1 › scene cues stay on the illustrated side and the detailed study exposes a physical result (1.5s)
+  ok   9 tests\experience.spec.ts:195:3 › iPhone-sized touch emulation › portrait scene, bottom sheet, keyboard focus return and touch swipe (1.5s)
+  ok  10 tests\experience.spec.ts:230:3 › Android-sized touch emulation › landscape keeps the scene and sheet operable without horizontal overflow (1.5s)
+  ok  11 tests\final-explore.spec.ts:36:5 › WebGL2 › the desert cue preserves scene geometry and reverses when prey is cooler (1.7s)
+  ok  12 tests\final-explore.spec.ts:69:5 › WebGL2 › stripe contrast and equal spacing track the triggerfish study example (1.2s)
+  ok  13 tests\final-explore.spec.ts:36:5 › Canvas 2D › the desert cue preserves scene geometry and reverses when prey is cooler (1.3s)
+  ok  14 tests\final-explore.spec.ts:69:5 › Canvas 2D › stripe contrast and equal spacing track the triggerfish study example (1.5s)
+  ok  15 tests\final-explore.spec.ts:91:1 › a missing thermal mask leaves the original scene available (1.2s)
+  ok  16 tests\final-explore.spec.ts:99:1 › the pigeon motion study exposes hold and thrust without a misleading split (1.2s)
+  ok  17 tests\final-explore.spec.ts:109:1 › the archerfish ray starts at the displayed water boundary (1.7s)
+  ok  18 tests\library.spec.ts:92:1 › library includes 42 unique routes and four populated categories (269ms)
+  ok  19 tests\library.spec.ts:120:7 › WebGL2 › humans · Typical vision (1.8s)
+  ok  20 tests\library.spec.ts:120:7 › WebGL2 › humans · Protanopia (1.3s)
+  ok  21 tests\library.spec.ts:120:7 › WebGL2 › humans · Tritanopia (1.2s)
+  ok  22 tests\library.spec.ts:120:7 › WebGL2 › humans · Astigmatism (2.6s)
+  ok  23 tests\library.spec.ts:120:7 › WebGL2 › humans · Cataracts (874ms)
+  ok  24 tests\library.spec.ts:120:7 › WebGL2 › humans · Myopia (1.6s)
+  ok  25 tests\library.spec.ts:120:7 › WebGL2 › humans · Hyperopia (1.3s)
+  ok  26 tests\library.spec.ts:120:7 › WebGL2 › humans · Complete achromatopsia (1.2s)
+  ok  27 tests\library.spec.ts:120:7 › WebGL2 › humans · Glaucoma (1.8s)
+  ok  28 tests\library.spec.ts:120:7 › WebGL2 › humans · Macular degeneration (2.3s)
+  ok  29 tests\library.spec.ts:120:7 › WebGL2 › humans · Diabetic retinopathy (2.0s)
+  ok  30 tests\library.spec.ts:120:7 › WebGL2 › humans · Monocular viewing (1.4s)
+  ok  31 tests\library.spec.ts:120:7 › WebGL2 › animals · Domestic dog (1.4s)
+  ok  32 tests\library.spec.ts:120:7 › WebGL2 › animals · Domestic cat (1.6s)
+  ok  33 tests\library.spec.ts:120:7 › WebGL2 › animals · Horse (1.7s)
+  ok  34 tests\library.spec.ts:120:7 › WebGL2 › animals · Common chameleon (1.7s)
+  ok  35 tests\library.spec.ts:120:7 › WebGL2 › animals · Western diamondback (2.2s)
+  ok  36 tests\library.spec.ts:120:7 › WebGL2 › animals · Tau emerald dragonfly (2.2s)
+  ok  37 tests\library.spec.ts:120:7 › WebGL2 › animals · Bold jumping spider (3.2s)
+  ok  38 tests\library.spec.ts:120:7 › WebGL2 › animals · Western honeybee (3.4s)
+  ok  39 tests\library.spec.ts:120:7 › WebGL2 › animals · Common cuttlefish (4.1s)
+  ok  40 tests\library.spec.ts:120:7 › WebGL2 › animals · Mantis shrimp (3.7s)
+  ok  41 tests\library.spec.ts:120:7 › WebGL2 › birds · American barn owl (2.6s)
+  ok  42 tests\library.spec.ts:120:7 › WebGL2 › birds · Wedge-tailed eagle (2.3s)
+  ok  43 tests\library.spec.ts:120:7 › WebGL2 › birds · Eurasian woodcock (2.2s)
+  ok  44 tests\library.spec.ts:120:7 › WebGL2 › birds · Rock pigeon (2.0s)
+  ok  45 tests\library.spec.ts:120:7 › WebGL2 › birds · Broad-tailed hummingbird (1.7s)
+  ok  46 tests\library.spec.ts:120:7 › WebGL2 › birds · European starling (1.6s)
+  ok  47 tests\library.spec.ts:120:7 › WebGL2 › birds · Peregrine falcon (2.2s)
+  ok  48 tests\library.spec.ts:120:7 › WebGL2 › birds · Great cormorant (2.5s)
+  ok  49 tests\library.spec.ts:120:7 › WebGL2 › birds · Oilbird (2.7s)
+  ok  50 tests\library.spec.ts:120:7 › WebGL2 › birds · Budgerigar (2.6s)
+  ok  51 tests\library.spec.ts:120:7 › WebGL2 › fish · Four-eyed fish (2.9s)
+  ok  52 tests\library.spec.ts:120:7 › WebGL2 › fish · Barreleye (2.0s)
+  ok  53 tests\library.spec.ts:120:7 › WebGL2 › fish · Goldfish (2.1s)
+  ok  54 tests\library.spec.ts:120:7 › WebGL2 › fish · Lanternfish (2.4s)
+  ok  55 tests\library.spec.ts:120:7 › WebGL2 › fish · Sevenspot archerfish (2.4s)
+  ok  56 tests\library.spec.ts:120:7 › WebGL2 › fish · Scalloped hammerhead (2.2s)
+  ok  57 tests\library.spec.ts:120:7 › WebGL2 › fish · Picasso triggerfish (3.3s)
+  ok  58 tests\library.spec.ts:120:7 › WebGL2 › fish · Stoplight loosejaw (2.1s)
+  ok  59 tests\library.spec.ts:120:7 › WebGL2 › fish · Mexican cavefish · Pachón (2.5s)
+  ok  60 tests\library.spec.ts:120:7 › WebGL2 › fish · Larval zebrafish (1.9s)
+WebGL2 measured-depth region differences (near/far/unknown) [ '0.00', '22.68', '0.00' ] [ '43.77', '0.00', '0.00' ]
+  ok  61 tests\library.spec.ts:193:5 › WebGL2 › registered street depth exchanges near and far defocus and preserves invalid data (831ms)
+  ok  62 tests\library.spec.ts:213:5 › WebGL2 › scene changes reuse renderer resources and static frames settle (1.3s)
+  ok  63 tests\library.spec.ts:120:7 › Canvas 2D › humans · Typical vision (1.9s)
+  ok  64 tests\library.spec.ts:120:7 › Canvas 2D › humans · Protanopia (1.5s)
+  ok  65 tests\library.spec.ts:120:7 › Canvas 2D › humans · Tritanopia (1.5s)
+  ok  66 tests\library.spec.ts:120:7 › Canvas 2D › humans · Astigmatism (3.2s)
+  ok  67 tests\library.spec.ts:120:7 › Canvas 2D › humans · Cataracts (1.7s)
+  ok  68 tests\library.spec.ts:120:7 › Canvas 2D › humans · Myopia (3.1s)
+  ok  69 tests\library.spec.ts:120:7 › Canvas 2D › humans · Hyperopia (2.1s)
+  ok  70 tests\library.spec.ts:120:7 › Canvas 2D › humans · Complete achromatopsia (1.8s)
+  ok  71 tests\library.spec.ts:120:7 › Canvas 2D › humans · Glaucoma (2.5s)
+  ok  72 tests\library.spec.ts:120:7 › Canvas 2D › humans · Macular degeneration (2.7s)
+  ok  73 tests\library.spec.ts:120:7 › Canvas 2D › humans · Diabetic retinopathy (3.0s)
+  ok  74 tests\library.spec.ts:120:7 › Canvas 2D › humans · Monocular viewing (1.7s)
+  ok  75 tests\library.spec.ts:120:7 › Canvas 2D › animals · Domestic dog (1.9s)
+  ok  76 tests\library.spec.ts:120:7 › Canvas 2D › animals · Domestic cat (2.2s)
+  ok  77 tests\library.spec.ts:120:7 › Canvas 2D › animals · Horse (3.9s)
+  ok  78 tests\library.spec.ts:120:7 › Canvas 2D › animals · Common chameleon (1.7s)
+  ok  79 tests\library.spec.ts:120:7 › Canvas 2D › animals · Western diamondback (1.7s)
+  ok  80 tests\library.spec.ts:120:7 › Canvas 2D › animals · Tau emerald dragonfly (2.2s)
+  ok  81 tests\library.spec.ts:120:7 › Canvas 2D › animals · Bold jumping spider (4.2s)
+  ok  82 tests\library.spec.ts:120:7 › Canvas 2D › animals · Western honeybee (2.2s)
+  ok  83 tests\library.spec.ts:120:7 › Canvas 2D › animals · Common cuttlefish (2.1s)
+  ok  84 tests\library.spec.ts:120:7 › Canvas 2D › animals · Mantis shrimp (1.8s)
+  ok  85 tests\library.spec.ts:120:7 › Canvas 2D › birds · American barn owl (2.3s)
+  ok  86 tests\library.spec.ts:120:7 › Canvas 2D › birds · Wedge-tailed eagle (1.2s)
+  ok  87 tests\library.spec.ts:120:7 › Canvas 2D › birds · Eurasian woodcock (1.3s)
+  ok  88 tests\library.spec.ts:120:7 › Canvas 2D › birds · Rock pigeon (2.5s)
+  ok  89 tests\library.spec.ts:120:7 › Canvas 2D › birds · Broad-tailed hummingbird (1.3s)
+  ok  90 tests\library.spec.ts:120:7 › Canvas 2D › birds · European starling (1.3s)
+  ok  91 tests\library.spec.ts:120:7 › Canvas 2D › birds · Peregrine falcon (1.4s)
+  ok  92 tests\library.spec.ts:120:7 › Canvas 2D › birds · Great cormorant (2.2s)
+  ok  93 tests\library.spec.ts:120:7 › Canvas 2D › birds · Oilbird (1.3s)
+  ok  94 tests\library.spec.ts:120:7 › Canvas 2D › birds · Budgerigar (1.3s)
+  ok  95 tests\library.spec.ts:120:7 › Canvas 2D › fish · Four-eyed fish (1.8s)
+  ok  96 tests\library.spec.ts:120:7 › Canvas 2D › fish · Barreleye (1.3s)
+  ok  97 tests\library.spec.ts:120:7 › Canvas 2D › fish · Goldfish (1.3s)
+  ok  98 tests\library.spec.ts:120:7 › Canvas 2D › fish · Lanternfish (1.3s)
+  ok  99 tests\library.spec.ts:120:7 › Canvas 2D › fish · Sevenspot archerfish (1.2s)
+  ok 100 tests\library.spec.ts:120:7 › Canvas 2D › fish · Scalloped hammerhead (1.3s)
+  ok 101 tests\library.spec.ts:120:7 › Canvas 2D › fish · Picasso triggerfish (1.5s)
+  ok 102 tests\library.spec.ts:120:7 › Canvas 2D › fish · Stoplight loosejaw (1.3s)
+  ok 103 tests\library.spec.ts:120:7 › Canvas 2D › fish · Mexican cavefish · Pachón (1.3s)
+  ok 104 tests\library.spec.ts:120:7 › Canvas 2D › fish · Larval zebrafish (1.3s)
+Canvas 2D measured-depth region differences (near/far/unknown) [ '0.00', '38.02', '0.00' ] [ '17.20', '0.00', '0.00' ]
+  ok 105 tests\library.spec.ts:193:5 › Canvas 2D › registered street depth exchanges near and far defocus and preserves invalid data (989ms)
+  ok 106 tests\library.spec.ts:213:5 › Canvas 2D › scene changes reuse renderer resources and static frames settle (1.3s)
+  ok 107 tests\scene-illustrations.spec.ts:4:1 › every selector thumbnail decodes, stays aligned and preserves the accessible row name (6.8s)
+  ok 108 tests\scene-illustrations.spec.ts:37:1 › eagle compares identical scene detail under two sampling limits and keeps the lab study optional (1.6s)
+  ok 109 tests\scene-illustrations.spec.ts:66:1 › honeybee switches between the actual paired captures and masks the UV exposure during comparison (1.4s)
+  ok 110 tests\scene-illustrations.spec.ts:84:1 › portrait scene captions clear the title on compact screens (1.7s)
+  ok 111 tests\scene-optimization.spec.ts:9:1 › the same selected photo and measured map are reused on WebGL2 revisits (1.7s)
+  ok 112 tests\scene-optimization.spec.ts:37:1 › a slow decode from a previous route leaves the newly selected photograph active (1.3s)
+  ok 113 tests\scene-optimization.spec.ts:61:1 › WebGL2 can upload the decoded photo when ImageBitmap preparation fails (1.0s)
+(node:8852) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 114 tests\phase4.spec.ts:20:1 › desktop Live has local connection guidance and never opens a desktop camera (1.5s)
+Fake phone stream WebGL2 cadence: 19 rendered FPS
+  ok 115 tests\phase4.spec.ts:39:3 › camera input on a phone-sized viewport › Live starts only on request, renders measured frames, switches cameras and sends an original to Studio (6.9s)
+  ok 116 tests\phase4.spec.ts:76:3 › camera input on a phone-sized viewport › permission denial offers recovery and leaves comparison controls absent (1.3s)
+Fake phone stream Canvas cadence: 16 rendered FPS
+  ok 117 tests\phase4.spec.ts:85:3 › camera input on a phone-sized viewport › Canvas camera fallback still renders and releases its frame scheduler on backgrounding (2.6s)
+Throttled fixture automatic render edge: 986 px; manual render edge: 1920 px
+  ok 118 tests\phase4.spec.ts:107:3 › camera input on a phone-sized viewport › sustained slow delivery lowers automatic resolution and explicit targets reset the scale (5.9s)
+  x  119 tests\phase4.spec.ts:136:3 › camera input on a phone-sized viewport › landscape Live keeps an accessible exit and viewport fallback without a fullscreen API (10.8s)
+(node:20240) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 120 tests\phase4.spec.ts:148:1 › Studio keeps native export dimensions, supports both comparisons and exposes every catalogue state (6.1s)
+  ok 121 tests\phase4.spec.ts:188:1 › Studio decodes EXIF orientation and preserves an existing image after a corrupt import (1.4s)
+Decoded Canvas comparison export: {"width":3462,"height":1299,"original":[192,57,57,255],"changed":[95,88,56,255],"type":"image/png"}
+  ok 122 tests\phase4.spec.ts:201:1 › Studio exports a decodable capped two-panel PNG on Canvas and offers a share fallback (4.1s)
+  ok 123 tests\phase4.spec.ts:249:1 › Beyond Sight loads eight real environments on demand and releases audio on exit (7.1s)
+
+
+  1) tests\phase4.spec.ts:136:3 › camera input on a phone-sized viewport › landscape Live keeps an accessible exit and viewport fallback without a fullscreen API
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Browser fullscreen is unavailable. The camera fills the browser viewport.')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Browser fullscreen is unavailable. The camera fills the browser viewport.') with timeout 10000ms
+      - waiting for getByText('Browser fullscreen is unavailable. The camera fills the browser viewport.')
+
+
+      140 |     await page.getByRole('button', { name: 'Enter fullscreen' }).focus();
+      141 |     await page.keyboard.press('Enter');
+    > 142 |     await expect(page.getByText('Browser fullscreen is unavailable. The camera fills the browser viewport.')).toBeVisible();
+          |                                                                                                               ^
+      143 |     await page.getByRole('button', { name: 'Exit Live Vision' }).tap();
+      144 |     await expect(page).toHaveURL(/#explore$/);
+      145 |   });
+        at tests\phase4.spec.ts:142:111
+
+    Error Context: test-results\phase4-camera-input-on-a-p-a925d-ck-without-a-fullscreen-API\error-context.md
+
+  1 failed
+    tests\phase4.spec.ts:136:3 › camera input on a phone-sized viewport › landscape Live keeps an accessible exit and viewport fallback without a fullscreen API
+  122 passed (5.1m)
+
+=== phase4-final-followup.log ===
+
+> eyecon@0.2.0 test
+> playwright test tests/phase4.spec.ts tests/phase4-studio-audit.spec.ts --grep landscape Live|Studio routes
+
+[WebServer] (node:21316) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:15300) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Studio compatibility counts and high-resolution file handoff: {"statuses":{"Supported":5,"Requires registered depth":2,"Illustrative on personal images":6,"Explore demonstration":22,"Requires specialized imagery":7},"output":{"width":4032,"height":3024,"type":"image/png","name":"eyecon-protanopia.png"}}
+  ok 1 tests\phase4-studio-audit.spec.ts:4:1 › Studio routes all 42 compatibility entries and preserves a 12 MP native export (34.7s)
+(node:16108) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 tests\phase4.spec.ts:136:3 › camera input on a phone-sized viewport › landscape Live keeps an accessible exit and viewport fallback without a fullscreen API (2.0s)
+
+  2 passed (45.0s)
+
+=== phase4-live-final.log ===
+
+> eyecon@0.2.0 test
+> playwright test tests/phase4.spec.ts --grep desktop Live|camera input
+
+
+Running 6 tests using 1 worker
+
+(node:8040) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\phase4.spec.ts:20:1 › desktop Live has local connection guidance and never opens a desktop camera (1.6s)
+Fake phone stream WebGL2 cadence: 19 rendered FPS
+  ok 2 tests\phase4.spec.ts:39:3 › camera input on a phone-sized viewport › Live starts only on request, renders measured frames, switches cameras and sends an original to Studio (6.1s)
+  ok 3 tests\phase4.spec.ts:76:3 › camera input on a phone-sized viewport › permission denial offers recovery and leaves comparison controls absent (790ms)
+Fake phone stream Canvas cadence: 18 rendered FPS
+  ok 4 tests\phase4.spec.ts:85:3 › camera input on a phone-sized viewport › Canvas camera fallback still renders and releases its frame scheduler on backgrounding (2.1s)
+Throttled fixture automatic render edge: 986 px; manual render edge: 1920 px
+  ok 5 tests\phase4.spec.ts:107:3 › camera input on a phone-sized viewport › sustained slow delivery lowers automatic resolution and explicit targets reset the scale (5.1s)
+  ok 6 tests\phase4.spec.ts:145:3 › camera input on a phone-sized viewport › landscape Live keeps an accessible exit and viewport fallback without a fullscreen API (965ms)
+
+  6 passed (20.3s)
+
+=== phase4-audio-final.log ===
+
+> eyecon@0.2.0 test
+> playwright test tests/phase4.spec.ts --grep Beyond Sight
+
+
+Running 2 tests using 1 worker
+
+(node:3224) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\phase4.spec.ts:258:1 › Beyond Sight loads eight real environments on demand and releases audio on exit (12.5s)
+  ok 2 tests\phase4.spec.ts:322:1 › Beyond Sight plays and releases the recorded stereo bed without Web Audio (2.0s)
+
+  2 passed (19.3s)
+
+=== phase4-final-production.log ===
+Offline request failure: http://127.0.0.1:4183/eyecon/media/audio/ocean-bed.m4a net::ERR_ABORTED
+Offline request failure: http://127.0.0.1:4183/eyecon/media/audio/ocean-bed.m4a net::ERR_ABORTED
+Offline request failure: http://127.0.0.1:4183/eyecon/media/soundscapes/city-1920.webp net::ERR_FAILED
+Offline browser: Failed to load resource: net::ERR_FAILED
+Offline request failure: http://127.0.0.1:4183/eyecon/media/soundscapes/city-1920.webp net::ERR_FAILED
+Offline browser: Failed to load resource: net::ERR_FAILED
+Offline request failure: http://127.0.0.1:4183/eyecon/media/audio/city-bed.m4a net::ERR_FAILED
+Offline browser: Failed to load resource: net::ERR_FAILED
+{
+  chromium: '159.0.8154.6',
+  qr: 'Independent pixel decoder and clipboard passed',
+  offline: {
+    range: { status: 206, bytes: 32 },
+    cachedPublicEntries: 32,
+    unvisitedAudioError: true,
+    syntheticLive: true,
+    localOnlyRequests: true,
+    clearedMediaRetainedShell: true,
+    manifest: {
+      display: 'standalone',
+      scope: '/eyecon/',
+      start: '/eyecon/',
+      icons: [Array]
+    },
+    browserInstallabilityErrors: []
+  },
+  webkit: {
+    version: '27.2',
+    capabilities: {
+      camera: false,
+      videoCallback: false,
+      serviceWorker: true,
+      webAudio: false
+    },
+    studioExport: true,
+    soundNavigation: true,
+    aac: 'probably',
+    audioPlayback: 'Stereo fallback passed'
+  }
+}
+
+=== phase4-camera-performance-final.log ===
+{"profile":"Direct3D11 Auto","version":"159.0.8154.6","engine":"WebGL2","firstReportedSampleMs":3865,"reference":{"samples":[{"fps":18,"width":752,"height":1280},{"fps":13,"width":752,"height":1280},{"fps":17,"width":752,"height":1280},{"fps":20,"width":752,"height":1280},{"fps":20,"width":752,"height":1280}],"medianFps":18},"protanopia":{"samples":[{"fps":18,"width":752,"height":1280},{"fps":18,"width":752,"height":1280},{"fps":17,"width":752,"height":1280},{"fps":17,"width":752,"height":1280},{"fps":19,"width":752,"height":1280}],"medianFps":18},"adapter":"ANGLE (Intel, Intel(R) HD Graphics 620 (0x00005916) Direct3D11 vs_5_0 ps_5_0, D3D11)","camera":{"width":1280,"height":720,"frameRate":20},"allocationSizes":[[1280,720]],"updates":252,"released":true}
+{"profile":"SwiftShader Auto","version":"159.0.8154.6","engine":"WebGL2","firstReportedSampleMs":4101,"reference":{"samples":[{"fps":1,"width":752,"height":1280},{"fps":2,"width":579,"height":986},{"fps":4,"width":579,"height":986},{"fps":2,"width":446,"height":759},{"fps":5,"width":343,"height":584}],"medianFps":2},"protanopia":{"samples":[{"fps":3,"width":331,"height":563},{"fps":7,"width":331,"height":563},{"fps":6,"width":331,"height":563},{"fps":7,"width":331,"height":563},{"fps":7,"width":331,"height":563}],"medianFps":7},"adapter":"ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)","camera":{"width":640,"height":360,"frameRate":20},"allocationSizes":[[1280,720],[960,540],[640,360]],"updates":84,"released":true}
+{"profile":"Forced Canvas Auto","version":"159.0.8154.6","engine":"Canvas 2D","firstReportedSampleMs":3692,"reference":{"samples":[{"fps":10,"width":306,"height":520},{"fps":11,"width":236,"height":400},{"fps":12,"width":236,"height":400},{"fps":14,"width":182,"height":308},{"fps":19,"width":182,"height":308}],"medianFps":12},"protanopia":{"samples":[{"fps":10,"width":140,"height":237},{"fps":10,"width":134,"height":229},{"fps":16,"width":134,"height":229},{"fps":16,"width":134,"height":229},{"fps":17,"width":134,"height":229}],"medianFps":16},"adapter":null,"camera":{"width":640,"height":360,"frameRate":20},"allocationSizes":[],"updates":0,"released":true}

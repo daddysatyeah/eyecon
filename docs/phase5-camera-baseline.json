@@ -1,0 +1,381 @@
+{
+  "fixture": "FFmpeg testsrc2, yuv420p Y4M, 1280 × 720, 60 FPS, 120 frames",
+  "host": "Windows Chromium, iPhone 15 viewport, no physical camera",
+  "results": [
+    {
+      "id": "intel-30",
+      "version": "159.0.8154.6",
+      "workload": "Protanopia",
+      "durationSeconds": 15.03,
+      "settings": {
+        "resolution": "720",
+        "rate": "30"
+      },
+      "elapsed": 15.02890000000596,
+      "dimensions": [
+        763,
+        1280
+      ],
+      "adapter": "ANGLE (Intel, Intel(R) HD Graphics 620 (0x00005916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "constraints": {
+        "width": {
+          "ideal": 1280
+        },
+        "height": {
+          "ideal": 720
+        },
+        "frameRate": {
+          "ideal": 30,
+          "max": 60
+        },
+        "facingMode": {
+          "ideal": "environment"
+        }
+      },
+      "delivered": {
+        "width": 1280,
+        "height": 720,
+        "frameRate": 30
+      },
+      "sizes": [
+        [
+          1280,
+          720
+        ]
+      ],
+      "framebuffers": 0,
+      "playbackQuality": {},
+      "observedFrames": 449,
+      "observedFPS": 29.88,
+      "renderedFrames": 368,
+      "renderedFPS": 24.49,
+      "observedWithoutRender": 81,
+      "contextEnded": true,
+      "heap": [
+        {
+          "seconds": 0,
+          "usedSize": 4536580,
+          "totalSize": 8458240,
+          "embedderHeapUsedSize": 4510712,
+          "backingStorageSize": 443771
+        },
+        {
+          "seconds": 7,
+          "usedSize": 4995776,
+          "totalSize": 8458240,
+          "embedderHeapUsedSize": 5076824,
+          "backingStorageSize": 443771
+        },
+        {
+          "seconds": 15,
+          "usedSize": 5526572,
+          "totalSize": 8720384,
+          "embedderHeapUsedSize": 5689824,
+          "backingStorageSize": 443771
+        }
+      ],
+      "drawIntervalMs": {
+        "p10": 30.8,
+        "p50": 32.3,
+        "p95": 63.3
+      },
+      "callbackSubmissionMs": {
+        "p10": 0.6,
+        "p50": 0.8,
+        "p95": 1.2
+      },
+      "captureSubmissionMs": {
+        "p10": 1.3,
+        "p50": 1.7,
+        "p95": 15.3
+      },
+      "videoUploadCallMs": {
+        "p10": 0.6,
+        "p50": 0.7,
+        "p95": 1.1
+      },
+      "uploadCount": 395
+    },
+    {
+      "id": "intel-60",
+      "version": "159.0.8154.6",
+      "workload": "Protanopia",
+      "durationSeconds": 45.04,
+      "settings": {
+        "resolution": "720",
+        "rate": "60"
+      },
+      "elapsed": 45.03839999999851,
+      "dimensions": [
+        763,
+        1280
+      ],
+      "adapter": "ANGLE (Intel, Intel(R) HD Graphics 620 (0x00005916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "constraints": {
+        "width": {
+          "ideal": 1280
+        },
+        "height": {
+          "ideal": 720
+        },
+        "frameRate": {
+          "ideal": 60,
+          "max": 60
+        },
+        "facingMode": {
+          "ideal": "environment"
+        }
+      },
+      "delivered": {
+        "width": 1280,
+        "height": 720,
+        "frameRate": 60
+      },
+      "sizes": [
+        [
+          1280,
+          720
+        ]
+      ],
+      "framebuffers": 0,
+      "playbackQuality": {},
+      "observedFrames": 2363,
+      "observedFPS": 52.47,
+      "renderedFrames": 2244,
+      "renderedFPS": 49.82,
+      "observedWithoutRender": 119,
+      "contextEnded": true,
+      "heap": [
+        {
+          "seconds": 0,
+          "usedSize": 5759932,
+          "totalSize": 8458240,
+          "embedderHeapUsedSize": 4539936,
+          "backingStorageSize": 443780
+        },
+        {
+          "seconds": 22,
+          "usedSize": 5107020,
+          "totalSize": 6623232,
+          "embedderHeapUsedSize": 6105808,
+          "backingStorageSize": 443780
+        },
+        {
+          "seconds": 45,
+          "usedSize": 4893612,
+          "totalSize": 5574656,
+          "embedderHeapUsedSize": 2661936,
+          "backingStorageSize": 442356
+        }
+      ],
+      "drawIntervalMs": {
+        "p10": 15.8,
+        "p50": 17,
+        "p95": 33.3
+      },
+      "callbackSubmissionMs": {
+        "p10": 0.7,
+        "p50": 0.9,
+        "p95": 1.5
+      },
+      "captureSubmissionMs": {
+        "p10": 1.9,
+        "p50": 7.1,
+        "p95": 15.9
+      },
+      "videoUploadCallMs": {
+        "p10": 0.6,
+        "p50": 0.8,
+        "p95": 1.3
+      },
+      "uploadCount": 2302
+    },
+    {
+      "id": "software-auto",
+      "version": "159.0.8154.6",
+      "workload": "Protanopia",
+      "durationSeconds": 12.42,
+      "settings": {
+        "resolution": "auto",
+        "rate": "auto"
+      },
+      "elapsed": 12.42029999999702,
+      "dimensions": [
+        336,
+        563
+      ],
+      "adapter": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "constraints": {
+        "width": {
+          "ideal": 1280
+        },
+        "height": {
+          "ideal": 720
+        },
+        "frameRate": {
+          "ideal": 30,
+          "max": 60
+        },
+        "facingMode": {
+          "ideal": "environment"
+        }
+      },
+      "delivered": {
+        "width": 640,
+        "height": 360,
+        "frameRate": 30
+      },
+      "sizes": [
+        [
+          1280,
+          720
+        ],
+        [
+          960,
+          540
+        ],
+        [
+          640,
+          360
+        ]
+      ],
+      "framebuffers": 0,
+      "playbackQuality": {},
+      "observedFrames": 115,
+      "observedFPS": 9.26,
+      "renderedFrames": 57,
+      "renderedFPS": 4.59,
+      "observedWithoutRender": 58,
+      "contextEnded": true,
+      "heap": [
+        {
+          "seconds": 0,
+          "usedSize": 5705684,
+          "totalSize": 8720384,
+          "embedderHeapUsedSize": 4643280,
+          "backingStorageSize": 443770
+        },
+        {
+          "seconds": 6,
+          "usedSize": 4671840,
+          "totalSize": 6885376,
+          "embedderHeapUsedSize": 4727136,
+          "backingStorageSize": 443770
+        },
+        {
+          "seconds": 12,
+          "usedSize": 4881892,
+          "totalSize": 6885376,
+          "embedderHeapUsedSize": 4727136,
+          "backingStorageSize": 443770
+        }
+      ],
+      "drawIntervalMs": {
+        "p10": 115.6,
+        "p50": 195.9,
+        "p95": 339
+      },
+      "callbackSubmissionMs": {
+        "p10": 0.7,
+        "p50": 0.9,
+        "p95": 4
+      },
+      "captureSubmissionMs": {
+        "p10": 1.9,
+        "p50": 16.4,
+        "p95": 194.5
+      },
+      "videoUploadCallMs": {
+        "p10": 0.6,
+        "p50": 0.8,
+        "p95": 3.5
+      },
+      "uploadCount": 70
+    },
+    {
+      "id": "canvas-auto",
+      "version": "159.0.8154.6",
+      "workload": "Protanopia",
+      "durationSeconds": 12.09,
+      "settings": {
+        "resolution": "auto",
+        "rate": "auto"
+      },
+      "elapsed": 12.08869999999553,
+      "dimensions": [
+        136,
+        229
+      ],
+      "adapter": null,
+      "constraints": {
+        "width": {
+          "ideal": 1280
+        },
+        "height": {
+          "ideal": 720
+        },
+        "frameRate": {
+          "ideal": 30,
+          "max": 60
+        },
+        "facingMode": {
+          "ideal": "environment"
+        }
+      },
+      "delivered": {
+        "width": 640,
+        "height": 360,
+        "frameRate": 30
+      },
+      "sizes": [],
+      "framebuffers": 0,
+      "playbackQuality": {},
+      "observedFrames": 288,
+      "observedFPS": 23.82,
+      "renderedFrames": 181,
+      "renderedFPS": 14.97,
+      "observedWithoutRender": 107,
+      "contextEnded": true,
+      "heap": [
+        {
+          "seconds": 0,
+          "usedSize": 5134016,
+          "totalSize": 8458240,
+          "embedderHeapUsedSize": 4503344,
+          "backingStorageSize": 2340088
+        },
+        {
+          "seconds": 6,
+          "usedSize": 5253016,
+          "totalSize": 8458240,
+          "embedderHeapUsedSize": 4718920,
+          "backingStorageSize": 18539416
+        },
+        {
+          "seconds": 12,
+          "usedSize": 4974420,
+          "totalSize": 7409664,
+          "embedderHeapUsedSize": 5176384,
+          "backingStorageSize": 29875832
+        }
+      ],
+      "drawIntervalMs": {
+        "p10": 53.6,
+        "p50": 63.4,
+        "p95": 92
+      },
+      "callbackSubmissionMs": {
+        "p10": 7.6,
+        "p50": 11.2,
+        "p95": 29.6
+      },
+      "captureSubmissionMs": {
+        "p10": 9.3,
+        "p50": 17.8,
+        "p95": 38.2
+      },
+      "videoUploadCallMs": null,
+      "uploadCount": 0
+    }
+  ]
+}

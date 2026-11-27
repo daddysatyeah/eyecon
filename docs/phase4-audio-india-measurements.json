@@ -1,0 +1,154 @@
+{
+  "market-bed": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bit_rate": "127875"
+      }
+    ],
+    "format": {
+      "duration": "192.600000",
+      "size": "3113208"
+    },
+    "integrated_lufs": -25.0,
+    "true_peak_dbtp": -9.8,
+    "quiet_intervals": []
+  },
+  "village-bed": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bit_rate": "127995"
+      }
+    ],
+    "format": {
+      "duration": "265.000000",
+      "size": "4286871"
+    },
+    "integrated_lufs": -28.9,
+    "true_peak_dbtp": -6.9,
+    "quiet_intervals": []
+  },
+  "railway-bed": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bit_rate": "127986"
+      }
+    ],
+    "format": {
+      "duration": "230.000000",
+      "size": "3720728"
+    },
+    "integrated_lufs": -25.4,
+    "true_peak_dbtp": -6.1,
+    "quiet_intervals": []
+  },
+  "city-bed": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bit_rate": "127984"
+      }
+    ],
+    "format": {
+      "duration": "292.000000",
+      "size": "4723180"
+    },
+    "integrated_lufs": -25.8,
+    "true_peak_dbtp": -5.5,
+    "quiet_intervals": []
+  },
+  "market-accent": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 1,
+        "bit_rate": "71937"
+      }
+    ],
+    "format": {
+      "duration": "9.000000",
+      "size": "83576"
+    },
+    "integrated_lufs": -25.9,
+    "true_peak_dbtp": -10.0,
+    "quiet_intervals": []
+  },
+  "village-accent": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 1,
+        "bit_rate": "71841"
+      }
+    ],
+    "format": {
+      "duration": "10.000000",
+      "size": "92607"
+    },
+    "integrated_lufs": -26.4,
+    "true_peak_dbtp": -5.8,
+    "quiet_intervals": []
+  },
+  "railway-accent": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 1,
+        "bit_rate": "71916"
+      }
+    ],
+    "format": {
+      "duration": "13.000000",
+      "size": "120144"
+    },
+    "integrated_lufs": -26.1,
+    "true_peak_dbtp": -13.1,
+    "quiet_intervals": []
+  },
+  "city-accent": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 1,
+        "bit_rate": "71847"
+      }
+    ],
+    "format": {
+      "duration": "9.000000",
+      "size": "83475"
+    },
+    "integrated_lufs": -26.5,
+    "true_peak_dbtp": -11.4,
+    "quiet_intervals": []
+  }
+}

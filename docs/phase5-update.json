@@ -1,0 +1,15 @@
+{
+  "browser": "159.0.8154.6",
+  "oldShell": "eyecon:/eyecon/:shell-adf6edbbb6e6675e",
+  "newShell": "eyecon:/eyecon/:shell-ebfa252cf3c06410",
+  "oldShellServedOfflineWhileWaiting": true,
+  "obsoleteShellRemoved": true,
+  "previouslyVisitedPhotoRetained": true,
+  "offlineStudioLoaded": true,
+  "onlineRecovery": true,
+  "policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self' blob:; worker-src 'self'",
+  "blocked": {
+    "directive": "script-src-elem",
+    "inlineExecuted": false
+  }
+}

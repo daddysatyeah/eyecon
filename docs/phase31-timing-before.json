@@ -1,0 +1,348 @@
+[
+  {
+    "mode": "software",
+    "engine": "WebGL2",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "browser": "159.0.8154.6",
+    "status": "Measured",
+    "firstPass": {
+      "switchMilliseconds": {
+        "count": 6,
+        "min": 794,
+        "median": 1735.9000000059605,
+        "max": 2283.300000011921
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 6,
+        "min": 61.200000047683716,
+        "median": 483.55000004172325,
+        "max": 699.9000000357628
+      },
+      "uploadCallCount": 8,
+      "cases": [
+        {
+          "id": "myopia",
+          "elapsed": 1322.1000000238419,
+          "uploadCalls": [
+            283.9000000357628,
+            113.30000001192093
+          ]
+        },
+        {
+          "id": "cuttlefish",
+          "elapsed": 2283.300000011921,
+          "uploadCalls": [
+            61.10000002384186,
+            0.10000002384185791
+          ]
+        },
+        {
+          "id": "four-eyed-fish",
+          "elapsed": 1886.199999988079,
+          "uploadCalls": [
+            260.5
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 1585.6000000238419,
+          "uploadCalls": [
+            569.9000000357628
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 1985,
+          "uploadCalls": [
+            592.6000000238419
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 794,
+          "uploadCalls": [
+            699.9000000357628
+          ]
+        }
+      ]
+    },
+    "revisits": {
+      "switchMilliseconds": {
+        "count": 12,
+        "min": 384.5,
+        "median": 709.0500000119209,
+        "max": 993.3000000119209
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 12,
+        "min": 312,
+        "median": 577.5500000417233,
+        "max": 816.1000000238419
+      },
+      "uploadCallCount": 16,
+      "cases": [
+        {
+          "id": "myopia",
+          "elapsed": 873.6999999880791,
+          "uploadCalls": [
+            305,
+            329.19999998807907
+          ]
+        },
+        {
+          "id": "cuttlefish",
+          "elapsed": 695.3999999761581,
+          "uploadCalls": [
+            408,
+            0.20000004768371582
+          ]
+        },
+        {
+          "id": "four-eyed-fish",
+          "elapsed": 490.69999998807907,
+          "uploadCalls": [
+            460.9000000357628
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 425.4000000357628,
+          "uploadCalls": [
+            312
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 722.7000000476837,
+          "uploadCalls": [
+            672
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 993.3000000119209,
+          "uploadCalls": [
+            816.1000000238419
+          ]
+        },
+        {
+          "id": "myopia",
+          "elapsed": 940.3999999761581,
+          "uploadCalls": [
+            267.9000000357628,
+            330.5
+          ]
+        },
+        {
+          "id": "cuttlefish",
+          "elapsed": 628.5,
+          "uploadCalls": [
+            556.7000000476837,
+            0
+          ]
+        },
+        {
+          "id": "four-eyed-fish",
+          "elapsed": 506.19999998807907,
+          "uploadCalls": [
+            478.7999999523163
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 384.5,
+          "uploadCalls": [
+            369.69999998807907
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 828.1999999880791,
+          "uploadCalls": [
+            778.5
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 883.6999999880791,
+          "uploadCalls": [
+            629.8000000119209
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "hardware",
+    "engine": "WebGL2",
+    "renderer": "ANGLE (Intel, Intel(R) HD Graphics 620 (0x00005916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "browser": "159.0.8154.6",
+    "status": "Measured",
+    "firstPass": {
+      "switchMilliseconds": {
+        "count": 6,
+        "min": 89.40000003576279,
+        "median": 187.19999998807907,
+        "max": 268.19999998807907
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 6,
+        "min": 49.19999998807907,
+        "median": 63.85000002384186,
+        "max": 76
+      },
+      "uploadCallCount": 8,
+      "cases": [
+        {
+          "id": "myopia",
+          "elapsed": 186.29999995231628,
+          "uploadCalls": [
+            37.59999996423721,
+            38.39999997615814
+          ]
+        },
+        {
+          "id": "cuttlefish",
+          "elapsed": 251.9000000357628,
+          "uploadCalls": [
+            64.90000003576279,
+            0
+          ]
+        },
+        {
+          "id": "four-eyed-fish",
+          "elapsed": 188.10000002384186,
+          "uploadCalls": [
+            62.80000001192093
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 132.60000002384186,
+          "uploadCalls": [
+            56.69999998807907
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 268.19999998807907,
+          "uploadCalls": [
+            76
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 89.40000003576279,
+          "uploadCalls": [
+            49.19999998807907
+          ]
+        }
+      ]
+    },
+    "revisits": {
+      "switchMilliseconds": {
+        "count": 12,
+        "min": 70.19999998807907,
+        "median": 94.34999999403954,
+        "max": 114.09999996423721
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 12,
+        "min": 42.69999998807907,
+        "median": 58.74999997019768,
+        "max": 85
+      },
+      "uploadCallCount": 16,
+      "cases": [
+        {
+          "id": "myopia",
+          "elapsed": 96.30000001192093,
+          "uploadCalls": [
+            36.69999998807907,
+            31.599999964237213
+          ]
+        },
+        {
+          "id": "cuttlefish",
+          "elapsed": 99.39999997615814,
+          "uploadCalls": [
+            59.299999952316284,
+            0.19999998807907104
+          ]
+        },
+        {
+          "id": "four-eyed-fish",
+          "elapsed": 93.60000002384186,
+          "uploadCalls": [
+            54.80000001192093
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 70.19999998807907,
+          "uploadCalls": [
+            45.30000001192093
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 95.09999996423721,
+          "uploadCalls": [
+            54.69999998807907
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 105.30000001192093,
+          "uploadCalls": [
+            58
+          ]
+        },
+        {
+          "id": "myopia",
+          "elapsed": 114.09999996423721,
+          "uploadCalls": [
+            43,
+            42
+          ]
+        },
+        {
+          "id": "cuttlefish",
+          "elapsed": 97.30000001192093,
+          "uploadCalls": [
+            60.40000003576279,
+            0.19999998807907104
+          ]
+        },
+        {
+          "id": "four-eyed-fish",
+          "elapsed": 91,
+          "uploadCalls": [
+            62.5
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 77.30000001192093,
+          "uploadCalls": [
+            50.30000001192093
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 84.79999995231628,
+          "uploadCalls": [
+            60.299999952316284
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 73.90000003576279,
+          "uploadCalls": [
+            42.69999998807907
+          ]
+        }
+      ]
+    }
+  }
+]

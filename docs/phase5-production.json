@@ -1,0 +1,38 @@
+{
+  "chromium": "159.0.8154.6",
+  "qr": "Independent pixel decoder and clipboard passed",
+  "offline": {
+    "range": {
+      "status": 206,
+      "bytes": 32
+    },
+    "cachedPublicEntries": 44,
+    "unvisitedAudioError": true,
+    "syntheticLive": true,
+    "localOnlyRequests": true,
+    "clearedMediaRetainedShell": true,
+    "manifest": {
+      "display": "standalone",
+      "scope": "/eyecon/",
+      "start": "/eyecon/",
+      "icons": [
+        "192x192",
+        "512x512"
+      ]
+    },
+    "browserInstallabilityErrors": []
+  },
+  "webkit": {
+    "version": "27.2",
+    "capabilities": {
+      "camera": false,
+      "videoCallback": false,
+      "serviceWorker": true,
+      "webAudio": false
+    },
+    "studioExport": true,
+    "soundNavigation": true,
+    "aac": "probably",
+    "audioPlayback": "Stereo fallback passed"
+  }
+}

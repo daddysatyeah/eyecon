@@ -1,0 +1,890 @@
+[
+  {
+    "mode": "software",
+    "profile": "960×600 at DPR 1",
+    "engine": "WebGL2",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "browser": "159.0.8154.6",
+    "status": "Measured",
+    "resources": {
+      "inExplore": {
+        "peakTextureBytes": 46533760,
+        "liveTextures": 9,
+        "liveTextureBytes": 45991040
+      },
+      "closedExplore": {
+        "peakTextureBytes": 46533760,
+        "liveTextures": 0,
+        "liveTextureBytes": 0
+      },
+      "thumbnailRequests": 42,
+      "thumbnailEncodedBytes": 328820
+    },
+    "firstPass": {
+      "switchMilliseconds": {
+        "count": 6,
+        "min": 341,
+        "median": 1927.199999999255,
+        "max": 2653.2000000011176
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 6,
+        "min": 0,
+        "median": 6.2999999998137355,
+        "max": 45.59999999962747
+      },
+      "uploadCallCount": 6,
+      "cases": [
+        {
+          "id": "myopia",
+          "elapsed": 2244.699999999255,
+          "uploadCalls": [
+            4.700000001117587,
+            40.899999998509884
+          ]
+        },
+        {
+          "id": "hammerhead",
+          "elapsed": 2277,
+          "uploadCalls": [
+            10.199999999254942
+          ]
+        },
+        {
+          "id": "domestic-dog",
+          "elapsed": 2653.2000000011176,
+          "uploadCalls": [
+            4.5
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 1068.7999999988824,
+          "uploadCalls": [
+            4.5
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 1609.699999999255,
+          "uploadCalls": [
+            8.099999999627471
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 341,
+          "uploadCalls": []
+        }
+      ]
+    },
+    "revisits": {
+      "switchMilliseconds": {
+        "count": 12,
+        "min": 54.30000000074506,
+        "median": 379.8500000005588,
+        "max": 715.2000000011176
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 12,
+        "min": 0,
+        "median": 0,
+        "max": 0
+      },
+      "uploadCallCount": 0,
+      "cases": [
+        {
+          "id": "myopia",
+          "elapsed": 653.9000000003725,
+          "uploadCalls": []
+        },
+        {
+          "id": "hammerhead",
+          "elapsed": 236.09999999962747,
+          "uploadCalls": []
+        },
+        {
+          "id": "domestic-dog",
+          "elapsed": 715.2000000011176,
+          "uploadCalls": []
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 54.30000000074506,
+          "uploadCalls": []
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 426.40000000037253,
+          "uploadCalls": []
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 294,
+          "uploadCalls": []
+        },
+        {
+          "id": "myopia",
+          "elapsed": 250.90000000037253,
+          "uploadCalls": []
+        },
+        {
+          "id": "hammerhead",
+          "elapsed": 468,
+          "uploadCalls": []
+        },
+        {
+          "id": "domestic-dog",
+          "elapsed": 333.30000000074506,
+          "uploadCalls": []
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 686.5,
+          "uploadCalls": []
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 458.59999999962747,
+          "uploadCalls": []
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 166.90000000037253,
+          "uploadCalls": []
+        }
+      ]
+    },
+    "cachePressure": {
+      "switchMilliseconds": {
+        "count": 5,
+        "min": 867,
+        "median": 2024.800000000745,
+        "max": 8766.599999999627
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 5,
+        "min": 4.5,
+        "median": 5.400000000372529,
+        "max": 40.40000000037253
+      },
+      "uploadCallCount": 5,
+      "cases": [
+        {
+          "id": "eagle",
+          "elapsed": 8766.599999999627,
+          "uploadCalls": [
+            4.5
+          ]
+        },
+        {
+          "id": "horse",
+          "elapsed": 3856,
+          "uploadCalls": [
+            5.400000000372529
+          ]
+        },
+        {
+          "id": "glaucoma",
+          "elapsed": 867,
+          "uploadCalls": [
+            40.40000000037253
+          ]
+        },
+        {
+          "id": "macular-degeneration",
+          "elapsed": 2024.800000000745,
+          "uploadCalls": [
+            7.5
+          ]
+        },
+        {
+          "id": "falcon",
+          "elapsed": 1556.5999999996275,
+          "uploadCalls": [
+            5.399999998509884
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "hardware",
+    "profile": "960×600 at DPR 1",
+    "engine": "WebGL2",
+    "renderer": "ANGLE (Intel, Intel(R) HD Graphics 620 (0x00005916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "browser": "159.0.8154.6",
+    "status": "Measured",
+    "resources": {
+      "inExplore": {
+        "peakTextureBytes": 46533760,
+        "liveTextures": 9,
+        "liveTextureBytes": 45991040
+      },
+      "closedExplore": {
+        "peakTextureBytes": 46533760,
+        "liveTextures": 0,
+        "liveTextureBytes": 0
+      },
+      "thumbnailRequests": 42,
+      "thumbnailEncodedBytes": 328820
+    },
+    "firstPass": {
+      "switchMilliseconds": {
+        "count": 6,
+        "min": 33.100000001490116,
+        "median": 238.6499999994412,
+        "max": 492.09999999962747
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 6,
+        "min": 0,
+        "median": 4.800000000745058,
+        "max": 68.80000000074506
+      },
+      "uploadCallCount": 6,
+      "cases": [
+        {
+          "id": "myopia",
+          "elapsed": 237.39999999850988,
+          "uploadCalls": [
+            3.900000000372529,
+            64.90000000037253
+          ]
+        },
+        {
+          "id": "hammerhead",
+          "elapsed": 492.09999999962747,
+          "uploadCalls": [
+            4.800000000745058
+          ]
+        },
+        {
+          "id": "domestic-dog",
+          "elapsed": 239.90000000037253,
+          "uploadCalls": [
+            4.800000000745058
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 154.90000000037253,
+          "uploadCalls": [
+            4.699999999254942
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 240.2999999988824,
+          "uploadCalls": [
+            10.599999999627471
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 33.100000001490116,
+          "uploadCalls": []
+        }
+      ]
+    },
+    "revisits": {
+      "switchMilliseconds": {
+        "count": 12,
+        "min": 30.799999998882413,
+        "median": 51,
+        "max": 161.5
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 12,
+        "min": 0,
+        "median": 0,
+        "max": 0
+      },
+      "uploadCallCount": 0,
+      "cases": [
+        {
+          "id": "myopia",
+          "elapsed": 61.59999999962747,
+          "uploadCalls": []
+        },
+        {
+          "id": "hammerhead",
+          "elapsed": 42.70000000111759,
+          "uploadCalls": []
+        },
+        {
+          "id": "domestic-dog",
+          "elapsed": 60,
+          "uploadCalls": []
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 161.5,
+          "uploadCalls": []
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 30.799999998882413,
+          "uploadCalls": []
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 42.80000000074506,
+          "uploadCalls": []
+        },
+        {
+          "id": "myopia",
+          "elapsed": 41.30000000074506,
+          "uploadCalls": []
+        },
+        {
+          "id": "hammerhead",
+          "elapsed": 34.19999999925494,
+          "uploadCalls": []
+        },
+        {
+          "id": "domestic-dog",
+          "elapsed": 78.20000000111759,
+          "uploadCalls": []
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 77.69999999925494,
+          "uploadCalls": []
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 35.5,
+          "uploadCalls": []
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 59.19999999925494,
+          "uploadCalls": []
+        }
+      ]
+    },
+    "cachePressure": {
+      "switchMilliseconds": {
+        "count": 5,
+        "min": 192.59999999962747,
+        "median": 229.2000000011176,
+        "max": 814.4000000003725
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 5,
+        "min": 4.299999998882413,
+        "median": 5,
+        "max": 5.800000000745058
+      },
+      "uploadCallCount": 5,
+      "cases": [
+        {
+          "id": "eagle",
+          "elapsed": 814.4000000003725,
+          "uploadCalls": [
+            4.299999998882413
+          ]
+        },
+        {
+          "id": "horse",
+          "elapsed": 320.80000000074506,
+          "uploadCalls": [
+            5
+          ]
+        },
+        {
+          "id": "glaucoma",
+          "elapsed": 192.59999999962747,
+          "uploadCalls": [
+            4.599999999627471
+          ]
+        },
+        {
+          "id": "macular-degeneration",
+          "elapsed": 229.2000000011176,
+          "uploadCalls": [
+            5.800000000745058
+          ]
+        },
+        {
+          "id": "falcon",
+          "elapsed": 208.59999999962747,
+          "uploadCalls": [
+            5.5
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "software",
+    "profile": "390×664 at DPR 2, touch emulation",
+    "engine": "WebGL2",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "browser": "159.0.8154.6",
+    "status": "Measured",
+    "resources": {
+      "inExplore": {
+        "peakTextureBytes": 56794240,
+        "liveTextures": 3,
+        "liveTextureBytes": 49516800
+      },
+      "closedExplore": {
+        "peakTextureBytes": 56794240,
+        "liveTextures": 0,
+        "liveTextureBytes": 0
+      },
+      "thumbnailRequests": 0,
+      "thumbnailEncodedBytes": 0
+    },
+    "firstPass": {
+      "switchMilliseconds": {
+        "count": 6,
+        "min": 335.30000000074506,
+        "median": 1012.75,
+        "max": 1972.0999999996275
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 6,
+        "min": 5.700000001117587,
+        "median": 23.049999998882413,
+        "max": 41.20000000111759
+      },
+      "uploadCallCount": 7,
+      "cases": [
+        {
+          "id": "myopia",
+          "elapsed": 875.2999999988824,
+          "uploadCalls": [
+            3.600000001490116,
+            37.59999999962747
+          ]
+        },
+        {
+          "id": "hammerhead",
+          "elapsed": 1972.0999999996275,
+          "uploadCalls": [
+            27.40000000037253
+          ]
+        },
+        {
+          "id": "domestic-dog",
+          "elapsed": 1357.1000000014901,
+          "uploadCalls": [
+            24.899999998509884
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 956.4000000003725,
+          "uploadCalls": [
+            5.700000001117587
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 1069.0999999996275,
+          "uploadCalls": [
+            21.199999999254942
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 335.30000000074506,
+          "uploadCalls": [
+            21.09999999962747
+          ]
+        }
+      ]
+    },
+    "revisits": {
+      "switchMilliseconds": {
+        "count": 12,
+        "min": 408,
+        "median": 654.9500000001863,
+        "max": 1014.4000000003725
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 12,
+        "min": 4.5,
+        "median": 12.25,
+        "max": 30.699999999254942
+      },
+      "uploadCallCount": 12,
+      "cases": [
+        {
+          "id": "myopia",
+          "elapsed": 429.09999999962747,
+          "uploadCalls": [
+            4.5
+          ]
+        },
+        {
+          "id": "hammerhead",
+          "elapsed": 1014.4000000003725,
+          "uploadCalls": [
+            16.199999999254942
+          ]
+        },
+        {
+          "id": "domestic-dog",
+          "elapsed": 658.7000000011176,
+          "uploadCalls": [
+            19.199999999254942
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 662,
+          "uploadCalls": [
+            10.5
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 591.5999999996275,
+          "uploadCalls": [
+            6.699999999254942
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 408,
+          "uploadCalls": [
+            11.699999999254942
+          ]
+        },
+        {
+          "id": "myopia",
+          "elapsed": 419.59999999962747,
+          "uploadCalls": [
+            10.800000000745058
+          ]
+        },
+        {
+          "id": "hammerhead",
+          "elapsed": 887.7000000011176,
+          "uploadCalls": [
+            19.09999999962747
+          ]
+        },
+        {
+          "id": "domestic-dog",
+          "elapsed": 742.9000000003725,
+          "uploadCalls": [
+            26.300000000745058
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 651.1999999992549,
+          "uploadCalls": [
+            30.699999999254942
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 757.1999999992549,
+          "uploadCalls": [
+            11.900000000372529
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 503.40000000037253,
+          "uploadCalls": [
+            12.599999999627471
+          ]
+        }
+      ]
+    },
+    "cachePressure": {
+      "switchMilliseconds": {
+        "count": 5,
+        "min": 931.6999999992549,
+        "median": 1707.699999999255,
+        "max": 3109
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 5,
+        "min": 18.299999998882413,
+        "median": 21.40000000037253,
+        "max": 144.5
+      },
+      "uploadCallCount": 5,
+      "cases": [
+        {
+          "id": "eagle",
+          "elapsed": 1707.699999999255,
+          "uploadCalls": [
+            20.800000000745058
+          ]
+        },
+        {
+          "id": "horse",
+          "elapsed": 2075.699999999255,
+          "uploadCalls": [
+            18.299999998882413
+          ]
+        },
+        {
+          "id": "glaucoma",
+          "elapsed": 931.6999999992549,
+          "uploadCalls": [
+            144.5
+          ]
+        },
+        {
+          "id": "macular-degeneration",
+          "elapsed": 3109,
+          "uploadCalls": [
+            56.69999999925494
+          ]
+        },
+        {
+          "id": "falcon",
+          "elapsed": 1607.5,
+          "uploadCalls": [
+            21.40000000037253
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "hardware",
+    "profile": "390×664 at DPR 2, touch emulation",
+    "engine": "WebGL2",
+    "renderer": "ANGLE (Intel, Intel(R) HD Graphics 620 (0x00005916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "browser": "159.0.8154.6",
+    "status": "Measured",
+    "resources": {
+      "inExplore": {
+        "peakTextureBytes": 56794240,
+        "liveTextures": 3,
+        "liveTextureBytes": 49516800
+      },
+      "closedExplore": {
+        "peakTextureBytes": 56794240,
+        "liveTextures": 0,
+        "liveTextureBytes": 0
+      },
+      "thumbnailRequests": 0,
+      "thumbnailEncodedBytes": 0
+    },
+    "firstPass": {
+      "switchMilliseconds": {
+        "count": 6,
+        "min": 63.20000000111759,
+        "median": 173.1499999994412,
+        "max": 744.4000000003725
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 6,
+        "min": 3.200000001117587,
+        "median": 13.150000000372529,
+        "max": 29.300000000745058
+      },
+      "uploadCallCount": 7,
+      "cases": [
+        {
+          "id": "myopia",
+          "elapsed": 166.09999999962747,
+          "uploadCalls": [
+            2.5,
+            26.40000000037253
+          ]
+        },
+        {
+          "id": "hammerhead",
+          "elapsed": 744.4000000003725,
+          "uploadCalls": [
+            20.300000000745058
+          ]
+        },
+        {
+          "id": "domestic-dog",
+          "elapsed": 399.2999999988824,
+          "uploadCalls": [
+            29.300000000745058
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 154.59999999962747,
+          "uploadCalls": [
+            5.5
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 180.19999999925494,
+          "uploadCalls": [
+            6
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 63.20000000111759,
+          "uploadCalls": [
+            3.200000001117587
+          ]
+        }
+      ]
+    },
+    "revisits": {
+      "switchMilliseconds": {
+        "count": 12,
+        "min": 52,
+        "median": 112.09999999962747,
+        "max": 304.5
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 12,
+        "min": 2.599999999627471,
+        "median": 5.450000001117587,
+        "max": 26.799999998882413
+      },
+      "uploadCallCount": 12,
+      "cases": [
+        {
+          "id": "myopia",
+          "elapsed": 52,
+          "uploadCalls": [
+            2.599999999627471
+          ]
+        },
+        {
+          "id": "hammerhead",
+          "elapsed": 206.59999999962747,
+          "uploadCalls": [
+            14.099999999627471
+          ]
+        },
+        {
+          "id": "domestic-dog",
+          "elapsed": 219.60000000149012,
+          "uploadCalls": [
+            13.799999998882413
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 65,
+          "uploadCalls": [
+            2.699999999254942
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 73.09999999962747,
+          "uploadCalls": [
+            4.300000000745058
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 60.30000000074506,
+          "uploadCalls": [
+            2.900000000372529
+          ]
+        },
+        {
+          "id": "myopia",
+          "elapsed": 64.29999999888241,
+          "uploadCalls": [
+            3
+          ]
+        },
+        {
+          "id": "hammerhead",
+          "elapsed": 304.5,
+          "uploadCalls": [
+            20.90000000037253
+          ]
+        },
+        {
+          "id": "domestic-dog",
+          "elapsed": 299.90000000037253,
+          "uploadCalls": [
+            26.799999998882413
+          ]
+        },
+        {
+          "id": "achromatopsia",
+          "elapsed": 122.79999999888241,
+          "uploadCalls": [
+            6.100000001490116
+          ]
+        },
+        {
+          "id": "honeybee",
+          "elapsed": 249.19999999925494,
+          "uploadCalls": [
+            24.699999999254942
+          ]
+        },
+        {
+          "id": "protanopia",
+          "elapsed": 101.40000000037253,
+          "uploadCalls": [
+            4.800000000745058
+          ]
+        }
+      ]
+    },
+    "cachePressure": {
+      "switchMilliseconds": {
+        "count": 5,
+        "min": 849.3000000007451,
+        "median": 959.9000000003725,
+        "max": 1995.300000000745
+      },
+      "uploadMillisecondsPerSwitch": {
+        "count": 5,
+        "min": 22.5,
+        "median": 25.200000001117587,
+        "max": 46.80000000074506
+      },
+      "uploadCallCount": 5,
+      "cases": [
+        {
+          "id": "eagle",
+          "elapsed": 959.9000000003725,
+          "uploadCalls": [
+            22.5
+          ]
+        },
+        {
+          "id": "horse",
+          "elapsed": 1995.300000000745,
+          "uploadCalls": [
+            24
+          ]
+        },
+        {
+          "id": "glaucoma",
+          "elapsed": 849.3000000007451,
+          "uploadCalls": [
+            37.09999999962747
+          ]
+        },
+        {
+          "id": "macular-degeneration",
+          "elapsed": 1549.5,
+          "uploadCalls": [
+            46.80000000074506
+          ]
+        },
+        {
+          "id": "falcon",
+          "elapsed": 865.4000000003725,
+          "uploadCalls": [
+            25.200000001117587
+          ]
+        }
+      ]
+    }
+  }
+]
